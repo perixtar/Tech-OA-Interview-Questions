@@ -2,12 +2,15 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**762 questions**
+**765 questions**
 
 [p]: ../assets/practice-button.svg
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
+|**Fleetx**|[Design a Vehicle Overspeed Alert System](https://www.fastprep.io/system-design/vehicle-overspeed-alert-system)|[![Practice][p]](https://www.fastprep.io/system-design/vehicle-overspeed-alert-system)|🔥 Nov 28, 2026|
+|**HackerRank**|[Design an Assessment Platform and ATS Integration](https://www.fastprep.io/system-design/assessment-platform-ats-integration)|[![Practice][p]](https://www.fastprep.io/system-design/assessment-platform-ats-integration)|🔥 Nov 28, 2026|
+|**Fleetx**|[Design an Asynchronous Report Generation System](https://www.fastprep.io/system-design/asynchronous-report-generation-system)|[![Practice][p]](https://www.fastprep.io/system-design/asynchronous-report-generation-system)|🔥 Nov 28, 2026|
 |**Postman / Anduril / DigitalOcean / Oracle / Adobe / Uber Freight / Grab / Goldman Sachs / Salesforce / Vercel / Sentry / Motive / Deloitte / ZipRecruiter / DoorDash / Expedia / Bloomberg LP / CHECK24 / eBay**|[Design a URL Shortening Service](https://www.fastprep.io/system-design/url-shortening-service)|[![Practice][p]](https://www.fastprep.io/system-design/url-shortening-service)|🔥 Nov 27, 2026|
 |**Rivian**|[Design a Multi-Tenant Vehicle-to-Cloud Platform](https://www.fastprep.io/system-design/vehicle-to-cloud-platform-multi-tenant-scaling)|[![Practice][p]](https://www.fastprep.io/system-design/vehicle-to-cloud-platform-multi-tenant-scaling)|🔥 Nov 27, 2026|
 |**OpenAI / Figma / Cresta / Tekion**|[Design an Agent Evaluation Platform](https://www.fastprep.io/system-design/agent-evaluation-platform)|[![Practice][p]](https://www.fastprep.io/system-design/agent-evaluation-platform)|🔥 Nov 27, 2026|
