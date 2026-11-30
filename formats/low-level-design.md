@@ -2,13 +2,14 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**237 questions**
+**238 questions**
 
 [p]: ../assets/practice-button.svg
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
 |**Notion**|[Design a Dashboard of Database Widgets](https://www.fastprep.io/low-level-design/database-widget-dashboard)|[![Practice][p]](https://www.fastprep.io/low-level-design/database-widget-dashboard)|🔥 Nov 29, 2026|
+|**Rubrik**|[Design and Implement a Thread-Safe Lease Manager](https://www.fastprep.io/low-level-design/thread-safe-lease-manager)|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-lease-manager)|🔥 Nov 29, 2026|
 |**Fleetx**|[Design and Implement a Multi-Window Sliding Rate Limiter](https://www.fastprep.io/low-level-design/multi-window-sliding-rate-limiter)|[![Practice][p]](https://www.fastprep.io/low-level-design/multi-window-sliding-rate-limiter)|🔥 Nov 28, 2026|
 |**Amazon**|[Design an Extensible Return Resolution System](https://www.fastprep.io/low-level-design/extensible-return-resolution-system)|[![Practice][p]](https://www.fastprep.io/low-level-design/extensible-return-resolution-system)|🔥 Nov 25, 2026|
 |**Amazon / Amazon Web Services**|[Design File-System Search with Symlink Safety](https://www.fastprep.io/low-level-design/filesystem-search-with-symlink-safety)|[![Practice][p]](https://www.fastprep.io/low-level-design/filesystem-search-with-symlink-safety)|🔥 Nov 24, 2026|
@@ -21,8 +22,8 @@
 |**Benchling / Oracle**|[Design an Intersection Traffic-Light Controller](https://www.fastprep.io/low-level-design/intersection-traffic-light-controller)|[![Practice][p]](https://www.fastprep.io/low-level-design/intersection-traffic-light-controller)|🔥 Nov 17, 2026|
 |**Oracle**|[Design a Capacity-Based Job Assignment Tracker](https://www.fastprep.io/low-level-design/capacity-job-assignment-tracker)|[![Practice][p]](https://www.fastprep.io/low-level-design/capacity-job-assignment-tracker)|🔥 Nov 17, 2026|
 |**Twitch / Citadel / Kotak Mahindra Bank / GitHub**|[Design and Implement a Terminal Battleship Game](https://www.fastprep.io/low-level-design/battleship-game)|[![Practice][p]](https://www.fastprep.io/low-level-design/battleship-game)|🔥 Nov 16, 2026|
-|**Kotak Mahindra Bank / Zomato / Eternal**|[Design a Food Delivery Order Domain](https://www.fastprep.io/low-level-design/food-delivery-order-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/food-delivery-order-domain)|🔥 Nov 15, 2026|
-|**Kotak Mahindra Bank**|[Design and Implement Meeting Room Search and Booking](https://www.fastprep.io/low-level-design/meeting-room-search-and-booking)|[![Practice][p]](https://www.fastprep.io/low-level-design/meeting-room-search-and-booking)|🔥 Nov 15, 2026|
+|**Kotak Mahindra Bank / Zomato / Eternal**|[Design a Food Delivery Order Domain](https://www.fastprep.io/low-level-design/food-delivery-order-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/food-delivery-order-domain)|🆕 Nov 15, 2026|
+|**Kotak Mahindra Bank**|[Design and Implement Meeting Room Search and Booking](https://www.fastprep.io/low-level-design/meeting-room-search-and-booking)|[![Practice][p]](https://www.fastprep.io/low-level-design/meeting-room-search-and-booking)|🆕 Nov 15, 2026|
 |**Amazon / Omnissa / Deloitte**|[Design an Extensible Multi-Channel Alerting Platform](https://www.fastprep.io/low-level-design/extensible-multi-channel-alerting-platform)|[![Practice][p]](https://www.fastprep.io/low-level-design/extensible-multi-channel-alerting-platform)|🆕 Nov 14, 2026|
 |**Dell Technologies / AQR Capital Management**|[Design and Implement a Hash Map](https://www.fastprep.io/low-level-design/test-driven-hash-map)|[![Practice][p]](https://www.fastprep.io/low-level-design/test-driven-hash-map)|🆕 Nov 14, 2026|
 |**Angel One**|[Design a Stock Portfolio Profit Tracker](https://www.fastprep.io/low-level-design/stock-portfolio-profit-tracker)|[![Practice][p]](https://www.fastprep.io/low-level-design/stock-portfolio-profit-tracker)|🆕 Nov 14, 2026|
@@ -54,7 +55,7 @@
 |**Proofpoint**|[Design a Concurrent Sports Roster Service](https://www.fastprep.io/low-level-design/concurrent-sports-roster-service)|[![Practice][p]](https://www.fastprep.io/low-level-design/concurrent-sports-roster-service)|🆕 Oct 21, 2026|
 |**Amazon**|[Design a Package Delivery Assignment Domain](https://www.fastprep.io/low-level-design/package-delivery-assignment-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/package-delivery-assignment-domain)|🆕 Oct 17, 2026|
 |**Amazon**|[Design a Delivery Slot Booking Domain](https://www.fastprep.io/low-level-design/delivery-slot-booking-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/delivery-slot-booking-domain)|🆕 Oct 16, 2026|
-|**Databricks**|[Design a WAL-Backed Batch Log Writer](https://www.fastprep.io/low-level-design/wal-backed-batch-log-writer)|[![Practice][p]](https://www.fastprep.io/low-level-design/wal-backed-batch-log-writer)|🆕 Oct 15, 2026|
+|**Databricks**|[Design a WAL-Backed Batch Log Writer](https://www.fastprep.io/low-level-design/wal-backed-batch-log-writer)|[![Practice][p]](https://www.fastprep.io/low-level-design/wal-backed-batch-log-writer)|Oct 15, 2026|
 |**Globalization Partners / Coupa Software / Adobe / Tripjack**|[Design and Repair a Thread-Safe Configuration Singleton](https://www.fastprep.io/low-level-design/thread-safe-configuration-singleton)|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-configuration-singleton)|Oct 13, 2026|
 |**Adobe**|[Design and Implement Shared and Weak Ownership Pointers](https://www.fastprep.io/low-level-design/smart-pointer-ownership-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/smart-pointer-ownership-domain)|Oct 13, 2026|
 |**Amazon / Goldman Sachs / Wayfair / Walmart / Navan / Uber / Morgan Stanley**|[Design a Multi-Floor Parking Lot](https://www.fastprep.io/low-level-design/multi-floor-parking-lot)|[![Practice][p]](https://www.fastprep.io/low-level-design/multi-floor-parking-lot)|Oct 12, 2026|
