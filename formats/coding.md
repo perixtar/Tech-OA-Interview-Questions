@@ -78,12 +78,12 @@
 |**Bloomberg LP**|[Top K Frequent Words](https://www.fastprep.io/problems/bloomberg-top-k-frequent-words)|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-top-k-frequent-words)|🔥 Nov 18, 2026|
 |**Stripe**|[Transaction Fee Calculator — Parts 1–2: Basic Fee Calculation and Conditional Fee Rules](https://www.fastprep.io/problems/stripe-transaction-fee-calculator-part1)|[![Practice][p]](https://www.fastprep.io/problems/stripe-transaction-fee-calculator-part1)|🔥 Nov 18, 2026|
 |**Airbnb**|[Progressive Banking System](https://www.fastprep.io/problems/airbnb-progressive-banking-system)|[![Practice][p]](https://www.fastprep.io/problems/airbnb-progressive-banking-system)|🔥 Nov 18, 2026|
-|**Okta**|[House Robber III](https://www.fastprep.io/problems/okta-house-robber-iii)|[![Practice][p]](https://www.fastprep.io/problems/okta-house-robber-iii)|🔥 Nov 17, 2026|
-|**Google**|[Delete Nodes and Return Forest Roots](https://www.fastprep.io/problems/google-delete-nodes-forest-roots)|[![Practice][p]](https://www.fastprep.io/problems/google-delete-nodes-forest-roots)|🔥 Nov 17, 2026|
-|**Google**|[Lowest Common Ancestor in an N-ary Tree](https://www.fastprep.io/problems/google-nary-tree-lowest-common-ancestor)|[![Practice][p]](https://www.fastprep.io/problems/google-nary-tree-lowest-common-ancestor)|🔥 Nov 17, 2026|
-|**Google**|[Dice-Walk Winning Probability](https://www.fastprep.io/problems/google-dice-walk-winning-probability)|[![Practice][p]](https://www.fastprep.io/problems/google-dice-walk-winning-probability)|🔥 Nov 17, 2026|
-|**Amazon**|[Minimum Grid Inconvenience](https://www.fastprep.io/problems/amazon-minimum-grid-inconvenience)|[![Practice][p]](https://www.fastprep.io/problems/amazon-minimum-grid-inconvenience)|🔥 Nov 17, 2026|
-|**Google**|[First and Last Target Position in a Mountain Array](https://www.fastprep.io/problems/google-mountain-array-target-range)|[![Practice][p]](https://www.fastprep.io/problems/google-mountain-array-target-range)|🔥 Nov 17, 2026|
+|**Okta**|[House Robber III](https://www.fastprep.io/problems/okta-house-robber-iii)|[![Practice][p]](https://www.fastprep.io/problems/okta-house-robber-iii)|🆕 Nov 17, 2026|
+|**Google**|[Delete Nodes and Return Forest Roots](https://www.fastprep.io/problems/google-delete-nodes-forest-roots)|[![Practice][p]](https://www.fastprep.io/problems/google-delete-nodes-forest-roots)|🆕 Nov 17, 2026|
+|**Google**|[Lowest Common Ancestor in an N-ary Tree](https://www.fastprep.io/problems/google-nary-tree-lowest-common-ancestor)|[![Practice][p]](https://www.fastprep.io/problems/google-nary-tree-lowest-common-ancestor)|🆕 Nov 17, 2026|
+|**Google**|[Dice-Walk Winning Probability](https://www.fastprep.io/problems/google-dice-walk-winning-probability)|[![Practice][p]](https://www.fastprep.io/problems/google-dice-walk-winning-probability)|🆕 Nov 17, 2026|
+|**Amazon**|[Minimum Grid Inconvenience](https://www.fastprep.io/problems/amazon-minimum-grid-inconvenience)|[![Practice][p]](https://www.fastprep.io/problems/amazon-minimum-grid-inconvenience)|🆕 Nov 17, 2026|
+|**Google**|[First and Last Target Position in a Mountain Array](https://www.fastprep.io/problems/google-mountain-array-target-range)|[![Practice][p]](https://www.fastprep.io/problems/google-mountain-array-target-range)|🆕 Nov 17, 2026|
 |**Cisco**|[K-Step Bit Flip with Retention](https://www.fastprep.io/problems/cisco-k-step-bit-flip-with-retention)|[![Practice][p]](https://www.fastprep.io/problems/cisco-k-step-bit-flip-with-retention)|🆕 Nov 12, 2026|
 |**Siemens**|[Asteroid Collision](https://www.fastprep.io/problems/siemens-asteroid-collision)|[![Practice][p]](https://www.fastprep.io/problems/siemens-asteroid-collision)|🆕 Nov 12, 2026|
 |**Siemens**|[Longest Palindromic Substring](https://www.fastprep.io/problems/siemens-longest-palindromic-substring)|[![Practice][p]](https://www.fastprep.io/problems/siemens-longest-palindromic-substring)|🆕 Nov 12, 2026|
@@ -443,13 +443,13 @@
 |**Roblox**|[Schedule Meeting](https://www.fastprep.io/problems/roblox-schedule-meeting)|[![Practice][p]](https://www.fastprep.io/problems/roblox-schedule-meeting)|🆕 Oct 18, 2026|
 |**Roblox**|[Suffix Pairs](https://www.fastprep.io/problems/roblox-solution)|[![Practice][p]](https://www.fastprep.io/problems/roblox-solution)|🆕 Oct 18, 2026|
 |**Google**|[Assign Locker](https://www.fastprep.io/problems/google-assign-locker)|[![Practice][p]](https://www.fastprep.io/problems/google-assign-locker)|🆕 Oct 18, 2026|
-|**Agoda**|[Molecular Weight of a Grouped Formula](https://www.fastprep.io/problems/agoda-molecule-weight-parser)|[![Practice][p]](https://www.fastprep.io/problems/agoda-molecule-weight-parser)|🆕 Oct 17, 2026|
-|**Agoda**|[Sort Ones, Twos, and Threes In Place](https://www.fastprep.io/problems/agoda-sort-ones-twos-threes)|[![Practice][p]](https://www.fastprep.io/problems/agoda-sort-ones-twos-threes)|🆕 Oct 17, 2026|
-|**Amazon**|[Next Greater Element I](https://www.fastprep.io/problems/amazon-next-greater-element-i)|[![Practice][p]](https://www.fastprep.io/problems/amazon-next-greater-element-i)|🆕 Oct 17, 2026|
-|**Amazon**|[Search in a Rotated Sorted Array](https://www.fastprep.io/problems/amazon-search-rotated-sorted-array)|[![Practice][p]](https://www.fastprep.io/problems/amazon-search-rotated-sorted-array)|🆕 Oct 17, 2026|
-|**Google**|[Peak Task Concurrency Intervals](https://www.fastprep.io/problems/google-peak-task-concurrency-intervals)|[![Practice][p]](https://www.fastprep.io/problems/google-peak-task-concurrency-intervals)|🆕 Oct 17, 2026|
-|**Google**|[Find a Valid Course Completion Order](https://www.fastprep.io/problems/google-course-completion-order)|[![Practice][p]](https://www.fastprep.io/problems/google-course-completion-order)|🆕 Oct 17, 2026|
-|**Google**|[Count Filename Pairs Related by One Swap](https://www.fastprep.io/problems/google-one-swap-filename-pairs)|[![Practice][p]](https://www.fastprep.io/problems/google-one-swap-filename-pairs)|🆕 Oct 17, 2026|
+|**Agoda**|[Molecular Weight of a Grouped Formula](https://www.fastprep.io/problems/agoda-molecule-weight-parser)|[![Practice][p]](https://www.fastprep.io/problems/agoda-molecule-weight-parser)|Oct 17, 2026|
+|**Agoda**|[Sort Ones, Twos, and Threes In Place](https://www.fastprep.io/problems/agoda-sort-ones-twos-threes)|[![Practice][p]](https://www.fastprep.io/problems/agoda-sort-ones-twos-threes)|Oct 17, 2026|
+|**Amazon**|[Next Greater Element I](https://www.fastprep.io/problems/amazon-next-greater-element-i)|[![Practice][p]](https://www.fastprep.io/problems/amazon-next-greater-element-i)|Oct 17, 2026|
+|**Amazon**|[Search in a Rotated Sorted Array](https://www.fastprep.io/problems/amazon-search-rotated-sorted-array)|[![Practice][p]](https://www.fastprep.io/problems/amazon-search-rotated-sorted-array)|Oct 17, 2026|
+|**Google**|[Peak Task Concurrency Intervals](https://www.fastprep.io/problems/google-peak-task-concurrency-intervals)|[![Practice][p]](https://www.fastprep.io/problems/google-peak-task-concurrency-intervals)|Oct 17, 2026|
+|**Google**|[Find a Valid Course Completion Order](https://www.fastprep.io/problems/google-course-completion-order)|[![Practice][p]](https://www.fastprep.io/problems/google-course-completion-order)|Oct 17, 2026|
+|**Google**|[Count Filename Pairs Related by One Swap](https://www.fastprep.io/problems/google-one-swap-filename-pairs)|[![Practice][p]](https://www.fastprep.io/problems/google-one-swap-filename-pairs)|Oct 17, 2026|
 |**Amazon**|[Dijkstra Shortest Paths in a Weighted Undirected Graph](https://www.fastprep.io/problems/amazon-shortest-path-weighted-graph)|[![Practice][p]](https://www.fastprep.io/problems/amazon-shortest-path-weighted-graph)|Oct 16, 2026|
 |**Amazon**|[Find Word-Multiset Windows](https://www.fastprep.io/problems/amazon-word-multiset-window-search)|[![Practice][p]](https://www.fastprep.io/problems/amazon-word-multiset-window-search)|Oct 16, 2026|
 |**Amazon**|[LFU Cache](https://www.fastprep.io/problems/amazon-lfu-cache)|[![Practice][p]](https://www.fastprep.io/problems/amazon-lfu-cache)|Oct 16, 2026|
@@ -1828,4 +1828,5 @@
 |**IBM**|[String-Pair Frequency Similarity](https://www.fastprep.io/problems/ibm-string-pair-frequency-similarity)|[![Practice][p]](https://www.fastprep.io/problems/ibm-string-pair-frequency-similarity)|Jul 30, 2026|
 |**TrueFoundry**|[Verify Words Sorted by a Custom Alphabet](https://www.fastprep.io/problems/truefoundry-verify-custom-alphabet-order)|[![Practice][p]](https://www.fastprep.io/problems/truefoundry-verify-custom-alphabet-order)|Jul 29, 2026|
 |**TrueFoundry**|[Versioned Array](https://www.fastprep.io/problems/truefoundry-versioned-array)|[![Practice][p]](https://www.fastprep.io/problems/truefoundry-versioned-array)|Jul 29, 2026|
+|**TrueFoundry**|[Interview Slot Booking](https://www.fastprep.io/problems/truefoundry-interview-slot-booking)|[![Practice][p]](https://www.fastprep.io/problems/truefoundry-interview-slot-booking)|Jul 29, 2026|
 <a id="bottom"></a>
