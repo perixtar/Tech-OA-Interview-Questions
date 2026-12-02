@@ -9,6 +9,10 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Groww**|[Sliding Window Maximum](https://www.fastprep.io/problems/groww-sliding-window-maximum)|Coding|[![Practice][p]](https://www.fastprep.io/problems/groww-sliding-window-maximum)|Sep 24, 2026|
+|**Morgan Stanley**|[Generate Strings of Length at Least Three](https://www.fastprep.io/problems/morgan-stanley-generate-strings-length-at-least-three)|Coding|[![Practice][p]](https://www.fastprep.io/problems/morgan-stanley-generate-strings-length-at-least-three)|Sep 24, 2026|
+|**Morgan Stanley**|[Three-Resource 0/1 Knapsack](https://www.fastprep.io/problems/morgan-stanley-three-resource-knapsack)|Coding|[![Practice][p]](https://www.fastprep.io/problems/morgan-stanley-three-resource-knapsack)|Sep 24, 2026|
+|**PhonePe**|[Identify Two Failing Tests From an Oracle Transcript](https://www.fastprep.io/problems/phonepe-identify-two-failing-tests-from-transcript)|Coding|[![Practice][p]](https://www.fastprep.io/problems/phonepe-identify-two-failing-tests-from-transcript)|Sep 24, 2026|
 |**Amazon**|[Get Minimum Amount](https://www.fastprep.io/problems/amazon-get-min-amount)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-get-min-amount)|Sep 24, 2026|
 |**Apple**|[Design an Asynchronous Cloud Resource API](https://www.fastprep.io/system-design/asynchronous-cloud-resource-api)|System design|[![Practice][p]](https://www.fastprep.io/system-design/asynchronous-cloud-resource-api)|Sep 24, 2026|
 |**Decagon**|[Batch API Requests with Retry Delays](https://www.fastprep.io/problems/decagon-batched-api-retries)|Coding|[![Practice][p]](https://www.fastprep.io/problems/decagon-batched-api-retries)|Sep 24, 2026|
@@ -954,8 +958,6 @@
 |**Headway**|[Fixed-Window Rate Limiter Middleware](https://www.fastprep.io/project-coding/fixed-window-rate-limiter-middleware)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/fixed-window-rate-limiter-middleware)|Aug 06, 2026|
 |**Headway**|[Repair Insurance Eligibility Status Projection](https://www.fastprep.io/project-coding/repair-insurance-eligibility-status-projection)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/repair-insurance-eligibility-status-projection)|Aug 06, 2026|
 |**TikTok**|[Distribution Center Package Allocation](https://www.fastprep.io/problems/tiktok-distribution-center-package-allocation)|Coding|[![Practice][p]](https://www.fastprep.io/problems/tiktok-distribution-center-package-allocation)|Aug 05, 2026|
-|**Netflix**|[Design Advertising Order Lifecycle Tracking](https://www.fastprep.io/system-design/advertising-order-lifecycle-tracking)|System design|[![Practice][p]](https://www.fastprep.io/system-design/advertising-order-lifecycle-tracking)|Aug 05, 2026|
-|**Netflix**|[Design an Advertising Frequency-Capping Service](https://www.fastprep.io/system-design/advertising-frequency-capping-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/advertising-frequency-capping-service)|Aug 05, 2026|
 |**TikTok**|[Concatenate Digit-wise Sums](https://www.fastprep.io/problems/tiktok-concatenate-digit-wise-sums)|Coding|[![Practice][p]](https://www.fastprep.io/problems/tiktok-concatenate-digit-wise-sums)|Aug 05, 2026|
 |**TikTok**|[Count 2x2 Submatrices by Black Cells](https://www.fastprep.io/problems/tiktok-count-black-blocks)|Coding|[![Practice][p]](https://www.fastprep.io/problems/tiktok-count-black-blocks)|Aug 05, 2026|
 |**TikTok**|[Count House Segments After Destruction](https://www.fastprep.io/problems/tiktok-count-house-segments-after-destruction)|Coding|[![Practice][p]](https://www.fastprep.io/problems/tiktok-count-house-segments-after-destruction)|Aug 05, 2026|
@@ -1738,6 +1740,4 @@
 |**Google**|[Minimum Dictionary Segments](https://www.fastprep.io/problems/google-minimum-dictionary-segments)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-minimum-dictionary-segments)|Feb 02, 2026|
 |**Apple**|[Meeting Room Request Feasibility](https://www.fastprep.io/problems/apple-meeting-room-request-feasibility)|Coding|[![Practice][p]](https://www.fastprep.io/problems/apple-meeting-room-request-feasibility)|Feb 02, 2026|
 |**Apple**|[Minimum Additional Meeting Rooms](https://www.fastprep.io/problems/apple-minimum-additional-meeting-rooms)|Coding|[![Practice][p]](https://www.fastprep.io/problems/apple-minimum-additional-meeting-rooms)|Feb 02, 2026|
-|**Google**|[Minimum Servers for Cyclic Daily Tasks](https://www.fastprep.io/problems/google-minimum-servers-for-cyclic-daily-tasks)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-minimum-servers-for-cyclic-daily-tasks)|Feb 01, 2026|
-|**Google**|[Pivot Index After Exactly One Removal](https://www.fastprep.io/problems/google-pivot-index-after-exactly-one-removal)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-pivot-index-after-exactly-one-removal)|Feb 01, 2026|
 <a id="bottom"></a>
