@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,422)](formats/coding.md) · [SQL (91)](formats/sql.md) · [System design (766)](formats/system-design.md) · [Low-level design (240)](formats/low-level-design.md) · [AI coding (244)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,422)](formats/coding.md) · [SQL (91)](formats/sql.md) · [System design (767)](formats/system-design.md) · [Low-level design (241)](formats/low-level-design.md) · [AI coding (244)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -38,6 +38,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Motive / Meta / Amazon**|[Design a Short-Video Sharing Platform](https://www.fastprep.io/system-design/short-video-sharing-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/short-video-sharing-platform)|🔥 Dec 02, 2026|
 |**DoorDash / Robinhood / Snowflake / Postman / Figma / LinkedIn / Airbnb / Nextdoor / Decagon / Amazon / Cursor / Temporal / Sumo Logic / Zip / HyperVerge / NVIDIA / Paytm / Cashfree Payments**|[Design a Scheduled Job Execution System](https://www.fastprep.io/system-design/scheduled-job-execution-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/scheduled-job-execution-system)|🔥 Dec 02, 2026|
 |**Navan / Cashfree Payments**|[Design a Calendar Availability Scheduler](https://www.fastprep.io/low-level-design/calendar-availability-scheduler)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/calendar-availability-scheduler)|🔥 Dec 02, 2026|
+|**Amazon**|[Design Real-Time Game Stats](https://www.fastprep.io/system-design/real-time-game-stats-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/real-time-game-stats-platform)|🔥 Dec 01, 2026|
 |**Pinterest / DoorDash / Patreon / The Walt Disney Company / JioStar / Meta / Amazon**|[Design an Ad Event Measurement Platform](https://www.fastprep.io/system-design/ad-event-measurement-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/ad-event-measurement-platform)|🔥 Nov 30, 2026|
 |**Rubrik**|[Design a Secure Three-Tier Web Application](https://www.fastprep.io/system-design/secure-three-tier-web-application)|System design|[![Practice][p]](https://www.fastprep.io/system-design/secure-three-tier-web-application)|🔥 Nov 30, 2026|
 |**Notion**|[Design a Dashboard of Database Widgets](https://www.fastprep.io/low-level-design/database-widget-dashboard)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/database-widget-dashboard)|🔥 Nov 29, 2026|
@@ -56,6 +57,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**OpenAI / Figma / Cresta / Tekion**|[Design an Agent Evaluation Platform](https://www.fastprep.io/system-design/agent-evaluation-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/agent-evaluation-platform)|🔥 Nov 27, 2026|
 |**Headway**|[Design a Doctor Appointment Booking and Search System](https://www.fastprep.io/system-design/doctor-appointment-booking-and-search)|System design|[![Practice][p]](https://www.fastprep.io/system-design/doctor-appointment-booking-and-search)|🔥 Nov 27, 2026|
 |**Salesforce / The Trade Desk / Morgan Stanley / Microsoft / C3.ai / Arista Networks**|[Design an Elevator Control System](https://www.fastprep.io/low-level-design/elevator-dispatch-control-domain)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/elevator-dispatch-control-domain)|🔥 Nov 27, 2026|
+|**Arista Networks**|[Design a Timing-Wheel Timer](https://www.fastprep.io/low-level-design/timing-wheel-timer)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/timing-wheel-timer)|🔥 Nov 27, 2026|
 |**OpenAI**|[Design a Fair Multiplayer Typing Race](https://www.fastprep.io/system-design/multiplayer-typing-race)|System design|[![Practice][p]](https://www.fastprep.io/system-design/multiplayer-typing-race)|🔥 Nov 26, 2026|
 |**PayPay / Stripe**|[Design a Coupon Generation and Redemption Service](https://www.fastprep.io/system-design/coupon-generation-and-redemption-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/coupon-generation-and-redemption-service)|🔥 Nov 26, 2026|
 |**Salesforce / Replit / Sarvam AI / Microsoft / Gojek / Goldman Sachs / Amazon / Blinkit / Reddit / Qualified Health AI / Suno / WhatNot / Apple**|[Design an Event-Driven Notification System](https://www.fastprep.io/system-design/event-driven-notification-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/event-driven-notification-system)|🔥 Nov 25, 2026|
@@ -1684,6 +1686,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**SentinelOne / PhonePe**|[Design a Thread-Safe Queryable Logger Library](https://www.fastprep.io/low-level-design/thread-safe-queryable-logger-library)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-queryable-logger-library)|Sep 24, 2026|
 |**Amazon**|[Capacity To Ship Packages Within D Days](https://www.fastprep.io/problems/amazon-capacity-to-ship-packages-within-d-days)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-capacity-to-ship-packages-within-d-days)|Sep 24, 2026|
 |**Amazon**|[Minimum Cost for Roads and Hospitals](https://www.fastprep.io/problems/amazon-roads-and-hospitals-minimum-cost)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-roads-and-hospitals-minimum-cost)|Sep 24, 2026|
-|**Amazon**|[Select K Paired Indices for Maximum Score](https://www.fastprep.io/problems/amazon-select-k-paired-array-score)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-select-k-paired-array-score)|Sep 24, 2026|
-|**GoodScore**|[Counting Bits](https://www.fastprep.io/problems/goodscore-counting-bits)|Coding|[![Practice][p]](https://www.fastprep.io/problems/goodscore-counting-bits)|Sep 24, 2026|
 <a id="bottom"></a>
