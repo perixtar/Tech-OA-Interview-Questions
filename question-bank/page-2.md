@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Amazon**|[Select K Paired Indices for Maximum Score](https://www.fastprep.io/problems/amazon-select-k-paired-array-score)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-select-k-paired-array-score)|Sep 24, 2026|
 |**GoodScore**|[Counting Bits](https://www.fastprep.io/problems/goodscore-counting-bits)|Coding|[![Practice][p]](https://www.fastprep.io/problems/goodscore-counting-bits)|Sep 24, 2026|
 |**GoodScore**|[Minimum Jumps to Reach Home](https://www.fastprep.io/problems/goodscore-minimum-jumps-to-reach-home)|Coding|[![Practice][p]](https://www.fastprep.io/problems/goodscore-minimum-jumps-to-reach-home)|Sep 24, 2026|
 |**Groww**|[Sliding Window Maximum](https://www.fastprep.io/problems/groww-sliding-window-maximum)|Coding|[![Practice][p]](https://www.fastprep.io/problems/groww-sliding-window-maximum)|Sep 24, 2026|
@@ -1739,5 +1740,4 @@
 |**IBM**|[Longest Balanced Binary Subarray](https://www.fastprep.io/problems/ibm-longest-balanced-binary-subarray)|Coding|[![Practice][p]](https://www.fastprep.io/problems/ibm-longest-balanced-binary-subarray)|Feb 03, 2026|
 |**Bloomberg LP**|[Binary Tree Vertical Order Traversal](https://www.fastprep.io/problems/bloomberg-binary-tree-vertical-order-traversal)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-binary-tree-vertical-order-traversal)|Feb 03, 2026|
 |**Razorpay**|[Design and Implement an ATM Machine](https://www.fastprep.io/low-level-design/atm-machine-domain)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/atm-machine-domain)|Feb 02, 2026|
-|**Google**|[Minimum Dictionary Segments](https://www.fastprep.io/problems/google-minimum-dictionary-segments)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-minimum-dictionary-segments)|Feb 02, 2026|
 <a id="bottom"></a>
