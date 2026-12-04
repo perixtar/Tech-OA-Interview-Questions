@@ -2,19 +2,22 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**767 questions**
+**770 questions**
 
 [p]: ../assets/practice-button.svg
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
+|**M&T Bank**|[Design a Vault Recovery System](https://www.fastprep.io/system-design/vault-recovery-system)|[![Practice][p]](https://www.fastprep.io/system-design/vault-recovery-system)|🔥 Dec 04, 2026|
 |**Brex**|[Design a Peer-to-Peer Money Transfer System](https://www.fastprep.io/system-design/peer-to-peer-money-transfer-system)|[![Practice][p]](https://www.fastprep.io/system-design/peer-to-peer-money-transfer-system)|🔥 Dec 03, 2026|
+|**Databricks**|[Design a Budget-Capped Book Purchase Across Many Sellers](https://www.fastprep.io/system-design/multi-seller-book-purchase-fanout)|[![Practice][p]](https://www.fastprep.io/system-design/multi-seller-book-purchase-fanout)|🔥 Dec 03, 2026|
 |**Motive / Meta / Amazon**|[Design a Short-Video Sharing Platform](https://www.fastprep.io/system-design/short-video-sharing-platform)|[![Practice][p]](https://www.fastprep.io/system-design/short-video-sharing-platform)|🔥 Dec 02, 2026|
 |**DoorDash / Robinhood / Snowflake / Postman / Figma / LinkedIn / Airbnb / Nextdoor / Decagon / Amazon / Cursor / Temporal / Sumo Logic / Zip / HyperVerge / NVIDIA / Paytm / Cashfree Payments / Nuro**|[Design a Scheduled Job Execution System](https://www.fastprep.io/system-design/scheduled-job-execution-system)|[![Practice][p]](https://www.fastprep.io/system-design/scheduled-job-execution-system)|🔥 Dec 02, 2026|
 |**OpenAI**|[Design a Fair Multiplayer Typing Race](https://www.fastprep.io/system-design/multiplayer-typing-race)|[![Practice][p]](https://www.fastprep.io/system-design/multiplayer-typing-race)|🔥 Dec 02, 2026|
 |**Mercor / Salesforce / Nuro / Rippling / Qualified Health AI / Solytics Partners**|[Design a Durable Work Orchestration Platform](https://www.fastprep.io/system-design/durable-work-orchestration-platform)|[![Practice][p]](https://www.fastprep.io/system-design/durable-work-orchestration-platform)|🔥 Dec 02, 2026|
 |**Pinterest / DoorDash / Patreon / The Walt Disney Company / JioStar / Meta / Amazon / ByteDance**|[Design an Ad Event Measurement Platform](https://www.fastprep.io/system-design/ad-event-measurement-platform)|[![Practice][p]](https://www.fastprep.io/system-design/ad-event-measurement-platform)|🔥 Dec 02, 2026|
 |**OpenAI / Sprinter Health**|[Digital Game Distribution Platform](https://www.fastprep.io/system-design/digital-game-distribution-platform)|[![Practice][p]](https://www.fastprep.io/system-design/digital-game-distribution-platform)|🔥 Dec 02, 2026|
+|**ByteDance**|[Design Identity Resolution from Third-Party Logs](https://www.fastprep.io/system-design/third-party-log-identity-resolution)|[![Practice][p]](https://www.fastprep.io/system-design/third-party-log-identity-resolution)|🔥 Dec 02, 2026|
 |**Amazon**|[Design Real-Time Game Stats](https://www.fastprep.io/system-design/real-time-game-stats-platform)|[![Practice][p]](https://www.fastprep.io/system-design/real-time-game-stats-platform)|🔥 Dec 01, 2026|
 |**Rubrik**|[Design a Secure Three-Tier Web Application](https://www.fastprep.io/system-design/secure-three-tier-web-application)|[![Practice][p]](https://www.fastprep.io/system-design/secure-three-tier-web-application)|🔥 Nov 30, 2026|
 |**OpenAI**|[Design a Device Demand-Response Control System](https://www.fastprep.io/system-design/device-demand-response-control-system)|[![Practice][p]](https://www.fastprep.io/system-design/device-demand-response-control-system)|🔥 Nov 29, 2026|
