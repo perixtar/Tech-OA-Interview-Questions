@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Amazon**|[Minimum Cost for Roads and Hospitals](https://www.fastprep.io/problems/amazon-roads-and-hospitals-minimum-cost)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-roads-and-hospitals-minimum-cost)|Sep 24, 2026|
 |**Amazon**|[Select K Paired Indices for Maximum Score](https://www.fastprep.io/problems/amazon-select-k-paired-array-score)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-select-k-paired-array-score)|Sep 24, 2026|
 |**GoodScore**|[Counting Bits](https://www.fastprep.io/problems/goodscore-counting-bits)|Coding|[![Practice][p]](https://www.fastprep.io/problems/goodscore-counting-bits)|Sep 24, 2026|
 |**GoodScore**|[Minimum Jumps to Reach Home](https://www.fastprep.io/problems/goodscore-minimum-jumps-to-reach-home)|Coding|[![Practice][p]](https://www.fastprep.io/problems/goodscore-minimum-jumps-to-reach-home)|Sep 24, 2026|
@@ -1103,7 +1104,6 @@
 |**Spotnana**|[Minimize Maximum Pilot Workload](https://www.fastprep.io/problems/spotnana-minimize-maximum-pilot-workload)|Coding|[![Practice][p]](https://www.fastprep.io/problems/spotnana-minimize-maximum-pilot-workload)|Jul 27, 2026|
 |**Amazon**|[Resolve Task Dependencies](https://www.fastprep.io/problems/amazon-resolve-task-dependencies)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-resolve-task-dependencies)|Jul 27, 2026|
 |**Optiver**|[Design a News Subscription Processing Engine](https://www.fastprep.io/system-design/news-subscription-processing-engine)|System design|[![Practice][p]](https://www.fastprep.io/system-design/news-subscription-processing-engine)|Jul 27, 2026|
-|**Brex**|[Design a Peer-to-Peer Money Transfer System](https://www.fastprep.io/system-design/peer-to-peer-money-transfer-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/peer-to-peer-money-transfer-system)|Jul 27, 2026|
 |**Distyl AI**|[Design an Iterative Compound-LLM Defense Generator](https://www.fastprep.io/system-design/iterative-compound-llm-defense-generator)|System design|[![Practice][p]](https://www.fastprep.io/system-design/iterative-compound-llm-defense-generator)|Jul 27, 2026|
 |**Hudson River Trading**|[Design Shared NFS Read Acceleration](https://www.fastprep.io/system-design/shared-nfs-read-acceleration)|System design|[![Practice][p]](https://www.fastprep.io/system-design/shared-nfs-read-acceleration)|Jul 27, 2026|
 |**Coinbase / Airbnb**|[In-Memory Database](https://www.fastprep.io/project-coding/in-memory-database)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/in-memory-database)|Jul 27, 2026|
