@@ -9,6 +9,10 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Palantir**|[Design a Farm Pest Alert System](https://www.fastprep.io/system-design/farm-pest-alert-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/farm-pest-alert-system)|Oct 25, 2022|
+|**Palantir**|[Design an Airline Aircraft Assignment Planner](https://www.fastprep.io/system-design/airline-aircraft-assignment-planner)|System design|[![Practice][p]](https://www.fastprep.io/system-design/airline-aircraft-assignment-planner)|Oct 25, 2022|
+|**Palantir**|[Minimum Calls for Repeated API Lookups](https://www.fastprep.io/problems/palantir-minimum-repeated-api-calls)|Coding|[![Practice][p]](https://www.fastprep.io/problems/palantir-minimum-repeated-api-calls)|Oct 25, 2022|
+|**Bloomberg LP**|[Add Two Numbers](https://www.fastprep.io/problems/bloomberg-add-two-numbers)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-add-two-numbers)|Oct 24, 2022|
 |**Bloomberg LP**|[Merge Sorted Array](https://www.fastprep.io/problems/bloomberg-merge-sorted-array)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-merge-sorted-array)|Oct 24, 2022|
 |**Optiver**|[Dynamic Future Pricing](https://www.fastprep.io/problems/optiver-future-pricing)|Coding|[![Practice][p]](https://www.fastprep.io/problems/optiver-future-pricing)|Oct 21, 2022|
 |**ZipRecruiter**|[Design Candidate Saved-Search Alerts](https://www.fastprep.io/system-design/candidate-saved-search-alerts)|System design|[![Practice][p]](https://www.fastprep.io/system-design/candidate-saved-search-alerts)|Oct 21, 2022|
@@ -537,6 +541,7 @@
 |**Bloomberg LP**|[Furthest Episode Meeting a Completion Threshold](https://www.fastprep.io/problems/bloomberg-series-episode-completion-threshold)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-series-episode-completion-threshold)|May 07, 2018|
 |**Headlands Technologies**|[Design an Incremental Lattice Coverage Tracker](https://www.fastprep.io/low-level-design/lattice-segment-coverage-tracker)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/lattice-segment-coverage-tracker)|Apr 17, 2018|
 |**Zillow**|[Design a Mobile Chat App](https://www.fastprep.io/system-design/mobile-chat-app)|System design|[![Practice][p]](https://www.fastprep.io/system-design/mobile-chat-app)|Apr 01, 2018|
+|**Zillow**|[Design a Mobile Contacts App](https://www.fastprep.io/system-design/mobile-contacts-app)|System design|[![Practice][p]](https://www.fastprep.io/system-design/mobile-contacts-app)|Apr 01, 2018|
 |**Intuit**|[Earliest Concurrent Workflow Stages](https://www.fastprep.io/problems/intuit-earliest-workflow-stages)|Coding|[![Practice][p]](https://www.fastprep.io/problems/intuit-earliest-workflow-stages)|Nov 02, 2017|
 |**Intuit**|[Bounding Coordinates of Rectangular Regions](https://www.fastprep.io/problems/intuit-rectangular-region-bounds)|Coding|[![Practice][p]](https://www.fastprep.io/problems/intuit-rectangular-region-bounds)|Nov 02, 2017|
 |**Intuit**|[Department Headcounts and External Friendships](https://www.fastprep.io/problems/intuit-department-friendship-stats)|Coding|[![Practice][p]](https://www.fastprep.io/problems/intuit-department-friendship-stats)|Oct 25, 2017|
@@ -554,5 +559,6 @@
 |**Intuit**|[Count Pasture Animal Arrangements](https://www.fastprep.io/problems/intuit-pasture-animal-arrangements)|Coding|[![Practice][p]](https://www.fastprep.io/problems/intuit-pasture-animal-arrangements)|Feb 08, 2016|
 |**Morgan Stanley**|[Design Employee Username and Birth Date Rules](https://www.fastprep.io/low-level-design/employee-username-birthdate-rules)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/employee-username-birthdate-rules)|Oct 10, 2015|
 |**Xilinx**|[Clocked Counter with Reset and Enable](https://www.fastprep.io/problems/xilinx-clocked-counter)|Coding|[![Practice][p]](https://www.fastprep.io/problems/xilinx-clocked-counter)|Apr 21, 2015|
+|**Zillow**|[Design Memory-Efficient Loading of a Large Dataset](https://www.fastprep.io/system-design/memory-efficient-large-dataset-load)|System design|[![Practice][p]](https://www.fastprep.io/system-design/memory-efficient-large-dataset-load)|Apr 01, 2015|
 |**Morgan Stanley**|[Design Stateful Shopping Cart Lines](https://www.fastprep.io/low-level-design/stateful-shopping-cart-lines)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/stateful-shopping-cart-lines)|Sep 14, 2014|
 <a id="bottom"></a>
