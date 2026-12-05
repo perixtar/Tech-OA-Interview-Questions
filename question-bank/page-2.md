@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**OpenAI**|[One-Nearest-Neighbor Classification with Manhattan Distance](https://www.fastprep.io/problems/openai-one-nearest-neighbor-manhattan-distance)|Coding|[![Practice][p]](https://www.fastprep.io/problems/openai-one-nearest-neighbor-manhattan-distance)|Sep 24, 2026|
 |**Airbnb**|[Task Management System](https://www.fastprep.io/problems/airbnb-task-management-system)|Coding|[![Practice][p]](https://www.fastprep.io/problems/airbnb-task-management-system)|Sep 24, 2026|
 |**New Relic**|[Basic String Compression with Length Guard](https://www.fastprep.io/problems/new-relic-basic-string-compression)|Coding|[![Practice][p]](https://www.fastprep.io/problems/new-relic-basic-string-compression)|Sep 24, 2026|
 |**New Relic**|[Longest Increasing Path in a Matrix](https://www.fastprep.io/problems/new-relic-longest-increasing-path-in-matrix)|Coding|[![Practice][p]](https://www.fastprep.io/problems/new-relic-longest-increasing-path-in-matrix)|Sep 24, 2026|
@@ -273,7 +274,6 @@
 |**Gatik AI**|[Design a Configurable Point-Cloud Transformation Pipeline](https://www.fastprep.io/low-level-design/configurable-point-cloud-transformation-pipeline)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/configurable-point-cloud-transformation-pipeline)|Sep 16, 2026|
 |**Airbnb**|[Design a Booking-Lifecycle Metrics Model](https://www.fastprep.io/system-design/booking-lifecycle-metrics-model)|System design|[![Practice][p]](https://www.fastprep.io/system-design/booking-lifecycle-metrics-model)|Sep 16, 2026|
 |**Amazon**|[Design a Music Click-Through Prediction Platform](https://www.fastprep.io/system-design/music-click-through-rate-prediction-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/music-click-through-rate-prediction-platform)|Sep 16, 2026|
-|**Latent**|[Design a Prior-Authorization Worklist and Digest](https://www.fastprep.io/system-design/prior-authorization-worklist-and-digest)|System design|[![Practice][p]](https://www.fastprep.io/system-design/prior-authorization-worklist-and-digest)|Sep 16, 2026|
 |**ByteDance**|[Design Multi-Tenant Agent Quota Accounting](https://www.fastprep.io/system-design/multi-tenant-agent-quota-accounting)|System design|[![Practice][p]](https://www.fastprep.io/system-design/multi-tenant-agent-quota-accounting)|Sep 16, 2026|
 |**LinkedIn**|[Malicious IP Traffic Filtering Platform](https://www.fastprep.io/system-design/malicious-ip-traffic-filtering-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/malicious-ip-traffic-filtering-platform)|Sep 16, 2026|
 |**IBM**|[Minimum Additions to Make a Valid ABC String](https://www.fastprep.io/problems/ibm-minimum-additions-to-make-valid-abc-string)|Coding|[![Practice][p]](https://www.fastprep.io/problems/ibm-minimum-additions-to-make-valid-abc-string)|Sep 16, 2026|
