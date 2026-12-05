@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**778 questions**
+**779 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -17,6 +17,7 @@
 |**Oracle / Retell AI / Apple / Google / Walmart / Flipkart / Globalization Partners / Amazon / Reddit / Atlassian / Snowflake / Tennr / Teradata / Securonix / slice / Decagon / WisdomAI / Pinterest**|[Design a Distributed Rate Limiter](https://www.fastprep.io/system-design/distributed-rate-limiter)|[![Practice][p]](https://www.fastprep.io/system-design/distributed-rate-limiter)|🔥 Dec 04, 2026|
 |**OpenAI**|[Design a Cloud Coding Workspace](https://www.fastprep.io/system-design/cloud-coding-workspace)|[![Practice][p]](https://www.fastprep.io/system-design/cloud-coding-workspace)|🔥 Dec 04, 2026|
 |**Careem / Cohesity / NVIDIA / LinkedIn / WisdomAI**|[Design a Highly Available Distributed Key-Value Store](https://www.fastprep.io/system-design/highly-available-distributed-key-value-store)|[![Practice][p]](https://www.fastprep.io/system-design/highly-available-distributed-key-value-store)|🔥 Dec 04, 2026|
+|**Harvey**|[Design an LLM Provider Gateway with Product Priorities](https://www.fastprep.io/system-design/priority-aware-llm-provider-gateway)|[![Practice][p]](https://www.fastprep.io/system-design/priority-aware-llm-provider-gateway)|🔥 Dec 04, 2026|
 |**Brex**|[Design a Peer-to-Peer Money Transfer System](https://www.fastprep.io/system-design/peer-to-peer-money-transfer-system)|[![Practice][p]](https://www.fastprep.io/system-design/peer-to-peer-money-transfer-system)|🔥 Dec 03, 2026|
 |**Databricks**|[Design a Budget-Capped Book Purchase Across Many Sellers](https://www.fastprep.io/system-design/multi-seller-book-purchase-fanout)|[![Practice][p]](https://www.fastprep.io/system-design/multi-seller-book-purchase-fanout)|🔥 Dec 03, 2026|
 |**Pinterest / Apple**|[Design a Real-Time Category Leaderboard](https://www.fastprep.io/system-design/real-time-category-leaderboard)|[![Practice][p]](https://www.fastprep.io/system-design/real-time-category-leaderboard)|🔥 Dec 03, 2026|

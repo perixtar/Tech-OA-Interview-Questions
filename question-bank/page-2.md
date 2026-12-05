@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Oracle**|[Valid Parentheses](https://www.fastprep.io/problems/oracle-valid-parentheses)|Coding|[![Practice][p]](https://www.fastprep.io/problems/oracle-valid-parentheses)|Sep 24, 2026|
 |**Oracle**|[Valid Parenthesis String](https://www.fastprep.io/problems/oracle-valid-parenthesis-string)|Coding|[![Practice][p]](https://www.fastprep.io/problems/oracle-valid-parenthesis-string)|Sep 24, 2026|
 |**Pylon**|[Render SQL with a Query Builder](https://www.fastprep.io/problems/pylon-sql-query-builder)|Coding|[![Practice][p]](https://www.fastprep.io/problems/pylon-sql-query-builder)|Sep 24, 2026|
 |**OpenAI**|[One-Nearest-Neighbor Classification with Manhattan Distance](https://www.fastprep.io/problems/openai-one-nearest-neighbor-manhattan-distance)|Coding|[![Practice][p]](https://www.fastprep.io/problems/openai-one-nearest-neighbor-manhattan-distance)|Sep 24, 2026|
