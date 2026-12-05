@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank) · [Next →](coding-page-2.md)
 
-**4,432 questions**
+**4,438 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -10,6 +10,14 @@
 | :-- | :-- | :-: | :-- |
 |**Salesforce**|[Count Subarrays With Product Equal to K](https://www.fastprep.io/problems/salesforce-count-subarrays-product-equals-k)|[![Practice][p]](https://www.fastprep.io/problems/salesforce-count-subarrays-product-equals-k)|🔥 Dec 01, 2026|
 |**Stripe**|[Deployment Window Scheduler](https://www.fastprep.io/problems/stripe-deployment-window-scheduler)|[![Practice][p]](https://www.fastprep.io/problems/stripe-deployment-window-scheduler)|🔥 Nov 30, 2026|
+|**Breeze**|[Parking Fee Calculator](https://www.fastprep.io/problems/breeze-parking-fee-calculator)|[![Practice][p]](https://www.fastprep.io/problems/breeze-parking-fee-calculator)|🔥 Nov 27, 2026|
+|**Shopify**|[Card Game: Best First-Player Score](https://www.fastprep.io/problems/shopify-optimal-first-player-card-score)|[![Practice][p]](https://www.fastprep.io/problems/shopify-optimal-first-player-card-score)|🔥 Nov 27, 2026|
+|**Shopify**|[Polynomial Coefficients](https://www.fastprep.io/problems/shopify-simplify-quadratic-expression)|[![Practice][p]](https://www.fastprep.io/problems/shopify-simplify-quadratic-expression)|🔥 Nov 27, 2026|
+|**Shopify**|[Macaron Order with Set Discounts](https://www.fastprep.io/problems/shopify-macaron-order-price)|[![Practice][p]](https://www.fastprep.io/problems/shopify-macaron-order-price)|🔥 Nov 27, 2026|
+|**Stripe**|[Split Tender Part 2 - Expiration Dates](https://www.fastprep.io/problems/stripe-split-tender-expiration-dates)|[![Practice][p]](https://www.fastprep.io/problems/stripe-split-tender-expiration-dates)|🔥 Nov 27, 2026|
+|**Stripe**|[Split Tender Part 3 - Surcharges](https://www.fastprep.io/problems/stripe-split-tender-surcharges)|[![Practice][p]](https://www.fastprep.io/problems/stripe-split-tender-surcharges)|🔥 Nov 27, 2026|
+|**Stripe**|[Split Tender Part 4 - Refunds](https://www.fastprep.io/problems/stripe-split-tender-payments-with-refunds)|[![Practice][p]](https://www.fastprep.io/problems/stripe-split-tender-payments-with-refunds)|🔥 Nov 27, 2026|
+|**Stripe**|[Split Tender Part 1 - Basic Split Tendering](https://www.fastprep.io/problems/stripe-split-tender-basic)|[![Practice][p]](https://www.fastprep.io/problems/stripe-split-tender-basic)|🔥 Nov 27, 2026|
 |**Amazon**|[Lexicographically Largest Identifier](https://www.fastprep.io/problems/amazon-lexicographically-largest-identifier)|[![Practice][p]](https://www.fastprep.io/problems/amazon-lexicographically-largest-identifier)|🔥 Nov 26, 2026|
 |**Duolingo**|[Group Timestamps into Consecutive-Day Intervals](https://www.fastprep.io/problems/duolingo-consecutive-active-day-intervals)|[![Practice][p]](https://www.fastprep.io/problems/duolingo-consecutive-active-day-intervals)|🔥 Nov 22, 2026|
 |**Nutanix**|[Print FooBar Alternately](https://www.fastprep.io/problems/nutanix-print-foobar-alternately)|[![Practice][p]](https://www.fastprep.io/problems/nutanix-print-foobar-alternately)|🔥 Nov 21, 2026|
@@ -42,6 +50,7 @@
 |**Snap Inc.**|[Render an Org Chart and Find Skip-Level Pairs](https://www.fastprep.io/problems/snap-inc-org-chart-and-skip-level-pairs)|[![Practice][p]](https://www.fastprep.io/problems/snap-inc-org-chart-and-skip-level-pairs)|🆕 Nov 20, 2026|
 |**Rippling**|[Filter, Sort, and Deduplicate Scheduled Tasks](https://www.fastprep.io/problems/rippling-filter-sort-and-deduplicate-tasks)|[![Practice][p]](https://www.fastprep.io/problems/rippling-filter-sort-and-deduplicate-tasks)|🆕 Nov 20, 2026|
 |**WhatNot**|[Merge Sorted Squares of Two Arrays](https://www.fastprep.io/problems/whatnot-merge-sorted-squares-two-arrays)|[![Practice][p]](https://www.fastprep.io/problems/whatnot-merge-sorted-squares-two-arrays)|🆕 Nov 20, 2026|
+|**Amazon**|[Maximize K-Element AND with an Increment Budget](https://www.fastprep.io/problems/amazon-maximize-k-element-and-with-increment-budget)|[![Practice][p]](https://www.fastprep.io/problems/amazon-maximize-k-element-and-with-increment-budget)|🆕 Nov 20, 2026|
 |**LinkedIn**|[Allocate Mailboxes with Squared Distance](https://www.fastprep.io/problems/linkedin-allocate-mailboxes-squared-distance)|[![Practice][p]](https://www.fastprep.io/problems/linkedin-allocate-mailboxes-squared-distance)|🆕 Nov 19, 2026|
 |**LinkedIn**|[Merge Two Sorted Lists](https://www.fastprep.io/problems/linkedin-merge-two-sorted-lists)|[![Practice][p]](https://www.fastprep.io/problems/linkedin-merge-two-sorted-lists)|🆕 Nov 19, 2026|
 |**Adobe**|[Base Unit Conversions](https://www.fastprep.io/problems/adobe-base-unit-conversions)|[![Practice][p]](https://www.fastprep.io/problems/adobe-base-unit-conversions)|🆕 Nov 19, 2026|
@@ -63,7 +72,6 @@
 |**Stripe**|[Request Routing System](https://www.fastprep.io/problems/stripe-request-routing-system)|[![Practice][p]](https://www.fastprep.io/problems/stripe-request-routing-system)|🆕 Nov 19, 2026|
 |**Amazon**|[Top K Frequent Elements](https://www.fastprep.io/problems/amazon-top-k-frequent-elements)|[![Practice][p]](https://www.fastprep.io/problems/amazon-top-k-frequent-elements)|🆕 Nov 19, 2026|
 |**IBM**|[Last Object Exit Time](https://www.fastprep.io/problems/ibm-last-object-exit-time)|[![Practice][p]](https://www.fastprep.io/problems/ibm-last-object-exit-time)|🆕 Nov 19, 2026|
-|**Amazon**|[Maximize K-Element AND with an Increment Budget](https://www.fastprep.io/problems/amazon-maximize-k-element-and-with-increment-budget)|[![Practice][p]](https://www.fastprep.io/problems/amazon-maximize-k-element-and-with-increment-budget)|🆕 Nov 19, 2026|
 |**Reddit**|[Straight-Line Word Search](https://www.fastprep.io/problems/reddit-straight-line-word-search)|[![Practice][p]](https://www.fastprep.io/problems/reddit-straight-line-word-search)|🆕 Nov 19, 2026|
 |**Databricks**|[Rolling Hit Counter](https://www.fastprep.io/problems/databricks-rolling-hit-counter)|[![Practice][p]](https://www.fastprep.io/problems/databricks-rolling-hit-counter)|🆕 Nov 19, 2026|
 |**Adyen**|[Search and Format Contacts](https://www.fastprep.io/problems/adyen-search-and-format-contacts)|[![Practice][p]](https://www.fastprep.io/problems/adyen-search-and-format-contacts)|🆕 Nov 18, 2026|
@@ -225,7 +233,6 @@
 |**Squarepoint Capital**|[Probability of Consecutive Heads](https://www.fastprep.io/problems/squarepoint-consecutive-heads-probability)|[![Practice][p]](https://www.fastprep.io/problems/squarepoint-consecutive-heads-probability)|🆕 Nov 01, 2026|
 |**Google**|[Serialize and Deserialize a Binary Tree](https://www.fastprep.io/problems/google-serialize-deserialize-binary-tree)|[![Practice][p]](https://www.fastprep.io/problems/google-serialize-deserialize-binary-tree)|🆕 Nov 01, 2026|
 |**Snowflake**|[LFU Cache](https://www.fastprep.io/problems/snowflake-lfu-cache)|[![Practice][p]](https://www.fastprep.io/problems/snowflake-lfu-cache)|🆕 Nov 01, 2026|
-|**Stripe**|[Split Tender Part 4 - Refunds](https://www.fastprep.io/problems/stripe-split-tender-payments-with-refunds)|[![Practice][p]](https://www.fastprep.io/problems/stripe-split-tender-payments-with-refunds)|🆕 Nov 01, 2026|
 |**Amazon**|[Maximum Sum Among Longest Root-to-Leaf Paths](https://www.fastprep.io/problems/amazon-longest-root-to-leaf-path-sum)|[![Practice][p]](https://www.fastprep.io/problems/amazon-longest-root-to-leaf-path-sum)|🆕 Oct 31, 2026|
 |**Amazon**|[Minimum Swaps to Group Circular Ones](https://www.fastprep.io/problems/amazon-minimum-swaps-group-circular-ones)|[![Practice][p]](https://www.fastprep.io/problems/amazon-minimum-swaps-group-circular-ones)|🆕 Oct 31, 2026|
 |**Citadel**|[Square Root Function](https://www.fastprep.io/problems/citadel-square-root)|[![Practice][p]](https://www.fastprep.io/problems/citadel-square-root)|🆕 Oct 31, 2026|
@@ -520,7 +527,6 @@
 |**Rippling**|[Delivery Cost Tracker](https://www.fastprep.io/problems/rippling-delivery-cost-tracker)|[![Practice][p]](https://www.fastprep.io/problems/rippling-delivery-cost-tracker)|Oct 14, 2026|
 |**Capital One**|[Check Array Arithmetic Expressions](https://www.fastprep.io/problems/capital-one-check-array-arithmetic-expressions)|[![Practice][p]](https://www.fastprep.io/problems/capital-one-check-array-arithmetic-expressions)|Oct 14, 2026|
 |**Cresta**|[Dynamic Least-Loaded Job Dispatcher](https://www.fastprep.io/problems/cresta-dynamic-job-dispatcher)|[![Practice][p]](https://www.fastprep.io/problems/cresta-dynamic-job-dispatcher)|Oct 14, 2026|
-|**Stripe**|[Split Tender Transactions Part 1 - Basic Split Tendering](https://www.fastprep.io/problems/stripe-split-tender-basic)|[![Practice][p]](https://www.fastprep.io/problems/stripe-split-tender-basic)|Oct 14, 2026|
 |**Robinhood**|[Top Ten Most Frequent Words in a Book](https://www.fastprep.io/problems/robinhood-top-ten-book-word-frequencies)|[![Practice][p]](https://www.fastprep.io/problems/robinhood-top-ten-book-word-frequencies)|Oct 14, 2026|
 |**Retool**|[Maximum Profit with Exactly One Stock Transaction](https://www.fastprep.io/problems/retool-exactly-one-stock-transaction)|[![Practice][p]](https://www.fastprep.io/problems/retool-exactly-one-stock-transaction)|Oct 14, 2026|
 |**Capital One**|[Rotate Matrix Over Diagonals](https://www.fastprep.io/problems/capitalone-rotate-matrix-over-diagonals)|[![Practice][p]](https://www.fastprep.io/problems/capitalone-rotate-matrix-over-diagonals)|Oct 14, 2026|
@@ -1823,10 +1829,4 @@
 |**Adobe**|[Count Occurrences in a Sorted Array](https://www.fastprep.io/problems/adobe-count-occurrences-in-sorted-array)|[![Practice][p]](https://www.fastprep.io/problems/adobe-count-occurrences-in-sorted-array)|Jul 30, 2026|
 |**Adobe**|[Trie: Add and Search Words](https://www.fastprep.io/problems/adobe-trie-add-and-search-words)|[![Practice][p]](https://www.fastprep.io/problems/adobe-trie-add-and-search-words)|Jul 30, 2026|
 |**Microsoft**|[Maximum Score with Prime Jumps](https://www.fastprep.io/problems/microsoft-maximum-score-with-prime-jumps)|[![Practice][p]](https://www.fastprep.io/problems/microsoft-maximum-score-with-prime-jumps)|Jul 30, 2026|
-|**Visa**|[Connected Groups](https://www.fastprep.io/problems/visa-connected-groups)|[![Practice][p]](https://www.fastprep.io/problems/visa-connected-groups)|Jul 30, 2026|
-|**Visa**|[Perfect Substrings](https://www.fastprep.io/problems/visa-perfect-substring)|[![Practice][p]](https://www.fastprep.io/problems/visa-perfect-substring)|Jul 30, 2026|
-|**Oracle**|[Alphabetically Maximum Substring](https://www.fastprep.io/problems/oracle-alphabetically-maximum-substring)|[![Practice][p]](https://www.fastprep.io/problems/oracle-alphabetically-maximum-substring)|Jul 30, 2026|
-|**StackAdapt**|[Nested Recipe Inventory Manager](https://www.fastprep.io/problems/stackadapt-nested-recipe-inventory-manager)|[![Practice][p]](https://www.fastprep.io/problems/stackadapt-nested-recipe-inventory-manager)|Jul 30, 2026|
-|**Snowflake**|[Distributed Tree Counting State Machine](https://www.fastprep.io/problems/snowflake-distributed-tree-counting-state-machine)|[![Practice][p]](https://www.fastprep.io/problems/snowflake-distributed-tree-counting-state-machine)|Jul 30, 2026|
-|**Snowflake**|[Maximum Number of Events That Can Be Attended](https://www.fastprep.io/problems/snowflake-maximum-number-of-events-that-can-be-attended)|[![Practice][p]](https://www.fastprep.io/problems/snowflake-maximum-number-of-events-that-can-be-attended)|Jul 30, 2026|
 <a id="bottom"></a>
