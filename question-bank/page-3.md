@@ -9,6 +9,8 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**OpenAI**|[Build a Toast Notification System](https://www.fastprep.io/project-coding/openai-toast-notification-system)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/openai-toast-notification-system)|Feb 09, 2026|
+|**Wells Fargo**|[Count Server Replacements](https://www.fastprep.io/problems/wellsfargo-count-server-replacements)|Coding|[![Practice][p]](https://www.fastprep.io/problems/wellsfargo-count-server-replacements)|Feb 08, 2026|
 |**Wells Fargo**|[Minimum Remaining Length](https://www.fastprep.io/problems/wellsfargo-minimum-remaining-length)|Coding|[![Practice][p]](https://www.fastprep.io/problems/wellsfargo-minimum-remaining-length)|Feb 08, 2026|
 |**Google**|[Design a Chatbot over Tables and Documents](https://www.fastprep.io/system-design/grounded-chatbot-over-tables-and-documents)|System design|[![Practice][p]](https://www.fastprep.io/system-design/grounded-chatbot-over-tables-and-documents)|Feb 08, 2026|
 |**ZipRecruiter**|[Restaurant Vote Leaders](https://www.fastprep.io/problems/ziprecruiter-restaurant-vote-leaders)|Coding|[![Practice][p]](https://www.fastprep.io/problems/ziprecruiter-restaurant-vote-leaders)|Feb 08, 2026|
@@ -1845,6 +1847,4 @@
 |**Expedia**|[Palindrome-Rearrangeable Pairs](https://www.fastprep.io/problems/expedia-count-palindrome-rearrangeable-pairs)|Coding|[![Practice][p]](https://www.fastprep.io/problems/expedia-count-palindrome-rearrangeable-pairs)|Nov 28, 2022|
 |**Bloomberg LP**|[Next Permutation](https://www.fastprep.io/problems/bloomberg-next-permutation)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-next-permutation)|Nov 28, 2022|
 |**Expedia**|[Partition into Equal-Sum Subsets](https://www.fastprep.io/problems/expedia-partition-equal-subset-sum)|Coding|[![Practice][p]](https://www.fastprep.io/problems/expedia-partition-equal-subset-sum)|Nov 24, 2022|
-|**Bloomberg LP**|[Design Capacity-Weighted Cache Routing](https://www.fastprep.io/system-design/capacity-weighted-cache-routing)|System design|[![Practice][p]](https://www.fastprep.io/system-design/capacity-weighted-cache-routing)|Nov 21, 2022|
-|**Expedia**|[Efficient Teams](https://www.fastprep.io/problems/expedia-efficient-teams)|Coding|[![Practice][p]](https://www.fastprep.io/problems/expedia-efficient-teams)|Nov 15, 2022|
 <a id="bottom"></a>

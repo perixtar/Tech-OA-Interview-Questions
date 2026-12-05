@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,438)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (778)](formats/system-design.md) · [Low-level design (241)](formats/low-level-design.md) · [AI coding (244)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,438)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (778)](formats/system-design.md) · [Low-level design (242)](formats/low-level-design.md) · [AI coding (244)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -47,6 +47,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Databricks**|[Design a Budget-Capped Book Purchase Across Many Sellers](https://www.fastprep.io/system-design/multi-seller-book-purchase-fanout)|System design|[![Practice][p]](https://www.fastprep.io/system-design/multi-seller-book-purchase-fanout)|🔥 Dec 03, 2026|
 |**Pinterest / Apple**|[Design a Real-Time Category Leaderboard](https://www.fastprep.io/system-design/real-time-category-leaderboard)|System design|[![Practice][p]](https://www.fastprep.io/system-design/real-time-category-leaderboard)|🔥 Dec 03, 2026|
 |**Latent**|[Design a Prior-Authorization Worklist and Digest](https://www.fastprep.io/system-design/prior-authorization-worklist-and-digest)|System design|[![Practice][p]](https://www.fastprep.io/system-design/prior-authorization-worklist-and-digest)|🔥 Dec 03, 2026|
+|**Flipkart**|[Smart Home Automation System](https://www.fastprep.io/low-level-design/smart-home-automation-system)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/smart-home-automation-system)|🔥 Dec 03, 2026|
 |**Amazon**|[Design a Pizza Ordering Domain](https://www.fastprep.io/low-level-design/pizza-order-domain)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/pizza-order-domain)|🔥 Dec 02, 2026|
 |**Motive / Meta / Amazon**|[Design a Short-Video Sharing Platform](https://www.fastprep.io/system-design/short-video-sharing-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/short-video-sharing-platform)|🔥 Dec 02, 2026|
 |**DoorDash / Robinhood / Snowflake / Postman / Figma / LinkedIn / Airbnb / Nextdoor / Decagon / Amazon / Cursor / Temporal / Sumo Logic / Zip / HyperVerge / NVIDIA / Paytm / Cashfree Payments / Nuro**|[Design a Scheduled Job Execution System](https://www.fastprep.io/system-design/scheduled-job-execution-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/scheduled-job-execution-system)|🔥 Dec 02, 2026|
@@ -1685,6 +1686,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Oracle**|[TTL Cache Operations](https://www.fastprep.io/problems/oracle-ttl-cache-operations)|Coding|[![Practice][p]](https://www.fastprep.io/problems/oracle-ttl-cache-operations)|Sep 24, 2026|
 |**Meta**|[Multi-Head Attention Forward Pass](https://www.fastprep.io/problems/meta-multi-head-attention-forward)|Coding|[![Practice][p]](https://www.fastprep.io/problems/meta-multi-head-attention-forward)|Sep 24, 2026|
 |**Oracle**|[Valid Parentheses](https://www.fastprep.io/problems/oracle-valid-parentheses)|Coding|[![Practice][p]](https://www.fastprep.io/problems/oracle-valid-parentheses)|Sep 24, 2026|
-|**Oracle**|[Valid Parenthesis String](https://www.fastprep.io/problems/oracle-valid-parenthesis-string)|Coding|[![Practice][p]](https://www.fastprep.io/problems/oracle-valid-parenthesis-string)|Sep 24, 2026|
-|**Pylon**|[Render SQL with a Query Builder](https://www.fastprep.io/problems/pylon-sql-query-builder)|Coding|[![Practice][p]](https://www.fastprep.io/problems/pylon-sql-query-builder)|Sep 24, 2026|
 <a id="bottom"></a>
