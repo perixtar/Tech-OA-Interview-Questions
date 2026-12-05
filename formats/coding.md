@@ -2,12 +2,15 @@
 
 [← Back to all questions](../README.md#question-bank) · [Next →](coding-page-2.md)
 
-**4,422 questions**
+**4,425 questions**
 
 [p]: ../assets/practice-button.svg
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
+|**Amazon**|[Lexicographically Largest Identifier](https://www.fastprep.io/problems/amazon-lexicographically-largest-identifier)|[![Practice][p]](https://www.fastprep.io/problems/amazon-lexicographically-largest-identifier)|🔥 Nov 26, 2026|
+|**Duolingo**|[Group Timestamps into Consecutive-Day Intervals](https://www.fastprep.io/problems/duolingo-consecutive-active-day-intervals)|[![Practice][p]](https://www.fastprep.io/problems/duolingo-consecutive-active-day-intervals)|🔥 Nov 22, 2026|
+|**Nutanix**|[Print FooBar Alternately](https://www.fastprep.io/problems/nutanix-print-foobar-alternately)|[![Practice][p]](https://www.fastprep.io/problems/nutanix-print-foobar-alternately)|🔥 Nov 21, 2026|
 |**Airbnb**|[Shortest Uncommon Substring](https://www.fastprep.io/problems/airbnb-shortest-uncommon-substring)|[![Practice][p]](https://www.fastprep.io/problems/airbnb-shortest-uncommon-substring)|🔥 Nov 21, 2026|
 |**Amazon**|[Serialize and Deserialize a Binary Tree](https://www.fastprep.io/problems/amazon-serialize-deserialize-binary-tree)|[![Practice][p]](https://www.fastprep.io/problems/amazon-serialize-deserialize-binary-tree)|🔥 Nov 21, 2026|
 |**Cerebras**|[Minimum Number of Frogs Croaking](https://www.fastprep.io/problems/cerebras-minimum-number-of-frogs-croaking)|[![Practice][p]](https://www.fastprep.io/problems/cerebras-minimum-number-of-frogs-croaking)|🔥 Nov 21, 2026|
@@ -1826,7 +1829,4 @@
 |**Databricks**|[Key-Value Store with Hit Counter](https://www.fastprep.io/problems/databricks-key-value-store-with-hit-counter)|[![Practice][p]](https://www.fastprep.io/problems/databricks-key-value-store-with-hit-counter)|Jul 30, 2026|
 |**Oracle**|[Best Time to Buy and Sell Stock](https://www.fastprep.io/problems/oracle-best-time-to-buy-and-sell-stock)|[![Practice][p]](https://www.fastprep.io/problems/oracle-best-time-to-buy-and-sell-stock)|Jul 30, 2026|
 |**IBM**|[String-Pair Frequency Similarity](https://www.fastprep.io/problems/ibm-string-pair-frequency-similarity)|[![Practice][p]](https://www.fastprep.io/problems/ibm-string-pair-frequency-similarity)|Jul 30, 2026|
-|**TrueFoundry**|[Verify Words Sorted by a Custom Alphabet](https://www.fastprep.io/problems/truefoundry-verify-custom-alphabet-order)|[![Practice][p]](https://www.fastprep.io/problems/truefoundry-verify-custom-alphabet-order)|Jul 29, 2026|
-|**TrueFoundry**|[Versioned Array](https://www.fastprep.io/problems/truefoundry-versioned-array)|[![Practice][p]](https://www.fastprep.io/problems/truefoundry-versioned-array)|Jul 29, 2026|
-|**TrueFoundry**|[Interview Slot Booking](https://www.fastprep.io/problems/truefoundry-interview-slot-booking)|[![Practice][p]](https://www.fastprep.io/problems/truefoundry-interview-slot-booking)|Jul 29, 2026|
 <a id="bottom"></a>
