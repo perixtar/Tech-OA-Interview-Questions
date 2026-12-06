@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,438)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (779)](formats/system-design.md) · [Low-level design (244)](formats/low-level-design.md) · [AI coding (244)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,438)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (779)](formats/system-design.md) · [Low-level design (244)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -100,6 +100,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Netflix / Oracle / Google / Meta / ByteDance / Astrotalk / LinkedIn / Microsoft / Snap Inc. / Shopify / The Walt Disney Company / Palantir / Roblox / Yahoo**|[Design a Personalized Recommendation System](https://www.fastprep.io/system-design/personalized-recommendation-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/personalized-recommendation-system)|🔥 Nov 25, 2026|
 |**Amazon**|[Design an Online Multiplayer Battleship Game](https://www.fastprep.io/system-design/online-multiplayer-battleship)|System design|[![Practice][p]](https://www.fastprep.io/system-design/online-multiplayer-battleship)|🔥 Nov 25, 2026|
 |**Amazon**|[Design an Extensible Return Resolution System](https://www.fastprep.io/low-level-design/extensible-return-resolution-system)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/extensible-return-resolution-system)|🔥 Nov 25, 2026|
+|**Fireworks AI**|[Build an Agentic RAG Chat API over 10-K Filings and Financial Data](https://www.fastprep.io/project-coding/fireworks-ai-agentic-rag-financial-filings)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/fireworks-ai-agentic-rag-financial-filings)|🔥 Nov 25, 2026|
 |**Xneeti**|[Design a Backward-Compatible Upgrade for a Bus Status API](https://www.fastprep.io/system-design/backward-compatible-bus-status-api)|System design|[![Practice][p]](https://www.fastprep.io/system-design/backward-compatible-bus-status-api)|🔥 Nov 24, 2026|
 |**Xneeti**|[Design a Resilient Ingestion Worker for Unreliable Producers](https://www.fastprep.io/system-design/resilient-producer-ingestion-worker)|System design|[![Practice][p]](https://www.fastprep.io/system-design/resilient-producer-ingestion-worker)|🔥 Nov 24, 2026|
 |**Xneeti**|[Speed Up Daily Trending Videos on a Viewing Log](https://www.fastprep.io/system-design/daily-trending-videos-from-viewing-log)|System design|[![Practice][p]](https://www.fastprep.io/system-design/daily-trending-videos-from-viewing-log)|🔥 Nov 24, 2026|
@@ -113,6 +114,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Bilt Rewards**|[Design a Daily Reward Points Pipeline for Bank Files](https://www.fastprep.io/system-design/daily-bank-file-reward-points-pipeline)|System design|[![Practice][p]](https://www.fastprep.io/system-design/daily-bank-file-reward-points-pipeline)|🔥 Nov 24, 2026|
 |**Flexport**|[Design a Restaurant Table Reservation System](https://www.fastprep.io/system-design/restaurant-table-reservation-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/restaurant-table-reservation-system)|🔥 Nov 24, 2026|
 |**DoorDash**|[Build a Refund Workflow DAG with Local HTTP Services](https://www.fastprep.io/project-coding/doordash-refund-dag-local-services)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/doordash-refund-dag-local-services)|🔥 Nov 24, 2026|
+|**Bilt Rewards**|[Calculate Reward Points with a Flaky Bonus API](https://www.fastprep.io/project-coding/bilt-rewards-transaction-points-bonus-api)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/bilt-rewards-transaction-points-bonus-api)|🔥 Nov 24, 2026|
 |**Amazon**|[Repair Return and Risk Evaluation](https://www.fastprep.io/project-coding/amazon-repair-return-risk-evaluation)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/amazon-repair-return-risk-evaluation)|🔥 Nov 23, 2026|
 |**Harvey / Nike, Inc. / GEP / Microsoft / Hallmark Global Technologies**|[Grounded Document-Vault Question Answering](https://www.fastprep.io/system-design/grounded-document-vault-question-answering)|System design|[![Practice][p]](https://www.fastprep.io/system-design/grounded-document-vault-question-answering)|🔥 Nov 23, 2026|
 |**Hallmark Global Technologies**|[Design a Multi-Agent Healthcare Operations System](https://www.fastprep.io/system-design/healthcare-operations-multi-agent-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/healthcare-operations-multi-agent-system)|🔥 Nov 23, 2026|
@@ -1683,7 +1685,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Atlassian**|[Build a Configurable Logging System](https://www.fastprep.io/project-coding/atlassian-configurable-logging-system)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/atlassian-configurable-logging-system)|Sep 25, 2026|
 |**Walmart**|[House Robber](https://www.fastprep.io/problems/walmart-house-robber)|Coding|[![Practice][p]](https://www.fastprep.io/problems/walmart-house-robber)|Sep 24, 2026|
 |**FalconX**|[Longest Low-Slippage Execution Window](https://www.fastprep.io/problems/falconx-longest-low-slippage-window)|Coding|[![Practice][p]](https://www.fastprep.io/problems/falconx-longest-low-slippage-window)|Sep 24, 2026|
-|**OpenAI**|[GPU Credit Ledger with a Negative-Balance Failure State](https://www.fastprep.io/problems/openai-gpu-credit-negative-balance-ledger)|Coding|[![Practice][p]](https://www.fastprep.io/problems/openai-gpu-credit-negative-balance-ledger)|Sep 24, 2026|
-|**Visa**|[Longest Increasing Path in a Matrix](https://www.fastprep.io/problems/visa-longest-increasing-path-in-matrix)|Coding|[![Practice][p]](https://www.fastprep.io/problems/visa-longest-increasing-path-in-matrix)|Sep 24, 2026|
-|**DoorDash**|[Simulate an Idempotent Refund Service Flow](https://www.fastprep.io/problems/doordash-refund-service-flow)|Coding|[![Practice][p]](https://www.fastprep.io/problems/doordash-refund-service-flow)|Sep 24, 2026|
 <a id="bottom"></a>
