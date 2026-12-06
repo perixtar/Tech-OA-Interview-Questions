@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Oracle**|[Merge One List Between Two Positions](https://www.fastprep.io/problems/oracle-merge-in-between-linked-lists)|Coding|[![Practice][p]](https://www.fastprep.io/problems/oracle-merge-in-between-linked-lists)|Sep 24, 2026|
 |**Oracle**|[TTL Cache Operations](https://www.fastprep.io/problems/oracle-ttl-cache-operations)|Coding|[![Practice][p]](https://www.fastprep.io/problems/oracle-ttl-cache-operations)|Sep 24, 2026|
 |**Meta**|[Multi-Head Attention Forward Pass](https://www.fastprep.io/problems/meta-multi-head-attention-forward)|Coding|[![Practice][p]](https://www.fastprep.io/problems/meta-multi-head-attention-forward)|Sep 24, 2026|
 |**Oracle**|[Valid Parentheses](https://www.fastprep.io/problems/oracle-valid-parentheses)|Coding|[![Practice][p]](https://www.fastprep.io/problems/oracle-valid-parentheses)|Sep 24, 2026|
@@ -580,7 +581,6 @@
 |**Syfe**|[Allocate And Release Brokerage Inventory](https://www.fastprep.io/low-level-design/brokerage-inventory-allocation)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/brokerage-inventory-allocation)|Sep 09, 2026|
 |**Get My Parking**|[List Failed And TTL-Expired Pending Payments](https://www.fastprep.io/low-level-design/failed-and-expired-pending-transactions)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/failed-and-expired-pending-transactions)|Sep 09, 2026|
 |**LinkedIn**|[Design a High-Throughput Single-Node Key-Value Store](https://www.fastprep.io/system-design/high-throughput-single-node-key-value-store)|System design|[![Practice][p]](https://www.fastprep.io/system-design/high-throughput-single-node-key-value-store)|Sep 09, 2026|
-|**Nuro / Motive**|[Design a Vehicle Sensor and Obstacle Data Platform](https://www.fastprep.io/system-design/vehicle-sensor-geospatial-data-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/vehicle-sensor-geospatial-data-platform)|Sep 09, 2026|
 |**Nuro**|[Design Petabyte-Scale Range Search for Large Rows](https://www.fastprep.io/system-design/large-row-range-query-search)|System design|[![Practice][p]](https://www.fastprep.io/system-design/large-row-range-query-search)|Sep 09, 2026|
 |**Verkada**|[Build Database-Backed GET and POST Endpoints](https://www.fastprep.io/project-coding/verkada-sqlite-backed-get-post-api)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/verkada-sqlite-backed-get-post-api)|Sep 09, 2026|
 |**Tekion**|[Open Lockers After Toggle Passes](https://www.fastprep.io/problems/tekion-100-lockers)|Coding|[![Practice][p]](https://www.fastprep.io/problems/tekion-100-lockers)|Sep 09, 2026|
