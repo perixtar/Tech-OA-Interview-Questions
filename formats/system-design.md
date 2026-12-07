@@ -8,6 +8,7 @@
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
+|**Stripe / London Stock Exchange / Atlassian / Wayfair**|[Design an Idempotent Ledger Service](https://www.fastprep.io/system-design/idempotent-ledger-service)|[![Practice][p]](https://www.fastprep.io/system-design/idempotent-ledger-service)|🔥 Dec 06, 2026|
 |**Pinterest / Amazon / Zoom / Goldman Sachs / Meta / Adobe / Rippling / Plaud / Nextdoor / Bloomberg LP / Meesho**|[Design a Following News Feed Service](https://www.fastprep.io/system-design/following-news-feed-service)|[![Practice][p]](https://www.fastprep.io/system-design/following-news-feed-service)|🔥 Dec 05, 2026|
 |**Nuro / Motive**|[Design a Vehicle Sensor and Obstacle Data Platform](https://www.fastprep.io/system-design/vehicle-sensor-geospatial-data-platform)|[![Practice][p]](https://www.fastprep.io/system-design/vehicle-sensor-geospatial-data-platform)|🔥 Dec 05, 2026|
 |**M&T Bank**|[Design a Vault Recovery System](https://www.fastprep.io/system-design/vault-recovery-system)|[![Practice][p]](https://www.fastprep.io/system-design/vault-recovery-system)|🔥 Dec 04, 2026|
@@ -84,7 +85,6 @@
 |**Rippling**|[Design Read-Only User Impersonation](https://www.fastprep.io/system-design/read-only-user-impersonation)|[![Practice][p]](https://www.fastprep.io/system-design/read-only-user-impersonation)|🆕 Nov 18, 2026|
 |**Postman / Uber Freight / LinkedIn / Safe Security**|[Design a Calendar Event Collaboration System](https://www.fastprep.io/system-design/calendar-event-collaboration-system)|[![Practice][p]](https://www.fastprep.io/system-design/calendar-event-collaboration-system)|🆕 Nov 18, 2026|
 |**Atlassian**|[Design an AI Assistant for Project Status, Risks and Blockers](https://www.fastprep.io/system-design/project-status-ai-assistant)|[![Practice][p]](https://www.fastprep.io/system-design/project-status-ai-assistant)|🆕 Nov 18, 2026|
-|**Stripe / London Stock Exchange / Atlassian / Wayfair**|[Design an Idempotent Ledger Service](https://www.fastprep.io/system-design/idempotent-ledger-service)|[![Practice][p]](https://www.fastprep.io/system-design/idempotent-ledger-service)|🆕 Nov 18, 2026|
 |**Workday**|[Design a Reliable Ticket Confirmation Service](https://www.fastprep.io/system-design/reliable-ticket-confirmation-service)|[![Practice][p]](https://www.fastprep.io/system-design/reliable-ticket-confirmation-service)|🆕 Nov 18, 2026|
 |**Atlassian**|[Design a Model Deployment Platform](https://www.fastprep.io/system-design/multi-team-model-deployment-platform)|[![Practice][p]](https://www.fastprep.io/system-design/multi-team-model-deployment-platform)|🆕 Nov 18, 2026|
 |**Google**|[Design a Read-Only Lookup Service for a Billion Records](https://www.fastprep.io/system-design/billion-id-read-only-lookup-service)|[![Practice][p]](https://www.fastprep.io/system-design/billion-id-read-only-lookup-service)|🆕 Nov 18, 2026|
