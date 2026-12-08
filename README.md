@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,438)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (786)](formats/system-design.md) · [Low-level design (246)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,438)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (787)](formats/system-design.md) · [Low-level design (246)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -33,7 +33,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <!-- question-pages:end -->
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
-|**Oracle / Retell AI / Apple / Google / Walmart / Flipkart / Globalization Partners / Amazon / Reddit / Atlassian / Snowflake / Tennr / Teradata / Securonix / slice / Decagon / WisdomAI / Pinterest / NexHealth**|[Design a Distributed Rate Limiter](https://www.fastprep.io/system-design/distributed-rate-limiter)|System design|[![Practice][p]](https://www.fastprep.io/system-design/distributed-rate-limiter)|🔥 Dec 07, 2026|
+|**Oracle / Retell AI / Apple / Google / Walmart / Flipkart / Globalization Partners / Amazon / Reddit / Atlassian / Snowflake / Tennr / Teradata / Securonix / slice / Decagon / WisdomAI / Pinterest / NexHealth / Zoox**|[Design a Distributed Rate Limiter](https://www.fastprep.io/system-design/distributed-rate-limiter)|System design|[![Practice][p]](https://www.fastprep.io/system-design/distributed-rate-limiter)|🔥 Dec 07, 2026|
 |**Amazon / Lyft / Google / Pinterest / Snowflake / Datadog / Decagon**|[Design a Web Crawler](https://www.fastprep.io/system-design/web-crawler)|System design|[![Practice][p]](https://www.fastprep.io/system-design/web-crawler)|🔥 Dec 07, 2026|
 |**Intuit**|[Design Personalized Search for a Streaming Catalog](https://www.fastprep.io/system-design/streaming-catalog-personalized-search)|System design|[![Practice][p]](https://www.fastprep.io/system-design/streaming-catalog-personalized-search)|🔥 Dec 07, 2026|
 |**Stripe / London Stock Exchange / Atlassian / Wayfair**|[Design an Idempotent Ledger Service](https://www.fastprep.io/system-design/idempotent-ledger-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/idempotent-ledger-service)|🔥 Dec 06, 2026|
@@ -42,6 +42,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Nykaa / Navi / Atlys / Rippling / Swiggy / Amazon**|[Design a Shared Expense Splitting Service](https://www.fastprep.io/low-level-design/shared-expense-splitting-domain)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/shared-expense-splitting-domain)|🔥 Dec 06, 2026|
 |**Infosys / Waymo / Goldman Sachs / Onehouse / Amazon / Meta / Flipkart / Luma AI / Motive / TrueFoundry / Palantir / Bloomberg LP / Salesforce / Indium**|[Design Ride-Hailing Dispatch and Trip Lifecycle](https://www.fastprep.io/system-design/regional-ride-hailing-dispatch-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/regional-ride-hailing-dispatch-system)|🔥 Dec 06, 2026|
 |**Revrr**|[Design a Parcel Locker Search and Reservation Service](https://www.fastprep.io/system-design/parcel-locker-search-and-reservation)|System design|[![Practice][p]](https://www.fastprep.io/system-design/parcel-locker-search-and-reservation)|🔥 Dec 06, 2026|
+|**Meta**|[Design a Data Model for a Short-Video Feature Launch Report](https://www.fastprep.io/system-design/short-video-launch-success-data-model)|System design|[![Practice][p]](https://www.fastprep.io/system-design/short-video-launch-success-data-model)|🔥 Dec 06, 2026|
 |**Pinterest / Amazon / Zoom / Goldman Sachs / Meta / Adobe / Rippling / Plaud / Nextdoor / Bloomberg LP / Meesho**|[Design a Following News Feed Service](https://www.fastprep.io/system-design/following-news-feed-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/following-news-feed-service)|🔥 Dec 05, 2026|
 |**Visa**|[Load Balancer with Pluggable Strategies](https://www.fastprep.io/low-level-design/load-balancer-strategies)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/load-balancer-strategies)|🔥 Dec 05, 2026|
 |**Meesho**|[Quick Commerce Grocery Delivery](https://www.fastprep.io/low-level-design/quick-commerce-grocery-delivery)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/quick-commerce-grocery-delivery)|🔥 Dec 05, 2026|
@@ -704,7 +705,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Citadel**|[Reachable Transfer Positions](https://www.fastprep.io/problems/citadel-reachable-transfer-positions)|Coding|[![Practice][p]](https://www.fastprep.io/problems/citadel-reachable-transfer-positions)|🆕 Oct 26, 2026|
 |**Uber**|[Earliest Time All Users Are Connected](https://www.fastprep.io/problems/uber-earliest-full-connection)|Coding|[![Practice][p]](https://www.fastprep.io/problems/uber-earliest-full-connection)|🆕 Oct 26, 2026|
 |**Capital One**|[Count Values Excluding the First Two](https://www.fastprep.io/problems/capital-one-count-values-excluding-first-two)|Coding|[![Practice][p]](https://www.fastprep.io/problems/capital-one-count-values-excluding-first-two)|🆕 Oct 26, 2026|
-|**Rippling / Apple / Oracle / Confluent / Baseten / Google**|[Design a Centralized Log Ingestion and Search Platform](https://www.fastprep.io/system-design/centralized-log-ingestion-and-search)|System design|[![Practice][p]](https://www.fastprep.io/system-design/centralized-log-ingestion-and-search)|🆕 Oct 26, 2026|
+|**Rippling / Apple / Oracle / Confluent / Baseten / Google / Zoox**|[Design a Centralized Log Ingestion and Search Platform](https://www.fastprep.io/system-design/centralized-log-ingestion-and-search)|System design|[![Practice][p]](https://www.fastprep.io/system-design/centralized-log-ingestion-and-search)|🆕 Oct 26, 2026|
 |**TikTok**|[Arithmetic Triplets After Queries](https://www.fastprep.io/problems/tiktok-arithmetic-triplets-after-queries)|Coding|[![Practice][p]](https://www.fastprep.io/problems/tiktok-arithmetic-triplets-after-queries)|🆕 Oct 26, 2026|
 |**TikTok**|[Robot Final Direction](https://www.fastprep.io/problems/tiktok-robot-final-direction)|Coding|[![Practice][p]](https://www.fastprep.io/problems/tiktok-robot-final-direction)|🆕 Oct 26, 2026|
 |**TikTok**|[Catch Fish with Reusable Baits](https://www.fastprep.io/problems/tiktok-catch-fish-with-reusable-baits)|Coding|[![Practice][p]](https://www.fastprep.io/problems/tiktok-catch-fish-with-reusable-baits)|🆕 Oct 26, 2026|
@@ -1684,5 +1685,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Groww**|[Build an Extensible Brokerage Charge Calculator](https://www.fastprep.io/project-coding/brokerage-charge-calculator)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/brokerage-charge-calculator)|Sep 25, 2026|
 |**Microsoft**|[Grid Paths with Override Passes](https://www.fastprep.io/problems/microsoft-grid-paths-with-override-passes)|Coding|[![Practice][p]](https://www.fastprep.io/problems/microsoft-grid-paths-with-override-passes)|Sep 25, 2026|
 |**Microsoft**|[Weighted LFU Cache](https://www.fastprep.io/problems/microsoft-weighted-lfu-cache)|Coding|[![Practice][p]](https://www.fastprep.io/problems/microsoft-weighted-lfu-cache)|Sep 25, 2026|
-|**Google**|[Count Determinable Player Rankings](https://www.fastprep.io/problems/google-count-determinable-player-rankings)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-count-determinable-player-rankings)|Sep 25, 2026|
 <a id="bottom"></a>
