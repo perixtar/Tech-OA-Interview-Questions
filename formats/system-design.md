@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**784 questions**
+**785 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -12,6 +12,7 @@
 |**Salesforce / Replit / Sarvam AI / Microsoft / Gojek / Goldman Sachs / Amazon / Blinkit / Reddit / Qualified Health AI / Suno / WhatNot / Apple / Zomato / Eternal / Patreon**|[Design an Event-Driven Notification System](https://www.fastprep.io/system-design/event-driven-notification-system)|[![Practice][p]](https://www.fastprep.io/system-design/event-driven-notification-system)|🔥 Dec 06, 2026|
 |**Zscaler / Amazon / Walmart / Stripe / ByteDance / Bloomberg LP / OpenAI / New Relic / Datadog / WhatNot / LinkedIn / Salesforce**|[Design a Global Service Metrics Monitoring and Alerting Platform](https://www.fastprep.io/system-design/global-service-metrics-monitoring-and-alerting)|[![Practice][p]](https://www.fastprep.io/system-design/global-service-metrics-monitoring-and-alerting)|🔥 Dec 06, 2026|
 |**Infosys / Waymo / Goldman Sachs / Onehouse / Amazon / Meta / Flipkart / Luma AI / Motive / TrueFoundry / Palantir / Bloomberg LP / Salesforce / Indium**|[Design Ride-Hailing Dispatch and Trip Lifecycle](https://www.fastprep.io/system-design/regional-ride-hailing-dispatch-system)|[![Practice][p]](https://www.fastprep.io/system-design/regional-ride-hailing-dispatch-system)|🔥 Dec 06, 2026|
+|**Revrr**|[Design a Parcel Locker Search and Reservation Service](https://www.fastprep.io/system-design/parcel-locker-search-and-reservation)|[![Practice][p]](https://www.fastprep.io/system-design/parcel-locker-search-and-reservation)|🔥 Dec 06, 2026|
 |**Pinterest / Amazon / Zoom / Goldman Sachs / Meta / Adobe / Rippling / Plaud / Nextdoor / Bloomberg LP / Meesho**|[Design a Following News Feed Service](https://www.fastprep.io/system-design/following-news-feed-service)|[![Practice][p]](https://www.fastprep.io/system-design/following-news-feed-service)|🔥 Dec 05, 2026|
 |**Nuro / Motive**|[Design a Vehicle Sensor and Obstacle Data Platform](https://www.fastprep.io/system-design/vehicle-sensor-geospatial-data-platform)|[![Practice][p]](https://www.fastprep.io/system-design/vehicle-sensor-geospatial-data-platform)|🔥 Dec 05, 2026|
 |**M&T Bank**|[Design a Vault Recovery System](https://www.fastprep.io/system-design/vault-recovery-system)|[![Practice][p]](https://www.fastprep.io/system-design/vault-recovery-system)|🔥 Dec 04, 2026|
