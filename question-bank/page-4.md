@@ -486,6 +486,7 @@
 |**Airbnb**|[Build a Profile Sentence from CSV](https://www.fastprep.io/problems/airbnb-csv-profile-sentence)|Coding|[![Practice][p]](https://www.fastprep.io/problems/airbnb-csv-profile-sentence)|Nov 09, 2019|
 |**Bloomberg LP**|[Binary Tree Spiral Level Order](https://www.fastprep.io/problems/bloomberg-binary-tree-zigzag-level-order-traversal)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-binary-tree-zigzag-level-order-traversal)|Nov 03, 2019|
 |**Bloomberg LP**|[Find the Intersection Node of Two Linked Lists](https://www.fastprep.io/problems/bloomberg-intersection-of-two-linked-lists)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-intersection-of-two-linked-lists)|Nov 03, 2019|
+|**Zoox**|[Design a Grayscale Image Operations Library](https://www.fastprep.io/low-level-design/grayscale-image-operations-library)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/grayscale-image-operations-library)|Nov 01, 2019|
 |**AMD**|[Implement Basic Shared Ownership](https://www.fastprep.io/problems/amd-basic-shared-ownership)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amd-basic-shared-ownership)|Oct 28, 2019|
 |**AMD**|[Bounded FIFO Queue](https://www.fastprep.io/problems/amd-bounded-fifo)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amd-bounded-fifo)|Oct 28, 2019|
 |**AMD**|[FIFO Pipeline IPC with Stalls](https://www.fastprep.io/problems/amd-fifo-pipeline-ipc)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amd-fifo-pipeline-ipc)|Oct 28, 2019|
