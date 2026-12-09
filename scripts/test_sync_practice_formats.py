@@ -530,20 +530,13 @@ class SyncPracticeFormatsTest(unittest.TestCase):
 
         self.assertIn("original public slug", payload["comment"])
         self.assertIn("Never add an N. link.", payload["comment"])
-        self.assertEqual(
-            payload["slugs"],
-            [
-                "google-count-code-with-sum",
-                "amazon-maximum-number-of-shipments",
-            ],
-        )
-        self.assertEqual(
-            sync.load_taken_down_slugs(),
-            {
-                "google-count-code-with-sum",
-                "amazon-maximum-number-of-shipments",
-            },
-        )
+        self.assertEqual(payload["slugs"], sorted(set(payload["slugs"])))
+        for slug in (
+            "google-count-code-with-sum",
+            "amazon-maximum-number-of-shipments",
+        ):
+            self.assertIn(slug, payload["slugs"])
+        self.assertEqual(sync.load_taken_down_slugs(), set(payload["slugs"]))
 
     def test_taken_down_file_rejects_numeric_alias_slugs(self) -> None:
         invalid = [
