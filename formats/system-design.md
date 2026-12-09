@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**787 questions**
+**788 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -17,6 +17,7 @@
 |**Infosys / Waymo / Goldman Sachs / Onehouse / Amazon / Meta / Flipkart / Luma AI / Motive / TrueFoundry / Palantir / Bloomberg LP / Salesforce / Indium**|[Design Ride-Hailing Dispatch and Trip Lifecycle](https://www.fastprep.io/system-design/regional-ride-hailing-dispatch-system)|[![Practice][p]](https://www.fastprep.io/system-design/regional-ride-hailing-dispatch-system)|🔥 Dec 06, 2026|
 |**Revrr**|[Design a Parcel Locker Search and Reservation Service](https://www.fastprep.io/system-design/parcel-locker-search-and-reservation)|[![Practice][p]](https://www.fastprep.io/system-design/parcel-locker-search-and-reservation)|🔥 Dec 06, 2026|
 |**Meta**|[Design a Data Model for a Short-Video Feature Launch Report](https://www.fastprep.io/system-design/short-video-launch-success-data-model)|[![Practice][p]](https://www.fastprep.io/system-design/short-video-launch-success-data-model)|🔥 Dec 06, 2026|
+|**Meta**|[Design Expansion Metrics and a Star Schema for Car Rental Locations](https://www.fastprep.io/system-design/car-rental-network-expansion-data-model)|[![Practice][p]](https://www.fastprep.io/system-design/car-rental-network-expansion-data-model)|🔥 Dec 06, 2026|
 |**Pinterest / Amazon / Zoom / Goldman Sachs / Meta / Adobe / Rippling / Plaud / Nextdoor / Bloomberg LP / Meesho**|[Design a Following News Feed Service](https://www.fastprep.io/system-design/following-news-feed-service)|[![Practice][p]](https://www.fastprep.io/system-design/following-news-feed-service)|🔥 Dec 05, 2026|
 |**Nuro / Motive**|[Design a Vehicle Sensor and Obstacle Data Platform](https://www.fastprep.io/system-design/vehicle-sensor-geospatial-data-platform)|[![Practice][p]](https://www.fastprep.io/system-design/vehicle-sensor-geospatial-data-platform)|🔥 Dec 05, 2026|
 |**M&T Bank**|[Design a Vault Recovery System](https://www.fastprep.io/system-design/vault-recovery-system)|[![Practice][p]](https://www.fastprep.io/system-design/vault-recovery-system)|🔥 Dec 04, 2026|
