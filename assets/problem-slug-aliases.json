@@ -1,7 +1,0 @@
-{
-  "comment": "When FastPrep takes a problem down, the public /problems/<slug> path becomes a numeric alias such as 1.<slug> or 2.<slug>. To point an existing question-bank row at that alias, add one entry under aliases. The key is the slug currently used after /problems/ in that row (the original slug, or a previous numeric alias if that is what the row still shows). The value is the current alias. Then run python3 scripts/sync-practice-formats.py. The sync rewrites both links in the matching row — the question title and the Practice button — in README.md, question-bank/page-*.md, and formats/*.md, and it keeps rows that already use a numeric alias. Update the value if the alias number changes. Do not re-add a row that was removed; a key with no matching row is unused.",
-  "aliases": {
-    "google-count-code-with-sum": "1.google-count-code-with-sum",
-    "amazon-maximum-number-of-shipments": "2.amazon-maximum-number-of-shipments"
-  }
-}

@@ -1,0 +1,7 @@
+{
+  "comment": "After a takedown, add the original public slug (the path segment after /problems/, with no numeric prefix) to slugs. Then run python3 scripts/sync-practice-formats.py. The sync removes every question-bank row whose problem link uses that slug from README.md, question-bank/page-*.md, and formats/*.md, and keeps it removed on later runs. Never add an N. link.",
+  "slugs": [
+    "google-count-code-with-sum",
+    "amazon-maximum-number-of-shipments"
+  ]
+}

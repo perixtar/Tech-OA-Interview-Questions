@@ -52,12 +52,11 @@ python3 scripts/sync-practice-formats.py
 python3 scripts/sync-practice-formats.py --check
 ```
 
-Taken-down coding problems stay listed under a numeric alias (`1.<slug>`,
-`2.<slug>`, …). The public catalogs omit those routes. Add the slug the
-question bank still uses and the current alias to
-`assets/problem-slug-aliases.json` — the file's comment has the steps — then
-run the sync above. Both links on that existing row are rewritten. A slug with
-no row is left unused; do not re-add a removed row.
+After a takedown, add the original problem slug to
+`assets/taken-down-problems.json` — the file's comment has the steps — then
+run the sync above. The sync removes every row whose problem link uses that
+slug from the README, question-bank pages, and format pages, and keeps it
+removed. Never add an N. link.
 
 The catalog sync uses only public fields such as route, title, company, sighting
 date, and practice format. It validates global route uniqueness, stable
