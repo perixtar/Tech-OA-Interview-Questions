@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,438)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (788)](formats/system-design.md) · [Low-level design (249)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,438)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (789)](formats/system-design.md) · [Low-level design (249)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -44,6 +44,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Revrr**|[Design a Parcel Locker Search and Reservation Service](https://www.fastprep.io/system-design/parcel-locker-search-and-reservation)|System design|[![Practice][p]](https://www.fastprep.io/system-design/parcel-locker-search-and-reservation)|🔥 Dec 06, 2026|
 |**Meta**|[Design a Data Model for a Short-Video Feature Launch Report](https://www.fastprep.io/system-design/short-video-launch-success-data-model)|System design|[![Practice][p]](https://www.fastprep.io/system-design/short-video-launch-success-data-model)|🔥 Dec 06, 2026|
 |**Meta**|[Design Expansion Metrics and a Star Schema for Car Rental Locations](https://www.fastprep.io/system-design/car-rental-network-expansion-data-model)|System design|[![Practice][p]](https://www.fastprep.io/system-design/car-rental-network-expansion-data-model)|🔥 Dec 06, 2026|
+|**Meta**|[Design Food Delivery Metrics and a Restaurant Order Data Model](https://www.fastprep.io/system-design/food-delivery-marketplace-data-model)|System design|[![Practice][p]](https://www.fastprep.io/system-design/food-delivery-marketplace-data-model)|🔥 Dec 06, 2026|
 |**Pinterest / Amazon / Zoom / Goldman Sachs / Meta / Adobe / Rippling / Plaud / Nextdoor / Bloomberg LP / Meesho**|[Design a Following News Feed Service](https://www.fastprep.io/system-design/following-news-feed-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/following-news-feed-service)|🔥 Dec 05, 2026|
 |**Visa**|[Load Balancer with Pluggable Strategies](https://www.fastprep.io/low-level-design/load-balancer-strategies)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/load-balancer-strategies)|🔥 Dec 05, 2026|
 |**Meesho**|[Quick Commerce Grocery Delivery](https://www.fastprep.io/low-level-design/quick-commerce-grocery-delivery)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/quick-commerce-grocery-delivery)|🔥 Dec 05, 2026|
@@ -1684,5 +1685,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Eightfold**|[Design Recurring Meeting-Room Booking](https://www.fastprep.io/low-level-design/recurring-meeting-room-booking-domain)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/recurring-meeting-room-booking-domain)|Sep 25, 2026|
 |**Odoo**|[Build FIFO Inventory Costing](https://www.fastprep.io/project-coding/fifo-inventory-costing-service)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/fifo-inventory-costing-service)|Sep 25, 2026|
 |**Groww**|[Build an Extensible Brokerage Charge Calculator](https://www.fastprep.io/project-coding/brokerage-charge-calculator)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/brokerage-charge-calculator)|Sep 25, 2026|
-|**Microsoft**|[Grid Paths with Override Passes](https://www.fastprep.io/problems/microsoft-grid-paths-with-override-passes)|Coding|[![Practice][p]](https://www.fastprep.io/problems/microsoft-grid-paths-with-override-passes)|Sep 25, 2026|
 <a id="bottom"></a>

@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Bloomberg LP**|[Insert, Delete, and Get Random in Constant Time](https://www.fastprep.io/problems/bloomberg-insert-delete-getrandom-o1)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-insert-delete-getrandom-o1)|Feb 17, 2026|
 |**Apple**|[Implement K-Means Clustering](https://www.fastprep.io/problems/apple-deterministic-k-means)|Coding|[![Practice][p]](https://www.fastprep.io/problems/apple-deterministic-k-means)|Feb 15, 2026|
 |**Google**|[Find All People With the Secret](https://www.fastprep.io/problems/google-find-all-people-with-secret)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-find-all-people-with-secret)|Feb 14, 2026|
 |**Google**|[House Robber with Selected Indices](https://www.fastprep.io/problems/google-house-robber-with-selected-indices)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-house-robber-with-selected-indices)|Feb 14, 2026|
@@ -1845,5 +1846,4 @@
 |**ZipRecruiter**|[Count Prefix-Related Word Pairs](https://www.fastprep.io/problems/ziprecruiter-count-prefix-related-word-pairs)|Coding|[![Practice][p]](https://www.fastprep.io/problems/ziprecruiter-count-prefix-related-word-pairs)|Feb 07, 2023|
 |**Zillow**|[Design Image Serving for a Home-Listing Site](https://www.fastprep.io/system-design/listing-image-serving)|System design|[![Practice][p]](https://www.fastprep.io/system-design/listing-image-serving)|Feb 03, 2023|
 |**Expedia**|[Finding Integers](https://www.fastprep.io/problems/expedia-finding-integers)|Coding|[![Practice][p]](https://www.fastprep.io/problems/expedia-finding-integers)|Feb 01, 2023|
-|**Expedia**|[Data Updates](https://www.fastprep.io/problems/expedia-data-updates)|Coding|[![Practice][p]](https://www.fastprep.io/problems/expedia-data-updates)|Feb 01, 2023|
 <a id="bottom"></a>
