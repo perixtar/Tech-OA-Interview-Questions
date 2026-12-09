@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,438)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (789)](formats/system-design.md) · [Low-level design (249)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (789)](formats/system-design.md) · [Low-level design (249)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -251,7 +251,6 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Benchling / Oracle**|[Design an Intersection Traffic-Light Controller](https://www.fastprep.io/low-level-design/intersection-traffic-light-controller)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/intersection-traffic-light-controller)|🆕 Nov 17, 2026|
 |**Oracle / Crusoe**|[Design a Virtual Machine Provisioning Service](https://www.fastprep.io/system-design/vm-provisioning-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/vm-provisioning-service)|🆕 Nov 17, 2026|
 |**Oracle**|[Design a Capacity-Based Job Assignment Tracker](https://www.fastprep.io/low-level-design/capacity-job-assignment-tracker)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/capacity-job-assignment-tracker)|🆕 Nov 17, 2026|
-|**Amazon**|[Minimum Grid Inconvenience](https://www.fastprep.io/problems/amazon-minimum-grid-inconvenience)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-minimum-grid-inconvenience)|🆕 Nov 17, 2026|
 |**Google**|[First and Last Target Position in a Mountain Array](https://www.fastprep.io/problems/google-mountain-array-target-range)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-mountain-array-target-range)|🆕 Nov 17, 2026|
 |**Bloomberg LP**|[Resolve Tickets in Multi-Tenant Matchmaking](https://www.fastprep.io/project-coding/bloomberg-matchmaking-engine-tickets)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/bloomberg-matchmaking-engine-tickets)|🆕 Nov 17, 2026|
 |**Pinterest / Slack / Motive / Affirm / Patreon**|[Design a Typeahead Suggestion Service](https://www.fastprep.io/system-design/typeahead-suggestion-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/typeahead-suggestion-service)|🆕 Nov 16, 2026|
@@ -771,7 +770,6 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Amazon**|[Search a Row and Column Sorted Matrix](https://www.fastprep.io/problems/amazon-search-row-column-sorted-matrix)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-search-row-column-sorted-matrix)|Oct 22, 2026|
 |**Google**|[Maximum Subarray Endpoint Score](https://www.fastprep.io/problems/google-maximum-subarray-endpoint-score)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-maximum-subarray-endpoint-score)|Oct 22, 2026|
 |**LinkedIn**|[Valid Number with Exponents](https://www.fastprep.io/problems/linkedin-valid-number-with-exponents)|Coding|[![Practice][p]](https://www.fastprep.io/problems/linkedin-valid-number-with-exponents)|Oct 22, 2026|
-|**McKinsey & Company**|[Count Repeated Request IDs (Data Science OA)](https://www.fastprep.io/problems/mckinsey-count-repeated-request-ids)|Coding|[![Practice][p]](https://www.fastprep.io/problems/mckinsey-count-repeated-request-ids)|Oct 22, 2026|
 |**McKinsey & Company**|[Predict Customer Support Rating Outcomes (Data Science OA)](https://www.fastprep.io/project-coding/mckinsey-customer-support-outcome-prediction)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/mckinsey-customer-support-outcome-prediction)|Oct 22, 2026|
 |**Bloomberg LP**|[Design a Wordle Game Round](https://www.fastprep.io/low-level-design/wordle-game-round)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/wordle-game-round)|Oct 22, 2026|
 |**Headlands Technologies**|[Integer Compression Offset](https://www.fastprep.io/problems/headlands-integer-compression-offset)|Coding|[![Practice][p]](https://www.fastprep.io/problems/headlands-integer-compression-offset)|Oct 21, 2026|
@@ -1311,7 +1309,6 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Hudson River Trading**|[Maximum Diamond Sum](https://www.fastprep.io/problems/hudson-river-trading-maximum-diamond-sum)|Coding|[![Practice][p]](https://www.fastprep.io/problems/hudson-river-trading-maximum-diamond-sum)|Oct 03, 2026|
 |**Hudson River Trading**|[Smallest Most-Lit Street Position](https://www.fastprep.io/problems/hudson-river-trading-most-lit-position)|Coding|[![Practice][p]](https://www.fastprep.io/problems/hudson-river-trading-most-lit-position)|Oct 03, 2026|
 |**Hudson River Trading**|[Tilting Maze Ball](https://www.fastprep.io/problems/hudson-river-trading-tilting-maze-ball)|Coding|[![Practice][p]](https://www.fastprep.io/problems/hudson-river-trading-tilting-maze-ball)|Oct 03, 2026|
-|**JP Morgan Chase**|[Substring Removal](https://www.fastprep.io/problems/jpmorgan-get-min-length)|Coding|[![Practice][p]](https://www.fastprep.io/problems/jpmorgan-get-min-length)|Oct 03, 2026|
 |**Microsoft**|[Count Nondecreasing Digit-Sum Arrays](https://www.fastprep.io/problems/microsoft-count-nondecreasing-digit-sum-arrays)|Coding|[![Practice][p]](https://www.fastprep.io/problems/microsoft-count-nondecreasing-digit-sum-arrays)|Oct 03, 2026|
 |**Salesforce / American Express / Booking.com / Capital One**|[Design a Goal-Driven Tool-Using Agent](https://www.fastprep.io/system-design/goal-driven-tool-using-agent)|System design|[![Practice][p]](https://www.fastprep.io/system-design/goal-driven-tool-using-agent)|Oct 03, 2026|
 |**Arista Networks**|[First Missing Number in a Consecutive Array](https://www.fastprep.io/problems/arista-networks-first-missing-number-in-consecutive-array)|Coding|[![Practice][p]](https://www.fastprep.io/problems/arista-networks-first-missing-number-in-consecutive-array)|Oct 03, 2026|
@@ -1618,7 +1615,6 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Lambda**|[Multi-Tenant GPU Cluster Scheduler](https://www.fastprep.io/system-design/multi-tenant-gpu-scheduler)|System design|[![Practice][p]](https://www.fastprep.io/system-design/multi-tenant-gpu-scheduler)|Sep 26, 2026|
 |**Supabase**|[Real-Time Database Change Broadcast](https://www.fastprep.io/system-design/realtime-database-change-broadcast)|System design|[![Practice][p]](https://www.fastprep.io/system-design/realtime-database-change-broadcast)|Sep 26, 2026|
 |**Modal**|[Warm GPU Container Pool](https://www.fastprep.io/system-design/warm-gpu-container-pool)|System design|[![Practice][p]](https://www.fastprep.io/system-design/warm-gpu-container-pool)|Sep 26, 2026|
-|**Rippling**|[Server Management](https://www.fastprep.io/problems/rippling-server-management)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rippling-server-management)|Sep 26, 2026|
 |**Rippling**|[Costliest Chocolate](https://www.fastprep.io/problems/rippling-costliest-chocolate)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rippling-costliest-chocolate)|Sep 26, 2026|
 |**Rippling**|[Consistent Logs](https://www.fastprep.io/problems/rippling-consistent-logs)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rippling-consistent-logs)|Sep 26, 2026|
 |**LinkedIn / Airbyte / Zomato / Eternal**|[Design an Ads Bidding, Pacing, and Forecast Platform](https://www.fastprep.io/system-design/ads-bidding-pacing-forecast-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/ads-bidding-pacing-forecast-platform)|Sep 26, 2026|
@@ -1685,4 +1681,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Eightfold**|[Design Recurring Meeting-Room Booking](https://www.fastprep.io/low-level-design/recurring-meeting-room-booking-domain)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/recurring-meeting-room-booking-domain)|Sep 25, 2026|
 |**Odoo**|[Build FIFO Inventory Costing](https://www.fastprep.io/project-coding/fifo-inventory-costing-service)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/fifo-inventory-costing-service)|Sep 25, 2026|
 |**Groww**|[Build an Extensible Brokerage Charge Calculator](https://www.fastprep.io/project-coding/brokerage-charge-calculator)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/brokerage-charge-calculator)|Sep 25, 2026|
+|**Microsoft**|[Grid Paths with Override Passes](https://www.fastprep.io/problems/microsoft-grid-paths-with-override-passes)|Coding|[![Practice][p]](https://www.fastprep.io/problems/microsoft-grid-paths-with-override-passes)|Sep 25, 2026|
+|**Microsoft**|[Weighted LFU Cache](https://www.fastprep.io/problems/microsoft-weighted-lfu-cache)|Coding|[![Practice][p]](https://www.fastprep.io/problems/microsoft-weighted-lfu-cache)|Sep 25, 2026|
+|**Google**|[Count Determinable Player Rankings](https://www.fastprep.io/problems/google-count-determinable-player-rankings)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-count-determinable-player-rankings)|Sep 25, 2026|
 <a id="bottom"></a>
