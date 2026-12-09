@@ -52,6 +52,12 @@ python3 scripts/sync-practice-formats.py
 python3 scripts/sync-practice-formats.py --check
 ```
 
+After a takedown, add the original problem slug to
+`assets/taken-down-problems.json` — the file's comment has the steps — then
+run the sync above. The sync removes every row whose problem link uses that
+slug from the README, question-bank pages, and format pages, and keeps it
+removed. Never add an N. link.
+
 The catalog sync uses only public fields such as route, title, company, sighting
 date, and practice format. It validates global route uniqueness, stable
 newest-first ordering, route conservation, and every generated page's byte

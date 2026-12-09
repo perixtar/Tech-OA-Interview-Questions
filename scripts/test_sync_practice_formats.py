@@ -405,6 +405,161 @@ class SyncPracticeFormatsTest(unittest.TestCase):
         self.assertEqual(counts, {"Coding": 1})
         self.assertEqual(catalog_missing, [])
 
+    def test_taken_down_slugs_are_removed_and_stay_removed(self) -> None:
+        taken_down = sync.load_taken_down_slugs()
+
+        def row(company: str, title: str, route: str, updated: str) -> str:
+            url = f"https://www.fastprep.io/problems/{route}"
+            return (
+                f"|**{company}**|[{title}]({url})|Coding|"
+                f"[![Practice][p]]({url})|{updated}|"
+            )
+
+        content = "\n".join(
+            [
+                sync.TABLE_HEADER,
+                sync.TABLE_DIVIDER,
+                row("Example", "Public", "public.slug", "Dec 31, 2025"),
+                row(
+                    "Amazon",
+                    "Shipments",
+                    "amazon-maximum-number-of-shipments",
+                    "Jan 01, 2026",
+                ),
+                row(
+                    "Google",
+                    "Other",
+                    "google-count-code-with-sum-extra",
+                    "Jan 03, 2026",
+                ),
+                row(
+                    "Google",
+                    "Count Code",
+                    "google-count-code-with-sum",
+                    "Jan 04, 2026",
+                ),
+                sync.BOTTOM_ANCHOR,
+                "",
+            ]
+        )
+        formats = {
+            "public.slug": "Coding",
+            "google-count-code-with-sum-extra": "Coding",
+        }
+        expected = "\n".join(
+            [
+                sync.TABLE_HEADER,
+                sync.TABLE_DIVIDER,
+                row(
+                    "Google",
+                    "Other",
+                    "google-count-code-with-sum-extra",
+                    "Jan 03, 2026",
+                ),
+                row("Example", "Public", "public.slug", "Dec 31, 2025"),
+                sync.BOTTOM_ANCHOR,
+                "",
+            ]
+        )
+
+        updated, counts, catalog_missing = sync.sync_readme(
+            content, formats, taken_down=taken_down
+        )
+
+        self.assertEqual(updated, expected)
+        self.assertEqual(counts, {"Coding": 2})
+        self.assertEqual(catalog_missing, [])
+        self.assertEqual(
+            sync.sync_readme(updated, formats, taken_down=taken_down)[0],
+            updated,
+        )
+
+        coding_pages = "\n".join(sync.render_format_pages(updated, counts).values())
+        question_pages = "\n".join(sync.render_question_bank_pages(updated).values())
+        for rendered in (updated, coding_pages, question_pages):
+            self.assertNotIn(
+                "https://www.fastprep.io/problems/google-count-code-with-sum)",
+                rendered,
+            )
+            self.assertNotIn(
+                "https://www.fastprep.io/problems/amazon-maximum-number-of-shipments)",
+                rendered,
+            )
+            self.assertIn("google-count-code-with-sum-extra)", rendered)
+            self.assertIn("/problems/public.slug)", rendered)
+
+    def test_taken_down_slug_is_not_added_from_the_catalog(self) -> None:
+        managed_rows = sync.build_managed_rows(
+            {
+                "system_design": [
+                    managed_item(
+                        "system_design",
+                        "hidden-design",
+                        "Hidden Design",
+                        ["Meta"],
+                        ["2026-07-28"],
+                    )
+                ]
+            }
+        )
+        formats = {"coding-one": "Coding", "sql-one": "SQL"}
+        updated, counts, _ = sync.sync_readme(
+            readme_with_formats(),
+            formats,
+            managed_rows=managed_rows,
+            sync_date=date(2026, 7, 31),
+            taken_down={"hidden-design"},
+        )
+
+        self.assertNotIn("hidden-design", updated)
+        self.assertIn("coding-one", updated)
+        self.assertEqual(counts["System design"], 0)
+        self.assertEqual(
+            sync.sync_readme(
+                updated,
+                formats,
+                managed_rows=managed_rows,
+                sync_date=date(2026, 7, 31),
+                taken_down={"hidden-design"},
+            )[0],
+            updated,
+        )
+
+    def test_committed_taken_down_slugs_match_known_takedowns(self) -> None:
+        payload = json.loads(sync.TAKEN_DOWN_PATH.read_text(encoding="utf-8"))
+
+        self.assertIn("original public slug", payload["comment"])
+        self.assertIn("Never add an N. link.", payload["comment"])
+        self.assertEqual(
+            payload["slugs"],
+            [
+                "google-count-code-with-sum",
+                "amazon-maximum-number-of-shipments",
+            ],
+        )
+        self.assertEqual(
+            sync.load_taken_down_slugs(),
+            {
+                "google-count-code-with-sum",
+                "amazon-maximum-number-of-shipments",
+            },
+        )
+
+    def test_taken_down_file_rejects_numeric_alias_slugs(self) -> None:
+        invalid = [
+            {"slugs": ["1.example-slug"]},
+            {"slugs": ["example-slug", "example-slug"]},
+            {"slugs": ["bad slug"]},
+            {"example-slug": True},
+            {"comment": ["not", "a string"], "slugs": []},
+        ]
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            path = Path(temporary_directory) / "taken-down.json"
+            for payload in invalid:
+                path.write_text(json.dumps(payload), encoding="utf-8")
+                with self.assertRaises(ValueError):
+                    sync.load_taken_down_slugs(path)
+
     def test_managed_rows_use_compact_rendering(self) -> None:
         row = sync.build_managed_rows(
             {

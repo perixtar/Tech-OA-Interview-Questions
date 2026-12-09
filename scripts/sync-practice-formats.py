@@ -13,7 +13,9 @@ without ``practiceFormat`` is an algorithm problem. Legacy ``/problems/``
 routes that predate the public catalog use the same coding-route fallback;
 explicit catalog metadata always wins, including for SQL problems.
 Positive numeric aliases are login-protected and omitted from every public
-question-bank projection.
+question-bank projection. Slugs listed in ``assets/taken-down-problems.json``
+are removed from every question-bank table and stay removed. After a takedown,
+add the original slug. Never add an N. link.
 
 Run after adding or updating question-bank rows:
 
@@ -58,6 +60,7 @@ from question_bank_pages import (
 )
 
 FORMATS_DIR = ROOT / "formats"
+TAKEN_DOWN_PATH = ROOT / "assets" / "taken-down-problems.json"
 CATALOG_ENDPOINTS = {
     "coding": "https://www.fastprep.io/api/problems?v=1",
     "system_design": "https://www.fastprep.io/api/system-design/problems",
@@ -93,6 +96,7 @@ UPDATED_CELL = re.compile(
     r"^(?:🔥 |🆕 )?(?P<mon>[A-Z][a-z]{2}) (?P<day>\d{2}), (?P<year>\d{4})$"
 )
 POSITIVE_NUMERIC_ALIAS = re.compile(r"^[1-9][0-9]*\.")
+PLAIN_SLUG = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
 
 FORMAT_LABELS = {
     "algorithm": "Coding",
@@ -365,14 +369,58 @@ def render_managed_row(
     )
 
 
+def load_taken_down_slugs(path: Path | None = None) -> set[str]:
+    """Load original slugs whose question-bank rows must be removed.
+
+    The file's ``comment`` explains how to add a slug. Numeric aliases are
+    rejected so this public file cannot record an N. link.
+    """
+    taken_down_path = TAKEN_DOWN_PATH if path is None else path
+    try:
+        payload = json.loads(taken_down_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as error:
+        raise ValueError(f"could not read taken-down slugs: {error}") from error
+    if not isinstance(payload, dict) or "slugs" not in payload:
+        raise ValueError(
+            'taken-down file must be a JSON object with a "slugs" list '
+            "and an optional comment"
+        )
+    unknown = set(payload) - {"comment", "slugs"}
+    if unknown:
+        raise ValueError(
+            "taken-down file has unexpected keys: " + ", ".join(sorted(unknown))
+        )
+    if "comment" in payload and not isinstance(payload["comment"], str):
+        raise ValueError("taken-down comment must be a string")
+    raw_slugs = payload["slugs"]
+    if not isinstance(raw_slugs, list):
+        raise ValueError('taken-down "slugs" must be a JSON array')
+
+    slugs: set[str] = set()
+    for slug in raw_slugs:
+        if not isinstance(slug, str) or not PLAIN_SLUG.fullmatch(slug):
+            raise ValueError(f"invalid taken-down slug {slug!r}")
+        if POSITIVE_NUMERIC_ALIAS.match(slug):
+            raise ValueError(
+                f'taken-down slug "{slug}" must be the original slug, '
+                "without a numeric alias prefix"
+            )
+        if slug in slugs:
+            raise ValueError(f'duplicate taken-down slug "{slug}"')
+        slugs.add(slug)
+    return slugs
+
+
 def sync_readme(
     content: str,
     formats: dict[str, str],
     *,
     managed_rows: dict[str, ManagedCatalogRow] | None = None,
     sync_date: date | None = None,
+    taken_down: set[str] | None = None,
 ) -> tuple[str, Counter, list[str]]:
     effective_sync_date = sync_date or date.today()
+    taken_down_slugs = set() if taken_down is None else taken_down
     lines = content.splitlines()
     try:
         header_index = lines.index(TABLE_HEADER)
@@ -415,6 +463,8 @@ def sync_readme(
         route_url, route, namespace_label = row_route_and_namespace(parts[2])
         if namespace_label == "Coding" and POSITIVE_NUMERIC_ALIAS.match(route):
             continue
+        if route in taken_down_slugs:
+            continue
         existing_label = parts[3].strip() if has_format_column else None
         if existing_label is not None and existing_label not in KNOWN_LABELS:
             raise ValueError(
@@ -451,6 +501,8 @@ def sync_readme(
     if managed_rows is not None:
         for route_url, managed_row in managed_rows.items():
             if route_url in seen_managed_routes:
+                continue
+            if route_url.rsplit("/", 1)[-1] in taken_down_slugs:
                 continue
             rendered = render_managed_row(
                 managed_row,
@@ -676,6 +728,7 @@ def main() -> int:
         catalogs = load_catalogs(args.catalog_file)
         formats = build_format_index(catalogs["coding"])
         managed_rows = build_managed_rows(catalogs)
+        taken_down = load_taken_down_slugs()
         source = load_question_bank(ROOT)
         original = source.logical_content()
         updated, counts, catalog_missing = sync_readme(
@@ -683,6 +736,7 @@ def main() -> int:
             formats,
             managed_rows=managed_rows,
             sync_date=args.sync_date,
+            taken_down=taken_down,
         )
         updated = sync_format_links(updated, counts)
         updated = sync_company_list(updated, managed_rows)
