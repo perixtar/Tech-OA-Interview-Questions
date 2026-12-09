@@ -371,7 +371,7 @@ class SyncPracticeFormatsTest(unittest.TestCase):
         self.assertIn("|**Example**|", updated)
         self.assertNotIn("<img", updated)
 
-    def test_sync_omits_protected_numeric_alias_rows(self) -> None:
+    def test_sync_keeps_numeric_alias_rows(self) -> None:
         content = "\n".join(
             [
                 sync.TABLE_HEADER,
@@ -397,13 +397,195 @@ class SyncPracticeFormatsTest(unittest.TestCase):
 
         updated, counts, catalog_missing = sync.sync_readme(
             content,
-            {"1.protected": "Coding", "public.slug": "Coding"},
+            {"public.slug": "Coding"},
         )
 
-        self.assertNotIn("1.protected", updated)
-        self.assertIn("/problems/public.slug", updated)
+        self.assertIn(
+            "|**Example**|[Protected](https://www.fastprep.io/problems/1.protected)|"
+            "Coding|[Practice](https://www.fastprep.io/problems/1.protected)|"
+            "Jan 02, 2026|",
+            updated,
+        )
+        self.assertIn("/problems/public.slug)", updated)
+        self.assertEqual(counts, {"Coding": 2})
+        self.assertEqual(catalog_missing, [])
+        self.assertEqual(sync.sync_readme(updated, {"public.slug": "Coding"})[0], updated)
+
+    def test_slug_aliases_rewrite_both_links_in_generated_pages(self) -> None:
+        aliases = sync.load_slug_aliases()
+
+        def row(company: str, title: str, route: str, updated: str) -> str:
+            url = f"https://www.fastprep.io/problems/{route}"
+            return (
+                f"|**{company}**|[{title}]({url})|Coding|"
+                f"[![Practice][p]]({url})|{updated}|"
+            )
+
+        content = "\n".join(
+            [
+                sync.TABLE_HEADER,
+                sync.TABLE_DIVIDER,
+                row("Example", "Public", "public.slug", "Dec 31, 2025"),
+                row(
+                    "Amazon",
+                    "Shipments",
+                    "amazon-maximum-number-of-shipments",
+                    "Jan 01, 2026",
+                ),
+                row("Example", "Protected", "1.protected", "Jan 02, 2026"),
+                row(
+                    "Google",
+                    "Other",
+                    "google-count-code-with-sum-extra",
+                    "Jan 03, 2026",
+                ),
+                row(
+                    "Google",
+                    "Count Code",
+                    "google-count-code-with-sum",
+                    "Jan 04, 2026",
+                ),
+                sync.BOTTOM_ANCHOR,
+                "",
+            ]
+        )
+        formats = {
+            "public.slug": "Coding",
+            "google-count-code-with-sum-extra": "Coding",
+        }
+
+        updated, counts, catalog_missing = sync.sync_readme(
+            content, formats, slug_aliases=aliases
+        )
+
+        expected = "\n".join(
+            [
+                sync.TABLE_HEADER,
+                sync.TABLE_DIVIDER,
+                row(
+                    "Google",
+                    "Count Code",
+                    "1.google-count-code-with-sum",
+                    "Jan 04, 2026",
+                ),
+                row(
+                    "Google",
+                    "Other",
+                    "google-count-code-with-sum-extra",
+                    "Jan 03, 2026",
+                ),
+                row("Example", "Protected", "1.protected", "Jan 02, 2026"),
+                row(
+                    "Amazon",
+                    "Shipments",
+                    "2.amazon-maximum-number-of-shipments",
+                    "Jan 01, 2026",
+                ),
+                row("Example", "Public", "public.slug", "Dec 31, 2025"),
+                sync.BOTTOM_ANCHOR,
+                "",
+            ]
+        )
+        self.assertEqual(updated, expected)
+        self.assertEqual(counts, {"Coding": 5})
+        self.assertEqual(catalog_missing, [])
+        self.assertEqual(
+            sync.sync_readme(updated, formats, slug_aliases=aliases)[0], updated
+        )
+
+        coding_pages = "\n".join(
+            sync.render_format_pages(updated, counts).values()
+        )
+        question_pages = "\n".join(
+            sync.render_question_bank_pages(updated).values()
+        )
+        for rendered in (coding_pages, question_pages):
+            self.assertEqual(
+                rendered.count(
+                    "https://www.fastprep.io/problems/1.google-count-code-with-sum)"
+                ),
+                2,
+            )
+            self.assertEqual(
+                rendered.count(
+                    "https://www.fastprep.io/problems/"
+                    "2.amazon-maximum-number-of-shipments)"
+                ),
+                2,
+            )
+            self.assertNotIn(
+                "https://www.fastprep.io/problems/google-count-code-with-sum)",
+                rendered,
+            )
+            self.assertNotIn(
+                "https://www.fastprep.io/problems/"
+                "amazon-maximum-number-of-shipments)",
+                rendered,
+            )
+            self.assertIn("google-count-code-with-sum-extra)", rendered)
+            self.assertIn("/problems/1.protected)", rendered)
+            self.assertIn("/problems/public.slug)", rendered)
+
+    def test_previous_numeric_alias_can_move_to_the_current_alias(self) -> None:
+        aliases = {
+            "1.amazon-maximum-number-of-shipments": (
+                "2.amazon-maximum-number-of-shipments"
+            )
+        }
+
+        updated, counts, catalog_missing = sync.sync_readme(
+            readme_row("1.amazon-maximum-number-of-shipments"),
+            {},
+            slug_aliases=aliases,
+        )
+
+        self.assertEqual(
+            updated.count(
+                "https://www.fastprep.io/problems/"
+                "2.amazon-maximum-number-of-shipments)"
+            ),
+            2,
+        )
+        self.assertNotIn(
+            "https://www.fastprep.io/problems/1.amazon-maximum-number-of-shipments)",
+            updated,
+        )
         self.assertEqual(counts, {"Coding": 1})
         self.assertEqual(catalog_missing, [])
+        self.assertEqual(
+            sync.sync_readme(updated, {}, slug_aliases=aliases)[0], updated
+        )
+
+    def test_committed_slug_aliases_match_known_takedowns(self) -> None:
+        payload = json.loads(sync.SLUG_ALIASES_PATH.read_text(encoding="utf-8"))
+
+        self.assertIn("add one entry under aliases", payload["comment"])
+        self.assertIn("both links", payload["comment"])
+        self.assertEqual(
+            sync.load_slug_aliases(),
+            {
+                "google-count-code-with-sum": "1.google-count-code-with-sum",
+                "amazon-maximum-number-of-shipments": (
+                    "2.amazon-maximum-number-of-shipments"
+                ),
+            },
+        )
+
+    def test_slug_alias_file_rejects_invalid_entries(self) -> None:
+        invalid = [
+            {"aliases": {"ok-slug": "not-an-alias"}},
+            {"aliases": {"ok-slug": "1.ok-slug", "other-slug": "1.ok-slug"}},
+            {"aliases": {"1.ok-slug": "1.ok-slug"}},
+            {"ok-slug": "1.ok-slug"},
+            {"comment": "hi", "aliases": {"bad slug": "1.bad"}},
+            {"comment": ["not", "a string"], "aliases": {}},
+        ]
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            path = Path(temporary_directory) / "aliases.json"
+            for payload in invalid:
+                path.write_text(json.dumps(payload), encoding="utf-8")
+                with self.assertRaises(ValueError):
+                    sync.load_slug_aliases(path)
 
     def test_managed_rows_use_compact_rendering(self) -> None:
         row = sync.build_managed_rows(
