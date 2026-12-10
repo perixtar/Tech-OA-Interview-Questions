@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (792)](formats/system-design.md) · [Low-level design (249)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (794)](formats/system-design.md) · [Low-level design (249)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -283,6 +283,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Angel One**|[Design a Stock Portfolio Profit Tracker](https://www.fastprep.io/low-level-design/stock-portfolio-profit-tracker)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/stock-portfolio-profit-tracker)|🆕 Nov 14, 2026|
 |**The D.E. Shaw Group**|[Design an Online Bookstore with Its SQL Queries](https://www.fastprep.io/low-level-design/online-bookstore-classes-and-queries)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/online-bookstore-classes-and-queries)|🆕 Nov 14, 2026|
 |**Addepar**|[Design and Implement Payment Authorization Holds](https://www.fastprep.io/low-level-design/payment-authorization-holds)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/payment-authorization-holds)|🆕 Nov 14, 2026|
+|**Microsoft**|[Design a Profile and Order Aggregation Service](https://www.fastprep.io/system-design/profile-order-aggregation-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/profile-order-aggregation-service)|🆕 Nov 14, 2026|
 |**Agoda / Amazon**|[Design a Flight Search and Booking Aggregator](https://www.fastprep.io/system-design/flight-search-booking-aggregation-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/flight-search-booking-aggregation-platform)|🆕 Nov 13, 2026|
 |**Amazon**|[Design and Implement Hotel Room Pricing](https://www.fastprep.io/low-level-design/hotel-room-pricing)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/hotel-room-pricing)|🆕 Nov 13, 2026|
 |**Snowflake / Perplexity AI**|[Design Memory for an AI Assistant](https://www.fastprep.io/system-design/agent-memory-architecture)|System design|[![Practice][p]](https://www.fastprep.io/system-design/agent-memory-architecture)|🆕 Nov 13, 2026|
@@ -1683,5 +1684,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Salesforce**|[Maximize Monsters Defeated](https://www.fastprep.io/problems/salesforce-maximize-monsters-defeated)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-maximize-monsters-defeated)|Sep 25, 2026|
 |**Zomato / Eternal**|[Friend Circles and Redundant Connections](https://www.fastprep.io/problems/zomato-friend-circles-and-redundant-edges)|Coding|[![Practice][p]](https://www.fastprep.io/problems/zomato-friend-circles-and-redundant-edges)|Sep 25, 2026|
 |**Groww**|[Design a Good-Till-Trade Order Service](https://www.fastprep.io/system-design/good-till-trade-order-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/good-till-trade-order-service)|Sep 25, 2026|
-|**Fox Corporation**|[Design Payment-Gateway Outage Alerting](https://www.fastprep.io/system-design/payment-gateway-outage-alerting-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/payment-gateway-outage-alerting-platform)|Sep 25, 2026|
 <a id="bottom"></a>
