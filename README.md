@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (796)](formats/system-design.md) · [Low-level design (251)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (796)](formats/system-design.md) · [Low-level design (253)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -59,6 +59,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Amazon / Amazon Web Services**|[Design File-System Search with Symlink Safety](https://www.fastprep.io/low-level-design/filesystem-search-with-symlink-safety)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/filesystem-search-with-symlink-safety)|🔥 Dec 04, 2026|
 |**PhonePe**|[Design and Implement a To-Do Workflow Application](https://www.fastprep.io/low-level-design/to-do-workflow-application)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/to-do-workflow-application)|🔥 Dec 04, 2026|
 |**Harvey**|[Design an LLM Provider Gateway with Product Priorities](https://www.fastprep.io/system-design/priority-aware-llm-provider-gateway)|System design|[![Practice][p]](https://www.fastprep.io/system-design/priority-aware-llm-provider-gateway)|🔥 Dec 04, 2026|
+|**Salesforce**|[Design a Building Escape Route Finder](https://www.fastprep.io/low-level-design/building-escape-route-finder)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/building-escape-route-finder)|🔥 Dec 04, 2026|
 |**Brex**|[Design a Peer-to-Peer Money Transfer System](https://www.fastprep.io/system-design/peer-to-peer-money-transfer-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/peer-to-peer-money-transfer-system)|🔥 Dec 03, 2026|
 |**Databricks**|[Design a Budget-Capped Book Purchase Across Many Sellers](https://www.fastprep.io/system-design/multi-seller-book-purchase-fanout)|System design|[![Practice][p]](https://www.fastprep.io/system-design/multi-seller-book-purchase-fanout)|🔥 Dec 03, 2026|
 |**Pinterest / Apple**|[Design a Real-Time Category Leaderboard](https://www.fastprep.io/system-design/real-time-category-leaderboard)|System design|[![Practice][p]](https://www.fastprep.io/system-design/real-time-category-leaderboard)|🔥 Dec 03, 2026|
@@ -1683,5 +1684,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Salesforce**|[Construct a Tree from Level-Order and Inorder Traversals](https://www.fastprep.io/problems/salesforce-construct-tree-level-inorder)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-construct-tree-level-inorder)|Sep 25, 2026|
 |**Salesforce**|[Maximize Monsters Defeated](https://www.fastprep.io/problems/salesforce-maximize-monsters-defeated)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-maximize-monsters-defeated)|Sep 25, 2026|
 |**Zomato / Eternal**|[Friend Circles and Redundant Connections](https://www.fastprep.io/problems/zomato-friend-circles-and-redundant-edges)|Coding|[![Practice][p]](https://www.fastprep.io/problems/zomato-friend-circles-and-redundant-edges)|Sep 25, 2026|
-|**Groww**|[Design a Good-Till-Trade Order Service](https://www.fastprep.io/system-design/good-till-trade-order-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/good-till-trade-order-service)|Sep 25, 2026|
 <a id="bottom"></a>

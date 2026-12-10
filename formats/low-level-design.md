@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**251 questions**
+**253 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -13,6 +13,7 @@
 |**Meesho**|[Quick Commerce Grocery Delivery](https://www.fastprep.io/low-level-design/quick-commerce-grocery-delivery)|[![Practice][p]](https://www.fastprep.io/low-level-design/quick-commerce-grocery-delivery)|🔥 Dec 05, 2026|
 |**Amazon / Amazon Web Services**|[Design File-System Search with Symlink Safety](https://www.fastprep.io/low-level-design/filesystem-search-with-symlink-safety)|[![Practice][p]](https://www.fastprep.io/low-level-design/filesystem-search-with-symlink-safety)|🔥 Dec 04, 2026|
 |**PhonePe**|[Design and Implement a To-Do Workflow Application](https://www.fastprep.io/low-level-design/to-do-workflow-application)|[![Practice][p]](https://www.fastprep.io/low-level-design/to-do-workflow-application)|🔥 Dec 04, 2026|
+|**Salesforce**|[Design a Building Escape Route Finder](https://www.fastprep.io/low-level-design/building-escape-route-finder)|[![Practice][p]](https://www.fastprep.io/low-level-design/building-escape-route-finder)|🔥 Dec 04, 2026|
 |**Flipkart**|[Smart Home Automation System](https://www.fastprep.io/low-level-design/smart-home-automation-system)|[![Practice][p]](https://www.fastprep.io/low-level-design/smart-home-automation-system)|🔥 Dec 03, 2026|
 |**Adobe**|[Extensible File Processing Pipeline](https://www.fastprep.io/low-level-design/file-processing-pipeline-framework)|[![Practice][p]](https://www.fastprep.io/low-level-design/file-processing-pipeline-framework)|🔥 Dec 03, 2026|
 |**Shopify / Microsoft**|[Design and Implement Bank Accounts and Transfers](https://www.fastprep.io/low-level-design/bank-accounts-and-transfers)|[![Practice][p]](https://www.fastprep.io/low-level-design/bank-accounts-and-transfers)|🔥 Dec 03, 2026|
@@ -187,6 +188,7 @@
 |**IMC Trading**|[Design an In-Memory Hotel Reservation System](https://www.fastprep.io/low-level-design/in-memory-hotel-reservation)|[![Practice][p]](https://www.fastprep.io/low-level-design/in-memory-hotel-reservation)|Dec 18, 2025|
 |**Microsoft**|[Design a Stock Exchange with Trader Accounts](https://www.fastprep.io/low-level-design/stock-exchange-with-accounts)|[![Practice][p]](https://www.fastprep.io/low-level-design/stock-exchange-with-accounts)|Dec 11, 2025|
 |**Microsoft**|[Design a Live Sports Scoreboard](https://www.fastprep.io/low-level-design/live-sports-scoreboard)|[![Practice][p]](https://www.fastprep.io/low-level-design/live-sports-scoreboard)|Dec 04, 2025|
+|**Microsoft**|[Design Restaurant Table Reservations](https://www.fastprep.io/low-level-design/restaurant-table-reservations)|[![Practice][p]](https://www.fastprep.io/low-level-design/restaurant-table-reservations)|Dec 04, 2025|
 |**BitGo**|[Design and Implement an In-Memory Relational Database Engine](https://www.fastprep.io/low-level-design/in-memory-relational-database-engine)|[![Practice][p]](https://www.fastprep.io/low-level-design/in-memory-relational-database-engine)|Nov 23, 2025|
 |**Jane Street**|[Design the Order Messages Between a Trading Firm and an Exchange](https://www.fastprep.io/low-level-design/trading-firm-exchange-order-messages)|[![Practice][p]](https://www.fastprep.io/low-level-design/trading-firm-exchange-order-messages)|Nov 23, 2025|
 |**Bloomberg LP**|[Design and Implement a Fair Event Registration Queue](https://www.fastprep.io/low-level-design/fair-event-registration-queue)|[![Practice][p]](https://www.fastprep.io/low-level-design/fair-event-registration-queue)|Nov 21, 2025|
