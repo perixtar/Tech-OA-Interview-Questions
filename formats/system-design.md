@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**789 questions**
+**791 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -31,6 +31,7 @@
 |**Databricks**|[Design a Budget-Capped Book Purchase Across Many Sellers](https://www.fastprep.io/system-design/multi-seller-book-purchase-fanout)|[![Practice][p]](https://www.fastprep.io/system-design/multi-seller-book-purchase-fanout)|🔥 Dec 03, 2026|
 |**Pinterest / Apple**|[Design a Real-Time Category Leaderboard](https://www.fastprep.io/system-design/real-time-category-leaderboard)|[![Practice][p]](https://www.fastprep.io/system-design/real-time-category-leaderboard)|🔥 Dec 03, 2026|
 |**Latent**|[Design a Prior-Authorization Worklist and Digest](https://www.fastprep.io/system-design/prior-authorization-worklist-and-digest)|[![Practice][p]](https://www.fastprep.io/system-design/prior-authorization-worklist-and-digest)|🔥 Dec 03, 2026|
+|**Microsoft**|[Design an AI Copilot for Reviewing Student Code](https://www.fastprep.io/system-design/ai-code-review-copilot-for-teachers)|[![Practice][p]](https://www.fastprep.io/system-design/ai-code-review-copilot-for-teachers)|🔥 Dec 03, 2026|
 |**Motive / Meta / Amazon**|[Design a Short-Video Sharing Platform](https://www.fastprep.io/system-design/short-video-sharing-platform)|[![Practice][p]](https://www.fastprep.io/system-design/short-video-sharing-platform)|🔥 Dec 02, 2026|
 |**DoorDash / Robinhood / Snowflake / Postman / Figma / LinkedIn / Airbnb / Nextdoor / Decagon / Amazon / Cursor / Temporal / Sumo Logic / Zip / HyperVerge / NVIDIA / Paytm / Cashfree Payments / Nuro**|[Design a Scheduled Job Execution System](https://www.fastprep.io/system-design/scheduled-job-execution-system)|[![Practice][p]](https://www.fastprep.io/system-design/scheduled-job-execution-system)|🔥 Dec 02, 2026|
 |**OpenAI**|[Design a Fair Multiplayer Typing Race](https://www.fastprep.io/system-design/multiplayer-typing-race)|[![Practice][p]](https://www.fastprep.io/system-design/multiplayer-typing-race)|🔥 Dec 02, 2026|
@@ -111,7 +112,7 @@
 |**Compass International Holdings**|[Design a Contact-Centric Email Inbox](https://www.fastprep.io/system-design/contact-centric-email-inbox)|[![Practice][p]](https://www.fastprep.io/system-design/contact-centric-email-inbox)|🆕 Nov 14, 2026|
 |**Databricks / The D.E. Shaw Group**|[Online Bookseller Platform](https://www.fastprep.io/system-design/online-bookseller-platform)|[![Practice][p]](https://www.fastprep.io/system-design/online-bookseller-platform)|🆕 Nov 14, 2026|
 |**Amazon**|[Design a Marketplace Product Review System](https://www.fastprep.io/system-design/marketplace-product-review-system)|[![Practice][p]](https://www.fastprep.io/system-design/marketplace-product-review-system)|🆕 Nov 14, 2026|
-|**Fivetran / Angel One**|[Design a Parking Lot Operations System](https://www.fastprep.io/system-design/parking-lot-operations-system)|[![Practice][p]](https://www.fastprep.io/system-design/parking-lot-operations-system)|🆕 Nov 14, 2026|
+|**Fivetran / Angel One / Salesforce**|[Design a Parking Lot Operations System](https://www.fastprep.io/system-design/parking-lot-operations-system)|[![Practice][p]](https://www.fastprep.io/system-design/parking-lot-operations-system)|🆕 Nov 14, 2026|
 |**Agoda / Amazon**|[Design a Flight Search and Booking Aggregator](https://www.fastprep.io/system-design/flight-search-booking-aggregation-platform)|[![Practice][p]](https://www.fastprep.io/system-design/flight-search-booking-aggregation-platform)|🆕 Nov 13, 2026|
 |**Snowflake / Perplexity AI**|[Design Memory for an AI Assistant](https://www.fastprep.io/system-design/agent-memory-architecture)|[![Practice][p]](https://www.fastprep.io/system-design/agent-memory-architecture)|🆕 Nov 13, 2026|
 |**Nubank**|[Design Chargeback Ingestion and Eligible-Record Export](https://www.fastprep.io/system-design/chargeback-ingestion-and-eligible-record-export)|[![Practice][p]](https://www.fastprep.io/system-design/chargeback-ingestion-and-eligible-record-export)|🆕 Nov 13, 2026|
@@ -613,6 +614,7 @@
 |**Datadog**|[Design a Real-Time Collaborative Pixel Canvas](https://www.fastprep.io/system-design/real-time-collaborative-pixel-canvas)|[![Practice][p]](https://www.fastprep.io/system-design/real-time-collaborative-pixel-canvas)|Jan 06, 2026|
 |**Microsoft**|[Design Intent Understanding While a User Types](https://www.fastprep.io/system-design/partial-input-intent-understanding)|[![Practice][p]](https://www.fastprep.io/system-design/partial-input-intent-understanding)|Dec 29, 2025|
 |**Google**|[Design Short-Video Near-Duplicate Detection](https://www.fastprep.io/system-design/short-video-near-duplicate-detection)|[![Practice][p]](https://www.fastprep.io/system-design/short-video-near-duplicate-detection)|Dec 28, 2025|
+|**Capital One**|[Design a Multi-Region Event Processing Platform](https://www.fastprep.io/system-design/multi-region-event-processing-platform)|[![Practice][p]](https://www.fastprep.io/system-design/multi-region-event-processing-platform)|Dec 24, 2025|
 |**Motive**|[Design a Freight Trip Capacity Matching Platform](https://www.fastprep.io/system-design/freight-trip-capacity-matching-platform)|[![Practice][p]](https://www.fastprep.io/system-design/freight-trip-capacity-matching-platform)|Dec 23, 2025|
 |**Meta**|[Design a General-Purpose Content Embedding Platform](https://www.fastprep.io/system-design/general-purpose-content-embedding-platform)|[![Practice][p]](https://www.fastprep.io/system-design/general-purpose-content-embedding-platform)|Dec 14, 2025|
 |**Datadog**|[Design a Photo Match Notification Service](https://www.fastprep.io/system-design/photo-match-notification-service)|[![Practice][p]](https://www.fastprep.io/system-design/photo-match-notification-service)|Dec 11, 2025|
