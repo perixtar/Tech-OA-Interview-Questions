@@ -383,14 +383,14 @@
 |**TikTok**|[Robot Final Direction](https://www.fastprep.io/problems/tiktok-robot-final-direction)|[![Practice][p]](https://www.fastprep.io/problems/tiktok-robot-final-direction)|🆕 Oct 26, 2026|
 |**TikTok**|[Catch Fish with Reusable Baits](https://www.fastprep.io/problems/tiktok-catch-fish-with-reusable-baits)|[![Practice][p]](https://www.fastprep.io/problems/tiktok-catch-fish-with-reusable-baits)|🆕 Oct 26, 2026|
 |**Pinterest**|[Minimum Bus Routes to a Destination](https://www.fastprep.io/problems/pinterest-minimum-bus-routes)|[![Practice][p]](https://www.fastprep.io/problems/pinterest-minimum-bus-routes)|🆕 Oct 26, 2026|
-|**Celebal Technologies**|[Second Largest Distinct Element](https://www.fastprep.io/problems/celebal-technologies-second-largest-distinct-element)|[![Practice][p]](https://www.fastprep.io/problems/celebal-technologies-second-largest-distinct-element)|🆕 Oct 25, 2026|
-|**Amazon**|[Course Schedule](https://www.fastprep.io/problems/amazon-course-schedule)|[![Practice][p]](https://www.fastprep.io/problems/amazon-course-schedule)|🆕 Oct 25, 2026|
-|**CARS24**|[Interleaving Strings](https://www.fastprep.io/problems/cars24-interleaving-string)|[![Practice][p]](https://www.fastprep.io/problems/cars24-interleaving-string)|🆕 Oct 25, 2026|
-|**Nielsen**|[Perfect Squares Matching a Pattern](https://www.fastprep.io/problems/nielsen-pattern-matching-perfect-squares)|[![Practice][p]](https://www.fastprep.io/problems/nielsen-pattern-matching-perfect-squares)|🆕 Oct 25, 2026|
-|**Nielsen**|[Preorder of a Special Binary Tree](https://www.fastprep.io/problems/nielsen-special-bst-preorder)|[![Practice][p]](https://www.fastprep.io/problems/nielsen-special-bst-preorder)|🆕 Oct 25, 2026|
-|**NVIDIA**|[Minimize Task Resource Consumption](https://www.fastprep.io/problems/nvidia-minimize-task-resource-consumption)|[![Practice][p]](https://www.fastprep.io/problems/nvidia-minimize-task-resource-consumption)|🆕 Oct 25, 2026|
-|**NVIDIA**|[Minimum Project Bid Cost](https://www.fastprep.io/problems/nvidia-minimum-project-bid-cost)|[![Practice][p]](https://www.fastprep.io/problems/nvidia-minimum-project-bid-cost)|🆕 Oct 25, 2026|
-|**Replit**|[Compress Editor Actions into Operational Transform Operations](https://www.fastprep.io/problems/replit-compress-editor-actions-to-ot)|[![Practice][p]](https://www.fastprep.io/problems/replit-compress-editor-actions-to-ot)|🆕 Oct 25, 2026|
+|**Celebal Technologies**|[Second Largest Distinct Element](https://www.fastprep.io/problems/celebal-technologies-second-largest-distinct-element)|[![Practice][p]](https://www.fastprep.io/problems/celebal-technologies-second-largest-distinct-element)|Oct 25, 2026|
+|**Amazon**|[Course Schedule](https://www.fastprep.io/problems/amazon-course-schedule)|[![Practice][p]](https://www.fastprep.io/problems/amazon-course-schedule)|Oct 25, 2026|
+|**CARS24**|[Interleaving Strings](https://www.fastprep.io/problems/cars24-interleaving-string)|[![Practice][p]](https://www.fastprep.io/problems/cars24-interleaving-string)|Oct 25, 2026|
+|**Nielsen**|[Perfect Squares Matching a Pattern](https://www.fastprep.io/problems/nielsen-pattern-matching-perfect-squares)|[![Practice][p]](https://www.fastprep.io/problems/nielsen-pattern-matching-perfect-squares)|Oct 25, 2026|
+|**Nielsen**|[Preorder of a Special Binary Tree](https://www.fastprep.io/problems/nielsen-special-bst-preorder)|[![Practice][p]](https://www.fastprep.io/problems/nielsen-special-bst-preorder)|Oct 25, 2026|
+|**NVIDIA**|[Minimize Task Resource Consumption](https://www.fastprep.io/problems/nvidia-minimize-task-resource-consumption)|[![Practice][p]](https://www.fastprep.io/problems/nvidia-minimize-task-resource-consumption)|Oct 25, 2026|
+|**NVIDIA**|[Minimum Project Bid Cost](https://www.fastprep.io/problems/nvidia-minimum-project-bid-cost)|[![Practice][p]](https://www.fastprep.io/problems/nvidia-minimum-project-bid-cost)|Oct 25, 2026|
+|**Replit**|[Compress Editor Actions into Operational Transform Operations](https://www.fastprep.io/problems/replit-compress-editor-actions-to-ot)|[![Practice][p]](https://www.fastprep.io/problems/replit-compress-editor-actions-to-ot)|Oct 25, 2026|
 |**Amazon**|[Reorganize a String](https://www.fastprep.io/problems/amazon-reorganize-string)|[![Practice][p]](https://www.fastprep.io/problems/amazon-reorganize-string)|Oct 24, 2026|
 |**CARS24**|[Daily Temperatures](https://www.fastprep.io/problems/cars24-daily-temperatures)|[![Practice][p]](https://www.fastprep.io/problems/cars24-daily-temperatures)|Oct 24, 2026|
 |**CARS24**|[LRU Cache Operation Sequence](https://www.fastprep.io/problems/cars24-lru-cache)|[![Practice][p]](https://www.fastprep.io/problems/cars24-lru-cache)|Oct 24, 2026|
@@ -1828,4 +1828,5 @@
 |**eBay**|[Single-Pass Search in a Rotated Sorted Array](https://www.fastprep.io/problems/ebay-single-pass-rotated-array-search)|[![Practice][p]](https://www.fastprep.io/problems/ebay-single-pass-rotated-array-search)|Jul 30, 2026|
 |**Opendoor**|[Finite Same-Origin Web Crawler](https://www.fastprep.io/problems/opendoor-finite-web-crawler)|[![Practice][p]](https://www.fastprep.io/problems/opendoor-finite-web-crawler)|Jul 30, 2026|
 |**Oracle**|[Enumerate Right-and-Down Matrix Paths](https://www.fastprep.io/problems/oracle-enumerate-right-down-matrix-paths)|[![Practice][p]](https://www.fastprep.io/problems/oracle-enumerate-right-down-matrix-paths)|Jul 30, 2026|
+|**Oracle**|[Maximize Movie Ratings Without Consecutive Skips](https://www.fastprep.io/problems/oracle-maximize-movie-ratings)|[![Practice][p]](https://www.fastprep.io/problems/oracle-maximize-movie-ratings)|Jul 30, 2026|
 <a id="bottom"></a>
