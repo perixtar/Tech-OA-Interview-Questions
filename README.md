@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (794)](formats/system-design.md) · [Low-level design (249)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (796)](formats/system-design.md) · [Low-level design (251)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -99,7 +99,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Shopify**|[Macaron Order with Set Discounts](https://www.fastprep.io/problems/shopify-macaron-order-price)|Coding|[![Practice][p]](https://www.fastprep.io/problems/shopify-macaron-order-price)|🔥 Nov 27, 2026|
 |**Stripe**|[Split Tender Part 2 - Expiration Dates](https://www.fastprep.io/problems/stripe-split-tender-expiration-dates)|Coding|[![Practice][p]](https://www.fastprep.io/problems/stripe-split-tender-expiration-dates)|🔥 Nov 27, 2026|
 |**Stripe**|[Split Tender Part 3 - Surcharges](https://www.fastprep.io/problems/stripe-split-tender-surcharges)|Coding|[![Practice][p]](https://www.fastprep.io/problems/stripe-split-tender-surcharges)|🔥 Nov 27, 2026|
-|**Postman / Anduril / DigitalOcean / Oracle / Adobe / Uber Freight / Grab / Goldman Sachs / Salesforce / Vercel / Sentry / Motive / Deloitte / ZipRecruiter / DoorDash / Expedia / Bloomberg LP / CHECK24 / eBay**|[Design a URL Shortening Service](https://www.fastprep.io/system-design/url-shortening-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/url-shortening-service)|🔥 Nov 27, 2026|
+|**Postman / Anduril / DigitalOcean / Oracle / Adobe / Uber Freight / Grab / Goldman Sachs / Salesforce / Vercel / Sentry / Motive / Deloitte / ZipRecruiter / DoorDash / Expedia / Bloomberg LP / CHECK24 / eBay / Microsoft**|[Design a URL Shortening Service](https://www.fastprep.io/system-design/url-shortening-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/url-shortening-service)|🔥 Nov 27, 2026|
 |**Rivian**|[Design a Multi-Tenant Vehicle-to-Cloud Platform](https://www.fastprep.io/system-design/vehicle-to-cloud-platform-multi-tenant-scaling)|System design|[![Practice][p]](https://www.fastprep.io/system-design/vehicle-to-cloud-platform-multi-tenant-scaling)|🔥 Nov 27, 2026|
 |**OpenAI / Figma / Cresta / Tekion**|[Design an Agent Evaluation Platform](https://www.fastprep.io/system-design/agent-evaluation-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/agent-evaluation-platform)|🔥 Nov 27, 2026|
 |**Headway**|[Design a Doctor Appointment Booking and Search System](https://www.fastprep.io/system-design/doctor-appointment-booking-and-search)|System design|[![Practice][p]](https://www.fastprep.io/system-design/doctor-appointment-booking-and-search)|🔥 Nov 27, 2026|
