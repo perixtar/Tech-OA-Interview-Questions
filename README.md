@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (798)](formats/system-design.md) · [Low-level design (253)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (799)](formats/system-design.md) · [Low-level design (253)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -39,8 +39,10 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Google / Microsoft / LinkedIn / Yahoo**|[Design Learned Web Search Ranking](https://www.fastprep.io/system-design/learned-web-search-ranking)|System design|[![Practice][p]](https://www.fastprep.io/system-design/learned-web-search-ranking)|🔥 Dec 09, 2026|
 |**BNSF Railway**|[Design a Track Status Service for Many Rail Terminals](https://www.fastprep.io/system-design/rail-track-status-source-of-truth)|System design|[![Practice][p]](https://www.fastprep.io/system-design/rail-track-status-source-of-truth)|🔥 Dec 09, 2026|
 |**Yahoo**|[Design an LLM-Based Web Search Product](https://www.fastprep.io/system-design/llm-based-consumer-web-search)|System design|[![Practice][p]](https://www.fastprep.io/system-design/llm-based-consumer-web-search)|🔥 Dec 09, 2026|
+|**LinkedIn**|[Design Ad Delivery for Qualified Leads](https://www.fastprep.io/system-design/qualified-lead-ad-delivery)|System design|[![Practice][p]](https://www.fastprep.io/system-design/qualified-lead-ad-delivery)|🔥 Dec 09, 2026|
 |**Meta**|[Repair and Extend a Maze Solver](https://www.fastprep.io/project-coding/meta-maze-solver)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/meta-maze-solver)|🔥 Dec 08, 2026|
 |**Google / Snap Inc. / Roblox**|[Design a Harmful-Content Classification Service](https://www.fastprep.io/system-design/harmful-content-classification-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/harmful-content-classification-service)|🔥 Dec 08, 2026|
+|**Scribd / PostHog / Vanta / Attentive / Atlassian / Wayfair**|[Design a Product Feature Event Analytics Platform](https://www.fastprep.io/system-design/product-feature-event-analytics-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/product-feature-event-analytics-platform)|🔥 Dec 08, 2026|
 |**Oracle / Retell AI / Apple / Google / Walmart / Flipkart / Globalization Partners / Amazon / Reddit / Atlassian / Snowflake / Tennr / Teradata / Securonix / slice / Decagon / WisdomAI / Pinterest / NexHealth / Zoox**|[Design a Distributed Rate Limiter](https://www.fastprep.io/system-design/distributed-rate-limiter)|System design|[![Practice][p]](https://www.fastprep.io/system-design/distributed-rate-limiter)|🔥 Dec 07, 2026|
 |**Amazon / Lyft / Google / Pinterest / Snowflake / Datadog / Decagon**|[Design a Web Crawler](https://www.fastprep.io/system-design/web-crawler)|System design|[![Practice][p]](https://www.fastprep.io/system-design/web-crawler)|🔥 Dec 07, 2026|
 |**Intuit**|[Design Personalized Search for a Streaming Catalog](https://www.fastprep.io/system-design/streaming-catalog-personalized-search)|System design|[![Practice][p]](https://www.fastprep.io/system-design/streaming-catalog-personalized-search)|🔥 Dec 07, 2026|
@@ -1683,6 +1685,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Kaseya**|[Best Stock Profit With a Sell Fee](https://www.fastprep.io/problems/kaseya-stock-profit-with-sell-fee)|Coding|[![Practice][p]](https://www.fastprep.io/problems/kaseya-stock-profit-with-sell-fee)|Sep 25, 2026|
 |**Moveworks**|[Underline Shortest Unique Substrings](https://www.fastprep.io/problems/moveworks-shortest-unique-substring-highlighting)|Coding|[![Practice][p]](https://www.fastprep.io/problems/moveworks-shortest-unique-substring-highlighting)|Sep 25, 2026|
 |**Odoo**|[Same Binary Tree](https://www.fastprep.io/problems/odoo-same-binary-tree)|Coding|[![Practice][p]](https://www.fastprep.io/problems/odoo-same-binary-tree)|Sep 25, 2026|
-|**Salesforce**|[Construct a Tree from Level-Order and Inorder Traversals](https://www.fastprep.io/problems/salesforce-construct-tree-level-inorder)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-construct-tree-level-inorder)|Sep 25, 2026|
-|**Salesforce**|[Maximize Monsters Defeated](https://www.fastprep.io/problems/salesforce-maximize-monsters-defeated)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-maximize-monsters-defeated)|Sep 25, 2026|
 <a id="bottom"></a>

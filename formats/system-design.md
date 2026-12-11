@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**798 questions**
+**799 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -13,7 +13,9 @@
 |**Google / Microsoft / LinkedIn / Yahoo**|[Design Learned Web Search Ranking](https://www.fastprep.io/system-design/learned-web-search-ranking)|[![Practice][p]](https://www.fastprep.io/system-design/learned-web-search-ranking)|🔥 Dec 09, 2026|
 |**BNSF Railway**|[Design a Track Status Service for Many Rail Terminals](https://www.fastprep.io/system-design/rail-track-status-source-of-truth)|[![Practice][p]](https://www.fastprep.io/system-design/rail-track-status-source-of-truth)|🔥 Dec 09, 2026|
 |**Yahoo**|[Design an LLM-Based Web Search Product](https://www.fastprep.io/system-design/llm-based-consumer-web-search)|[![Practice][p]](https://www.fastprep.io/system-design/llm-based-consumer-web-search)|🔥 Dec 09, 2026|
+|**LinkedIn**|[Design Ad Delivery for Qualified Leads](https://www.fastprep.io/system-design/qualified-lead-ad-delivery)|[![Practice][p]](https://www.fastprep.io/system-design/qualified-lead-ad-delivery)|🔥 Dec 09, 2026|
 |**Google / Snap Inc. / Roblox**|[Design a Harmful-Content Classification Service](https://www.fastprep.io/system-design/harmful-content-classification-service)|[![Practice][p]](https://www.fastprep.io/system-design/harmful-content-classification-service)|🔥 Dec 08, 2026|
+|**Scribd / PostHog / Vanta / Attentive / Atlassian / Wayfair**|[Design a Product Feature Event Analytics Platform](https://www.fastprep.io/system-design/product-feature-event-analytics-platform)|[![Practice][p]](https://www.fastprep.io/system-design/product-feature-event-analytics-platform)|🔥 Dec 08, 2026|
 |**Oracle / Retell AI / Apple / Google / Walmart / Flipkart / Globalization Partners / Amazon / Reddit / Atlassian / Snowflake / Tennr / Teradata / Securonix / slice / Decagon / WisdomAI / Pinterest / NexHealth / Zoox**|[Design a Distributed Rate Limiter](https://www.fastprep.io/system-design/distributed-rate-limiter)|[![Practice][p]](https://www.fastprep.io/system-design/distributed-rate-limiter)|🔥 Dec 07, 2026|
 |**Amazon / Lyft / Google / Pinterest / Snowflake / Datadog / Decagon**|[Design a Web Crawler](https://www.fastprep.io/system-design/web-crawler)|[![Practice][p]](https://www.fastprep.io/system-design/web-crawler)|🔥 Dec 07, 2026|
 |**Intuit**|[Design Personalized Search for a Streaming Catalog](https://www.fastprep.io/system-design/streaming-catalog-personalized-search)|[![Practice][p]](https://www.fastprep.io/system-design/streaming-catalog-personalized-search)|🔥 Dec 07, 2026|
@@ -341,7 +343,6 @@
 |**Apple**|[Design an Asynchronous Cloud Resource API](https://www.fastprep.io/system-design/asynchronous-cloud-resource-api)|[![Practice][p]](https://www.fastprep.io/system-design/asynchronous-cloud-resource-api)|Sep 24, 2026|
 |**ByteDance / Groww**|[Design an Event Booking and Analytics Platform](https://www.fastprep.io/system-design/event-booking-and-analytics-platform)|[![Practice][p]](https://www.fastprep.io/system-design/event-booking-and-analytics-platform)|Sep 23, 2026|
 |**Microsoft**|[Nearby Restaurant Search Service](https://www.fastprep.io/system-design/nearby-restaurant-search-service)|[![Practice][p]](https://www.fastprep.io/system-design/nearby-restaurant-search-service)|Sep 23, 2026|
-|**Scribd / PostHog / Vanta / Attentive / Atlassian / Wayfair**|[Design a Product Feature Event Analytics Platform](https://www.fastprep.io/system-design/product-feature-event-analytics-platform)|[![Practice][p]](https://www.fastprep.io/system-design/product-feature-event-analytics-platform)|Sep 23, 2026|
 |**Microsoft**|[Design a Desktop Application Notification System](https://www.fastprep.io/system-design/desktop-application-notification-system)|[![Practice][p]](https://www.fastprep.io/system-design/desktop-application-notification-system)|Sep 23, 2026|
 |**Google**|[Design a Smile-Detection Evaluation Platform](https://www.fastprep.io/system-design/smile-detection-evaluation-platform)|[![Practice][p]](https://www.fastprep.io/system-design/smile-detection-evaluation-platform)|Sep 23, 2026|
 |**Abnormal Security / Apple / Indeed**|[Evolve a Read-Write Record Service](https://www.fastprep.io/system-design/read-write-service-scaling-review)|[![Practice][p]](https://www.fastprep.io/system-design/read-write-service-scaling-review)|Sep 23, 2026|
