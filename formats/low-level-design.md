@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**253 questions**
+**255 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -168,6 +168,7 @@
 |**Microsoft**|[Design a Constant-Time Parking Lot](https://www.fastprep.io/low-level-design/constant-time-parking-lot)|[![Practice][p]](https://www.fastprep.io/low-level-design/constant-time-parking-lot)|Jun 17, 2026|
 |**Amazon**|[Design an Advertising Campaign Metrics Tracker](https://www.fastprep.io/low-level-design/advertising-campaign-metrics-tracker)|[![Practice][p]](https://www.fastprep.io/low-level-design/advertising-campaign-metrics-tracker)|Jun 12, 2026|
 |**Onehouse**|[Design a Thread-Safe In-Memory Workflow Orchestrator](https://www.fastprep.io/low-level-design/thread-safe-in-memory-workflow-orchestrator)|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-in-memory-workflow-orchestrator)|Jun 10, 2026|
+|**Salesforce**|[Design a Watch Party with Synchronized Playback](https://www.fastprep.io/low-level-design/watch-party-synchronized-playback)|[![Practice][p]](https://www.fastprep.io/low-level-design/watch-party-synchronized-playback)|Jun 10, 2026|
 |**Amazon**|[Design a People-Avoiding Robot Controller](https://www.fastprep.io/low-level-design/people-avoiding-robot-controller)|[![Practice][p]](https://www.fastprep.io/low-level-design/people-avoiding-robot-controller)|May 16, 2026|
 |**Bloomberg LP**|[Design a Snake Game](https://www.fastprep.io/low-level-design/snake-game-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/snake-game-domain)|May 11, 2026|
 |**Amazon / AMD**|[Design a Standard Deck with Shuffle and Sort](https://www.fastprep.io/low-level-design/standard-deck-shuffle-and-sort)|[![Practice][p]](https://www.fastprep.io/low-level-design/standard-deck-shuffle-and-sort)|Apr 25, 2026|
@@ -179,6 +180,7 @@
 |**Sentry**|[Design and Implement a Dependency-Aware Package Manager](https://www.fastprep.io/low-level-design/dependency-aware-package-manager)|[![Practice][p]](https://www.fastprep.io/low-level-design/dependency-aware-package-manager)|Feb 07, 2026|
 |**Razorpay**|[Design and Implement an ATM Machine](https://www.fastprep.io/low-level-design/atm-machine-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/atm-machine-domain)|Feb 02, 2026|
 |**Microsoft / Bloomberg LP**|[Design a Tic-Tac-Toe Game](https://www.fastprep.io/low-level-design/tic-tac-toe-game)|[![Practice][p]](https://www.fastprep.io/low-level-design/tic-tac-toe-game)|Jan 29, 2026|
+|**Salesforce**|[Design and Implement an In-Memory Message Queue with Topics and Offsets](https://www.fastprep.io/low-level-design/in-memory-topic-message-queue)|[![Practice][p]](https://www.fastprep.io/low-level-design/in-memory-topic-message-queue)|Jan 28, 2026|
 |**Navan**|[Design a Flight Offer Aggregator](https://www.fastprep.io/low-level-design/flight-offer-aggregation-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/flight-offer-aggregation-domain)|Jan 20, 2026|
 |**Citadel**|[Four-Exit Roundabout Simulator](https://www.fastprep.io/low-level-design/four-exit-roundabout-simulator)|[![Practice][p]](https://www.fastprep.io/low-level-design/four-exit-roundabout-simulator)|Jan 16, 2026|
 |**Stable Money**|[Design a Feature Configuration Personalization Service](https://www.fastprep.io/low-level-design/feature-configuration-personalization)|[![Practice][p]](https://www.fastprep.io/low-level-design/feature-configuration-personalization)|Jan 15, 2026|
