@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (801)](formats/system-design.md) · [Low-level design (259)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (803)](formats/system-design.md) · [Low-level design (260)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -581,7 +581,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**DoorDash**|[Build Live Dasher Tracking over Server-Sent Events](https://www.fastprep.io/project-coding/doordash-live-dasher-tracking)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/doordash-live-dasher-tracking)|🆕 Oct 30, 2026|
 |**DoorDash**|[Render a Card Grid from an API](https://www.fastprep.io/project-coding/doordash-api-card-grid)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/doordash-api-card-grid)|🆕 Oct 30, 2026|
 |**U.S. Bancorp**|[Repair an ATM Interface](https://www.fastprep.io/project-coding/us-bancorp-atm-interface-repair)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/us-bancorp-atm-interface-repair)|🆕 Oct 30, 2026|
-|**Atlassian**|[Repair Card PIN Validation and Persistence](https://www.fastprep.io/project-coding/atlassian-bank-card-pin-validation)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/atlassian-bank-card-pin-validation)|🆕 Oct 30, 2026|
+|**Atlassian**|[Add PIN Validation to a Card Service](https://www.fastprep.io/project-coding/atlassian-bank-card-pin-validation)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/atlassian-bank-card-pin-validation)|🆕 Oct 30, 2026|
 |**Bloomberg LP**|[Debug Seat Hold, Confirm and Cancel Rules](https://www.fastprep.io/project-coding/bloomberg-debug-seat-hold-booking)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/bloomberg-debug-seat-hold-booking)|🆕 Oct 30, 2026|
 |**Microsoft**|[Fewest Buses with the Full Route](https://www.fastprep.io/problems/microsoft-bus-routes-full-route)|Coding|[![Practice][p]](https://www.fastprep.io/problems/microsoft-bus-routes-full-route)|🆕 Oct 29, 2026|
 |**Microsoft**|[Pizza Price Calculator](https://www.fastprep.io/problems/microsoft-pizza-price-calculator)|Coding|[![Practice][p]](https://www.fastprep.io/problems/microsoft-pizza-price-calculator)|🆕 Oct 29, 2026|

@@ -1496,6 +1496,7 @@
 |**Amazon**|[Count Connected Components](https://www.fastprep.io/problems/amazon-count-connected-components)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-count-connected-components)|May 21, 2026|
 |**Postman**|[Design a Social Feed and Post Detail Experience](https://www.fastprep.io/system-design/social-feed-and-post-detail-experience)|System design|[![Practice][p]](https://www.fastprep.io/system-design/social-feed-and-post-detail-experience)|May 21, 2026|
 |**Citadel**|[Build a Call Counter: Per Key, Thread-Safe, Then Shared Across Processes](https://www.fastprep.io/project-coding/citadel-key-call-counter)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/citadel-key-call-counter)|May 21, 2026|
+|**Salesforce**|[Design a Venue Rental Booking System](https://www.fastprep.io/system-design/venue-rental-booking-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/venue-rental-booking-system)|May 21, 2026|
 |**Google**|[Detonate Bombs with Chain Reactions](https://www.fastprep.io/problems/google-detonate-bombs-chain-reaction)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-detonate-bombs-chain-reaction)|May 20, 2026|
 |**Guidewire**|[Minimum Boys Next to Girls](https://www.fastprep.io/problems/guidewire-minimum-boys-next-to-girls)|Coding|[![Practice][p]](https://www.fastprep.io/problems/guidewire-minimum-boys-next-to-girls)|May 20, 2026|
 |**Salesforce**|[Time Needed to Rearrange a Binary String](https://www.fastprep.io/problems/salesforce-time-to-rearrange-binary-string)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-time-to-rearrange-binary-string)|May 19, 2026|
@@ -1735,5 +1736,4 @@
 |**Intuit**|[Parse Comma-Separated Text](https://www.fastprep.io/problems/intuit-parse-delimited-text)|Coding|[![Practice][p]](https://www.fastprep.io/problems/intuit-parse-delimited-text)|Feb 11, 2026|
 |**OpenAI**|[Build a Toast Notification System](https://www.fastprep.io/project-coding/openai-toast-notification-system)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/openai-toast-notification-system)|Feb 09, 2026|
 |**Wells Fargo**|[Count Server Replacements](https://www.fastprep.io/problems/wellsfargo-count-server-replacements)|Coding|[![Practice][p]](https://www.fastprep.io/problems/wellsfargo-count-server-replacements)|Feb 08, 2026|
-|**Google**|[Design a Chatbot over Tables and Documents](https://www.fastprep.io/system-design/grounded-chatbot-over-tables-and-documents)|System design|[![Practice][p]](https://www.fastprep.io/system-design/grounded-chatbot-over-tables-and-documents)|Feb 08, 2026|
 <a id="bottom"></a>

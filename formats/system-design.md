@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**801 questions**
+**803 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -589,6 +589,7 @@
 |**Notion**|[Design a Calendar Search and Sync Platform](https://www.fastprep.io/system-design/calendar-search-and-sync-platform)|[![Practice][p]](https://www.fastprep.io/system-design/calendar-search-and-sync-platform)|Jun 05, 2026|
 |**Confluent / Bloomberg LP**|[Design a Priority-Aware Distributed Worker Platform](https://www.fastprep.io/system-design/priority-aware-distributed-worker-platform)|[![Practice][p]](https://www.fastprep.io/system-design/priority-aware-distributed-worker-platform)|Jun 03, 2026|
 |**Postman**|[Design a Social Feed and Post Detail Experience](https://www.fastprep.io/system-design/social-feed-and-post-detail-experience)|[![Practice][p]](https://www.fastprep.io/system-design/social-feed-and-post-detail-experience)|May 21, 2026|
+|**Salesforce**|[Design a Venue Rental Booking System](https://www.fastprep.io/system-design/venue-rental-booking-system)|[![Practice][p]](https://www.fastprep.io/system-design/venue-rental-booking-system)|May 21, 2026|
 |**Confluent**|[Design a Subscription News Feed API and Data Model](https://www.fastprep.io/system-design/subscription-news-feed-api-data-model)|[![Practice][p]](https://www.fastprep.io/system-design/subscription-news-feed-api-data-model)|May 17, 2026|
 |**Microsoft**|[Design a Firmware Update Rollout Service](https://www.fastprep.io/system-design/firmware-update-rollout-service)|[![Practice][p]](https://www.fastprep.io/system-design/firmware-update-rollout-service)|May 12, 2026|
 |**Datadog**|[Find a Target Photo in a Stream](https://www.fastprep.io/system-design/photo-stream-exact-match-search)|[![Practice][p]](https://www.fastprep.io/system-design/photo-stream-exact-match-search)|Apr 30, 2026|
@@ -653,6 +654,7 @@
 |**Capital One**|[Design the Migration of an Acquired Online Bank](https://www.fastprep.io/system-design/acquired-online-bank-migration)|[![Practice][p]](https://www.fastprep.io/system-design/acquired-online-bank-migration)|Oct 02, 2025|
 |**Microsoft**|[Design an AR Lens Creator and Publishing Platform](https://www.fastprep.io/system-design/ar-lens-creator-publishing-platform)|[![Practice][p]](https://www.fastprep.io/system-design/ar-lens-creator-publishing-platform)|Sep 30, 2025|
 |**Cerebras**|[Multi-Channel Message Routing Queue](https://www.fastprep.io/system-design/multi-channel-message-routing-queue)|[![Practice][p]](https://www.fastprep.io/system-design/multi-channel-message-routing-queue)|Sep 06, 2025|
+|**Stripe**|[Design an Account Takeover Risk Prediction System](https://www.fastprep.io/system-design/account-takeover-risk-prediction)|[![Practice][p]](https://www.fastprep.io/system-design/account-takeover-risk-prediction)|Aug 28, 2025|
 |**Palantir**|[Design a Shared-Interest Connection App](https://www.fastprep.io/system-design/shared-interest-connection-app)|[![Practice][p]](https://www.fastprep.io/system-design/shared-interest-connection-app)|Aug 27, 2025|
 |**Bloomberg LP**|[Design a Photo Album Sharing App](https://www.fastprep.io/system-design/photo-album-sharing-app)|[![Practice][p]](https://www.fastprep.io/system-design/photo-album-sharing-app)|Aug 24, 2025|
 |**Atlassian / Compass International Holdings / Better.com / Coinbase / Wayfair**|[Post Author Friend Count Serving](https://www.fastprep.io/system-design/post-author-friend-count-serving)|[![Practice][p]](https://www.fastprep.io/system-design/post-author-friend-count-serving)|Aug 23, 2025|

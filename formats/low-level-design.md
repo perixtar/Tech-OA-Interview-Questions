@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**259 questions**
+**260 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -200,6 +200,7 @@
 |**Jane Street**|[Design the Order Messages Between a Trading Firm and an Exchange](https://www.fastprep.io/low-level-design/trading-firm-exchange-order-messages)|[![Practice][p]](https://www.fastprep.io/low-level-design/trading-firm-exchange-order-messages)|Nov 23, 2025|
 |**Bloomberg LP**|[Design and Implement a Fair Event Registration Queue](https://www.fastprep.io/low-level-design/fair-event-registration-queue)|[![Practice][p]](https://www.fastprep.io/low-level-design/fair-event-registration-queue)|Nov 21, 2025|
 |**Hudson River Trading**|[Design a Mark-and-Sweep Garbage Collector](https://www.fastprep.io/low-level-design/mark-and-sweep-garbage-collector)|[![Practice][p]](https://www.fastprep.io/low-level-design/mark-and-sweep-garbage-collector)|Nov 06, 2025|
+|**Microsoft**|[Design a Role-Based Password Validator](https://www.fastprep.io/low-level-design/role-based-password-validator)|[![Practice][p]](https://www.fastprep.io/low-level-design/role-based-password-validator)|Oct 25, 2025|
 |**Rippling**|[Design Driver Dispatch for Food Orders](https://www.fastprep.io/low-level-design/food-order-driver-dispatch-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/food-order-driver-dispatch-domain)|Oct 18, 2025|
 |**Squarepoint Capital**|[Demonstrate Four OOP Principles](https://www.fastprep.io/low-level-design/four-oop-pillars-in-code)|[![Practice][p]](https://www.fastprep.io/low-level-design/four-oop-pillars-in-code)|Oct 16, 2025|
 |**Morgan Stanley**|[Model Room Appliances with OOP](https://www.fastprep.io/low-level-design/room-appliance-oop-model)|[![Practice][p]](https://www.fastprep.io/low-level-design/room-appliance-oop-model)|Oct 11, 2025|
