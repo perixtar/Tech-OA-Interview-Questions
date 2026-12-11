@@ -9,6 +9,9 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Kaseya**|[Best Stock Profit With a Sell Fee](https://www.fastprep.io/problems/kaseya-stock-profit-with-sell-fee)|Coding|[![Practice][p]](https://www.fastprep.io/problems/kaseya-stock-profit-with-sell-fee)|Sep 25, 2026|
+|**Moveworks**|[Underline Shortest Unique Substrings](https://www.fastprep.io/problems/moveworks-shortest-unique-substring-highlighting)|Coding|[![Practice][p]](https://www.fastprep.io/problems/moveworks-shortest-unique-substring-highlighting)|Sep 25, 2026|
+|**Odoo**|[Same Binary Tree](https://www.fastprep.io/problems/odoo-same-binary-tree)|Coding|[![Practice][p]](https://www.fastprep.io/problems/odoo-same-binary-tree)|Sep 25, 2026|
 |**Salesforce**|[Construct a Tree from Level-Order and Inorder Traversals](https://www.fastprep.io/problems/salesforce-construct-tree-level-inorder)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-construct-tree-level-inorder)|Sep 25, 2026|
 |**Salesforce**|[Maximize Monsters Defeated](https://www.fastprep.io/problems/salesforce-maximize-monsters-defeated)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-maximize-monsters-defeated)|Sep 25, 2026|
 |**Zomato / Eternal**|[Friend Circles and Redundant Connections](https://www.fastprep.io/problems/zomato-friend-circles-and-redundant-edges)|Coding|[![Practice][p]](https://www.fastprep.io/problems/zomato-friend-circles-and-redundant-edges)|Sep 25, 2026|
@@ -1734,6 +1737,4 @@
 |**DoorDash**|[Minimum Riders for Delivery Intervals](https://www.fastprep.io/problems/doordash-minimum-delivery-riders)|Coding|[![Practice][p]](https://www.fastprep.io/problems/doordash-minimum-delivery-riders)|Feb 07, 2026|
 |**Sentry**|[Design and Implement a Dependency-Aware Package Manager](https://www.fastprep.io/low-level-design/dependency-aware-package-manager)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/dependency-aware-package-manager)|Feb 07, 2026|
 |**Hebbia**|[LRU Cache Snapshot Printer](https://www.fastprep.io/problems/hebbia-cache-snapshot-printer)|Coding|[![Practice][p]](https://www.fastprep.io/problems/hebbia-cache-snapshot-printer)|Feb 06, 2026|
-|**Salesforce**|[Collect Opportunity Data in a Tree](https://www.fastprep.io/problems/salesforce-collect-opportunity-data-in-a-tree)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-collect-opportunity-data-in-a-tree)|Feb 06, 2026|
-|**Salesforce**|[Replace '?' to Avoid Adjacent Duplicates](https://www.fastprep.io/problems/salesforce-replace-question-mark-to-avoid-adjacent-duplicates)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-replace-question-mark-to-avoid-adjacent-duplicates)|Feb 06, 2026|
 <a id="bottom"></a>
