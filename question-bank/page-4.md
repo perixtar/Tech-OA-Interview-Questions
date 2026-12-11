@@ -9,6 +9,8 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Palantir**|[Design an Airline Aircraft Assignment Planner](https://www.fastprep.io/system-design/airline-aircraft-assignment-planner)|System design|[![Practice][p]](https://www.fastprep.io/system-design/airline-aircraft-assignment-planner)|Oct 25, 2022|
+|**Palantir**|[Minimum Calls for Repeated API Lookups](https://www.fastprep.io/problems/palantir-minimum-repeated-api-calls)|Coding|[![Practice][p]](https://www.fastprep.io/problems/palantir-minimum-repeated-api-calls)|Oct 25, 2022|
 |**Bloomberg LP**|[Add Two Numbers](https://www.fastprep.io/problems/bloomberg-add-two-numbers)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-add-two-numbers)|Oct 24, 2022|
 |**Bloomberg LP**|[Merge Sorted Array](https://www.fastprep.io/problems/bloomberg-merge-sorted-array)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-merge-sorted-array)|Oct 24, 2022|
 |**Optiver**|[Dynamic Future Pricing](https://www.fastprep.io/problems/optiver-future-pricing)|Coding|[![Practice][p]](https://www.fastprep.io/problems/optiver-future-pricing)|Oct 21, 2022|

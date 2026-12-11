@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**260 questions**
+**261 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -171,6 +171,7 @@
 |**Salesforce**|[Design a Watch Party with Synchronized Playback](https://www.fastprep.io/low-level-design/watch-party-synchronized-playback)|[![Practice][p]](https://www.fastprep.io/low-level-design/watch-party-synchronized-playback)|Jun 10, 2026|
 |**Salesforce**|[Design and Implement a Metrics System with Alert Rules and Notifications](https://www.fastprep.io/low-level-design/metrics-and-alert-rules-system)|[![Practice][p]](https://www.fastprep.io/low-level-design/metrics-and-alert-rules-system)|May 27, 2026|
 |**Amazon**|[Design a People-Avoiding Robot Controller](https://www.fastprep.io/low-level-design/people-avoiding-robot-controller)|[![Practice][p]](https://www.fastprep.io/low-level-design/people-avoiding-robot-controller)|May 16, 2026|
+|**Microsoft**|[Design an AI Tool Call Runner](https://www.fastprep.io/low-level-design/ai-tool-call-runner)|[![Practice][p]](https://www.fastprep.io/low-level-design/ai-tool-call-runner)|May 16, 2026|
 |**Bloomberg LP**|[Design a Snake Game](https://www.fastprep.io/low-level-design/snake-game-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/snake-game-domain)|May 11, 2026|
 |**Amazon / AMD**|[Design a Standard Deck with Shuffle and Sort](https://www.fastprep.io/low-level-design/standard-deck-shuffle-and-sort)|[![Practice][p]](https://www.fastprep.io/low-level-design/standard-deck-shuffle-and-sort)|Apr 25, 2026|
 |**Salesforce**|[Design a Workflow Step History Recorder](https://www.fastprep.io/low-level-design/workflow-step-history-recorder)|[![Practice][p]](https://www.fastprep.io/low-level-design/workflow-step-history-recorder)|Apr 05, 2026|
