@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**257 questions**
+**259 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -173,12 +173,14 @@
 |**Amazon**|[Design a People-Avoiding Robot Controller](https://www.fastprep.io/low-level-design/people-avoiding-robot-controller)|[![Practice][p]](https://www.fastprep.io/low-level-design/people-avoiding-robot-controller)|May 16, 2026|
 |**Bloomberg LP**|[Design a Snake Game](https://www.fastprep.io/low-level-design/snake-game-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/snake-game-domain)|May 11, 2026|
 |**Amazon / AMD**|[Design a Standard Deck with Shuffle and Sort](https://www.fastprep.io/low-level-design/standard-deck-shuffle-and-sort)|[![Practice][p]](https://www.fastprep.io/low-level-design/standard-deck-shuffle-and-sort)|Apr 25, 2026|
+|**Salesforce**|[Design a Workflow Step History Recorder](https://www.fastprep.io/low-level-design/workflow-step-history-recorder)|[![Practice][p]](https://www.fastprep.io/low-level-design/workflow-step-history-recorder)|Apr 05, 2026|
 |**Stripe**|[Design a Business KYC Verification Domain](https://www.fastprep.io/low-level-design/business-kyc-verification-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/business-kyc-verification-domain)|Mar 27, 2026|
 |**Microsoft**|[Design a Car Rental System with Design Patterns](https://www.fastprep.io/low-level-design/car-rental-design-patterns)|[![Practice][p]](https://www.fastprep.io/low-level-design/car-rental-design-patterns)|Mar 19, 2026|
 |**Salesforce**|[Design a Library Catalog with Filtered Search and Trending Books](https://www.fastprep.io/low-level-design/library-catalog-search-and-trending)|[![Practice][p]](https://www.fastprep.io/low-level-design/library-catalog-search-and-trending)|Mar 15, 2026|
 |**Confluent / Salesforce**|[Design and Implement a Thread-Safe Delayed Task Runner](https://www.fastprep.io/low-level-design/thread-safe-delayed-task-runner)|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-delayed-task-runner)|Mar 02, 2026|
 |**Salesforce**|[Implement the Observer Pattern, Then Move It to Kafka](https://www.fastprep.io/low-level-design/observer-pattern-with-kafka-follow-up)|[![Practice][p]](https://www.fastprep.io/low-level-design/observer-pattern-with-kafka-follow-up)|Mar 02, 2026|
 |**Bloomberg LP**|[Design an O(1) Randomized Set](https://www.fastprep.io/low-level-design/o1-randomized-set)|[![Practice][p]](https://www.fastprep.io/low-level-design/o1-randomized-set)|Feb 19, 2026|
+|**Salesforce**|[Design and Implement an Analyzer for Service Failures and Cyclic Dependencies](https://www.fastprep.io/low-level-design/service-dependency-impact-analyzer)|[![Practice][p]](https://www.fastprep.io/low-level-design/service-dependency-impact-analyzer)|Feb 13, 2026|
 |**Sentry**|[Design and Implement a Dependency-Aware Package Manager](https://www.fastprep.io/low-level-design/dependency-aware-package-manager)|[![Practice][p]](https://www.fastprep.io/low-level-design/dependency-aware-package-manager)|Feb 07, 2026|
 |**Razorpay**|[Design and Implement an ATM Machine](https://www.fastprep.io/low-level-design/atm-machine-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/atm-machine-domain)|Feb 02, 2026|
 |**Microsoft / Bloomberg LP**|[Design a Tic-Tac-Toe Game](https://www.fastprep.io/low-level-design/tic-tac-toe-game)|[![Practice][p]](https://www.fastprep.io/low-level-design/tic-tac-toe-game)|Jan 29, 2026|
