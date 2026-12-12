@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Capgemini**|[Detect a Linked-List Cycle](https://www.fastprep.io/problems/capgemini-linked-list-cycle)|Coding|[![Practice][p]](https://www.fastprep.io/problems/capgemini-linked-list-cycle)|Sep 25, 2026|
 |**Capgemini**|[Longest Substring Without Repeating Characters](https://www.fastprep.io/problems/capgemini-longest-substring-without-repeating-characters)|Coding|[![Practice][p]](https://www.fastprep.io/problems/capgemini-longest-substring-without-repeating-characters)|Sep 25, 2026|
 |**Capgemini**|[Merge Overlapping Intervals](https://www.fastprep.io/problems/capgemini-merge-overlapping-intervals)|Coding|[![Practice][p]](https://www.fastprep.io/problems/capgemini-merge-overlapping-intervals)|Sep 25, 2026|
 |**Capgemini**|[Merge Two Sorted Arrays](https://www.fastprep.io/problems/capgemini-merge-two-sorted-arrays)|Coding|[![Practice][p]](https://www.fastprep.io/problems/capgemini-merge-two-sorted-arrays)|Sep 25, 2026|
@@ -751,7 +752,6 @@
 |**Microsoft**|[Employee Hierarchy Cycle and Depth Analysis](https://www.fastprep.io/problems/microsoft-employee-hierarchy-cycle-and-depth)|Coding|[![Practice][p]](https://www.fastprep.io/problems/microsoft-employee-hierarchy-cycle-and-depth)|Sep 01, 2026|
 |**Microsoft**|[Most Visited String Sectors](https://www.fastprep.io/problems/microsoft-most-visited-string-sectors)|Coding|[![Practice][p]](https://www.fastprep.io/problems/microsoft-most-visited-string-sectors)|Sep 01, 2026|
 |**IMC Trading**|[Design Heterogeneous Compute Workload Allocation](https://www.fastprep.io/system-design/heterogeneous-compute-workload-allocation)|System design|[![Practice][p]](https://www.fastprep.io/system-design/heterogeneous-compute-workload-allocation)|Sep 01, 2026|
-|**Google**|[Design a Bookshelf with Reading Progress](https://www.fastprep.io/low-level-design/bookshelf-reading-progress)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/bookshelf-reading-progress)|Sep 01, 2026|
 |**Akuna Capital**|[Minimum Absolute Difference Pairs](https://www.fastprep.io/problems/akuna-minimum-absolute-difference-pairs)|Coding|[![Practice][p]](https://www.fastprep.io/problems/akuna-minimum-absolute-difference-pairs)|Sep 01, 2026|
 |**LinkedIn**|[Largest Number](https://www.fastprep.io/problems/linkedin-largest-number)|Coding|[![Practice][p]](https://www.fastprep.io/problems/linkedin-largest-number)|Sep 01, 2026|
 |**Snap Inc.**|[Most Stones Removed with Same Row or Column](https://www.fastprep.io/problems/snap-inc-most-stones-removed)|Coding|[![Practice][p]](https://www.fastprep.io/problems/snap-inc-most-stones-removed)|Sep 01, 2026|
