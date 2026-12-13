@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**805 questions**
+**807 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -15,6 +15,7 @@
 |**Rippling / Retool / Microsoft**|[Design a Room-Type Hotel Booking System](https://www.fastprep.io/system-design/room-type-hotel-booking-system)|[![Practice][p]](https://www.fastprep.io/system-design/room-type-hotel-booking-system)|🔥 Dec 11, 2026|
 |**Confluent / Wayfair / Atlassian / Microsoft**|[Diagnose and Scale a Multi-Region Cloud Service](https://www.fastprep.io/system-design/evidence-led-multi-region-service-evolution)|[![Practice][p]](https://www.fastprep.io/system-design/evidence-led-multi-region-service-evolution)|🔥 Dec 11, 2026|
 |**Microsoft**|[Design an Ad Allocation Simulator with Mutual Exclusion](https://www.fastprep.io/system-design/ad-allocation-simulator)|[![Practice][p]](https://www.fastprep.io/system-design/ad-allocation-simulator)|🔥 Dec 11, 2026|
+|**Intuit**|[Design Smart-Lock Access for Short-Term Rentals](https://www.fastprep.io/system-design/short-term-rental-smart-lock-access)|[![Practice][p]](https://www.fastprep.io/system-design/short-term-rental-smart-lock-access)|🔥 Dec 11, 2026|
 |**Bloomberg LP**|[Design a Sign-In Greeting API](https://www.fastprep.io/system-design/sign-in-greeting-api)|[![Practice][p]](https://www.fastprep.io/system-design/sign-in-greeting-api)|🔥 Dec 10, 2026|
 |**OpenAI**|[Design a Fair Multiplayer Typing Race](https://www.fastprep.io/system-design/multiplayer-typing-race)|[![Practice][p]](https://www.fastprep.io/system-design/multiplayer-typing-race)|🔥 Dec 10, 2026|
 |**Atlassian**|[Design a Multi-Business Invoice System](https://www.fastprep.io/system-design/multi-business-invoice-system)|[![Practice][p]](https://www.fastprep.io/system-design/multi-business-invoice-system)|🔥 Dec 10, 2026|
@@ -616,6 +617,7 @@
 |**Zillow**|[Design a Tractor Telemetry System](https://www.fastprep.io/system-design/tractor-telemetry-system)|[![Practice][p]](https://www.fastprep.io/system-design/tractor-telemetry-system)|Mar 17, 2026|
 |**Salesforce**|[Design a Single-Product Flash Sale System](https://www.fastprep.io/system-design/single-product-flash-sale)|[![Practice][p]](https://www.fastprep.io/system-design/single-product-flash-sale)|Mar 09, 2026|
 |**WhatNot**|[Design a Livestream Ranking Serving API](https://www.fastprep.io/system-design/livestream-ranking-serving-api)|[![Practice][p]](https://www.fastprep.io/system-design/livestream-ranking-serving-api)|Mar 07, 2026|
+|**Salesforce**|[Design an Agent Workflow for Bank Documents](https://www.fastprep.io/system-design/bank-document-agent-workflow)|[![Practice][p]](https://www.fastprep.io/system-design/bank-document-agent-workflow)|Feb 28, 2026|
 |**Figma**|[Design a Browser-Based Graphics Editor](https://www.fastprep.io/system-design/browser-graphics-editor)|[![Practice][p]](https://www.fastprep.io/system-design/browser-graphics-editor)|Feb 12, 2026|
 |**AMD**|[GPU Context-Switching Software Stack](https://www.fastprep.io/system-design/gpu-context-switching-software-stack)|[![Practice][p]](https://www.fastprep.io/system-design/gpu-context-switching-software-stack)|Feb 12, 2026|
 |**OpenAI**|[Design a Webhook Delivery Platform](https://www.fastprep.io/system-design/webhook-delivery-platform)|[![Practice][p]](https://www.fastprep.io/system-design/webhook-delivery-platform)|Feb 12, 2026|

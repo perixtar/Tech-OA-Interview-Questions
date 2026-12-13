@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (805)](formats/system-design.md) · [Low-level design (262)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (807)](formats/system-design.md) · [Low-level design (262)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -43,6 +43,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Confluent / Wayfair / Atlassian / Microsoft**|[Diagnose and Scale a Multi-Region Cloud Service](https://www.fastprep.io/system-design/evidence-led-multi-region-service-evolution)|System design|[![Practice][p]](https://www.fastprep.io/system-design/evidence-led-multi-region-service-evolution)|🔥 Dec 11, 2026|
 |**Microsoft**|[Design an Ad Allocation Simulator with Mutual Exclusion](https://www.fastprep.io/system-design/ad-allocation-simulator)|System design|[![Practice][p]](https://www.fastprep.io/system-design/ad-allocation-simulator)|🔥 Dec 11, 2026|
 |**Apple**|[Design and Implement a Data Collector with Pluggable Aggregations and Deduplication](https://www.fastprep.io/low-level-design/pluggable-aggregation-data-collector)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/pluggable-aggregation-data-collector)|🔥 Dec 11, 2026|
+|**Intuit**|[Design Smart-Lock Access for Short-Term Rentals](https://www.fastprep.io/system-design/short-term-rental-smart-lock-access)|System design|[![Practice][p]](https://www.fastprep.io/system-design/short-term-rental-smart-lock-access)|🔥 Dec 11, 2026|
 |**Bloomberg LP**|[Design a Sign-In Greeting API](https://www.fastprep.io/system-design/sign-in-greeting-api)|System design|[![Practice][p]](https://www.fastprep.io/system-design/sign-in-greeting-api)|🔥 Dec 10, 2026|
 |**OpenAI**|[Design a Fair Multiplayer Typing Race](https://www.fastprep.io/system-design/multiplayer-typing-race)|System design|[![Practice][p]](https://www.fastprep.io/system-design/multiplayer-typing-race)|🔥 Dec 10, 2026|
 |**Atlassian**|[Design a Multi-Business Invoice System](https://www.fastprep.io/system-design/multi-business-invoice-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/multi-business-invoice-system)|🔥 Dec 10, 2026|
@@ -1682,5 +1683,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Bloomberg LP**|[Currency Conversion Rate](https://www.fastprep.io/problems/bloomberg-currency-conversion-rate)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-currency-conversion-rate)|Sep 25, 2026|
 |**Agoda**|[Shortest Subarray With the Full Degree](https://www.fastprep.io/problems/agoda-degree-of-an-array)|Coding|[![Practice][p]](https://www.fastprep.io/problems/agoda-degree-of-an-array)|Sep 25, 2026|
 |**Agoda**|[Disk Space Window Analyzer](https://www.fastprep.io/problems/agoda-disk-space-window-analyzer)|Coding|[![Practice][p]](https://www.fastprep.io/problems/agoda-disk-space-window-analyzer)|Sep 25, 2026|
-|**Bloomberg LP**|[Running Stream Aggregates](https://www.fastprep.io/problems/bloomberg-running-stream-aggregation)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-running-stream-aggregation)|Sep 25, 2026|
 <a id="bottom"></a>
