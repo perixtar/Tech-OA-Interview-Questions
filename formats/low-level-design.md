@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**263 questions**
+**264 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -213,6 +213,7 @@
 |**SpaceX**|[Warehouse Order Transit Tracking](https://www.fastprep.io/low-level-design/warehouse-order-transit-tracking)|[![Practice][p]](https://www.fastprep.io/low-level-design/warehouse-order-transit-tracking)|Aug 22, 2025|
 |**Amazon**|[Design a User Profile Service with Swappable Databases](https://www.fastprep.io/low-level-design/database-agnostic-user-profile-service)|[![Practice][p]](https://www.fastprep.io/low-level-design/database-agnostic-user-profile-service)|Aug 01, 2025|
 |**Zoox**|[Design and Implement Airline Ticket Pricing](https://www.fastprep.io/low-level-design/airline-ticket-pricing)|[![Practice][p]](https://www.fastprep.io/low-level-design/airline-ticket-pricing)|Jul 25, 2025|
+|**Amazon**|[Design and Implement an Event Management System](https://www.fastprep.io/low-level-design/event-management-system)|[![Practice][p]](https://www.fastprep.io/low-level-design/event-management-system)|Jul 25, 2025|
 |**Jane Street**|[Design a Trade Ticket for Booking Executed Trades](https://www.fastprep.io/low-level-design/trade-ticket-booking-and-amendments)|[![Practice][p]](https://www.fastprep.io/low-level-design/trade-ticket-booking-and-amendments)|Jul 21, 2025|
 |**Postman**|[Design a Threaded Comment System with User Tags](https://www.fastprep.io/low-level-design/threaded-comment-system-with-user-tags)|[![Practice][p]](https://www.fastprep.io/low-level-design/threaded-comment-system-with-user-tags)|Jun 07, 2025|
 |**Postman**|[Design an Annotated Comment Thread System](https://www.fastprep.io/low-level-design/annotated-comment-thread-system)|[![Practice][p]](https://www.fastprep.io/low-level-design/annotated-comment-thread-system)|Jun 07, 2025|
