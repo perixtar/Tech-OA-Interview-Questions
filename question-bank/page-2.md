@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Capgemini**|[Contains Duplicate](https://www.fastprep.io/problems/capgemini-contains-duplicate)|Coding|[![Practice][p]](https://www.fastprep.io/problems/capgemini-contains-duplicate)|Sep 25, 2026|
 |**Capgemini**|[Detect a Linked-List Cycle](https://www.fastprep.io/problems/capgemini-linked-list-cycle)|Coding|[![Practice][p]](https://www.fastprep.io/problems/capgemini-linked-list-cycle)|Sep 25, 2026|
 |**Capgemini**|[Longest Substring Without Repeating Characters](https://www.fastprep.io/problems/capgemini-longest-substring-without-repeating-characters)|Coding|[![Practice][p]](https://www.fastprep.io/problems/capgemini-longest-substring-without-repeating-characters)|Sep 25, 2026|
 |**Capgemini**|[Merge Overlapping Intervals](https://www.fastprep.io/problems/capgemini-merge-overlapping-intervals)|Coding|[![Practice][p]](https://www.fastprep.io/problems/capgemini-merge-overlapping-intervals)|Sep 25, 2026|
@@ -988,7 +989,6 @@
 |**Adobe**|[Trapped Characters in a Grid](https://www.fastprep.io/problems/adobe-trapped-characters-in-grid)|Coding|[![Practice][p]](https://www.fastprep.io/problems/adobe-trapped-characters-in-grid)|Aug 09, 2026|
 |**NVIDIA**|[Linked List Palindrome in Constant Space](https://www.fastprep.io/problems/nvidia-constant-space-linked-list-palindrome)|Coding|[![Practice][p]](https://www.fastprep.io/problems/nvidia-constant-space-linked-list-palindrome)|Aug 08, 2026|
 |**Zoox**|[Design a Real-Time Fleet Location Display](https://www.fastprep.io/system-design/real-time-fleet-location-display)|System design|[![Practice][p]](https://www.fastprep.io/system-design/real-time-fleet-location-display)|Aug 07, 2026|
-|**Figma**|[Design Trending Design Files](https://www.fastprep.io/system-design/trending-design-files)|System design|[![Practice][p]](https://www.fastprep.io/system-design/trending-design-files)|Aug 07, 2026|
 |**Bloomberg LP**|[Merge Intervals](https://www.fastprep.io/problems/bloomberg-merge-intervals)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-merge-intervals)|Aug 07, 2026|
 |**Bloomberg LP**|[Valid Palindrome II](https://www.fastprep.io/problems/bloomberg-valid-palindrome-ii)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-valid-palindrome-ii)|Aug 07, 2026|
 |**OpenAI**|[Design an AI Model Playground with Shareable Sessions](https://www.fastprep.io/system-design/shareable-ai-model-playground)|System design|[![Practice][p]](https://www.fastprep.io/system-design/shareable-ai-model-playground)|Aug 07, 2026|

@@ -33,6 +33,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <!-- question-pages:end -->
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Figma**|[Design Trending Design Files](https://www.fastprep.io/system-design/trending-design-files)|System design|[![Practice][p]](https://www.fastprep.io/system-design/trending-design-files)|🔥 Dec 12, 2026|
 |**Amazon / Postman / The Walt Disney Company / Okta / Nutanix / DoorDash**|[Social News Feed With Live Engagement](https://www.fastprep.io/system-design/social-news-feed-with-live-engagement)|System design|[![Practice][p]](https://www.fastprep.io/system-design/social-news-feed-with-live-engagement)|🔥 Dec 11, 2026|
 |**Decagon**|[Design an AI Agent Rule Configuration Domain](https://www.fastprep.io/low-level-design/ai-agent-rule-configuration)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/ai-agent-rule-configuration)|🔥 Dec 11, 2026|
 |**Snowflake / Amazon**|[Resilient REST Call Abstraction](https://www.fastprep.io/system-design/resilient-rest-call-abstraction)|System design|[![Practice][p]](https://www.fastprep.io/system-design/resilient-rest-call-abstraction)|🔥 Dec 11, 2026|
@@ -1682,5 +1683,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Agoda**|[Shortest Subarray With the Full Degree](https://www.fastprep.io/problems/agoda-degree-of-an-array)|Coding|[![Practice][p]](https://www.fastprep.io/problems/agoda-degree-of-an-array)|Sep 25, 2026|
 |**Agoda**|[Disk Space Window Analyzer](https://www.fastprep.io/problems/agoda-disk-space-window-analyzer)|Coding|[![Practice][p]](https://www.fastprep.io/problems/agoda-disk-space-window-analyzer)|Sep 25, 2026|
 |**Bloomberg LP**|[Running Stream Aggregates](https://www.fastprep.io/problems/bloomberg-running-stream-aggregation)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-running-stream-aggregation)|Sep 25, 2026|
-|**Capgemini**|[Contains Duplicate](https://www.fastprep.io/problems/capgemini-contains-duplicate)|Coding|[![Practice][p]](https://www.fastprep.io/problems/capgemini-contains-duplicate)|Sep 25, 2026|
 <a id="bottom"></a>
