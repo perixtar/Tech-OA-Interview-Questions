@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (807)](formats/system-design.md) · [Low-level design (262)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (807)](formats/system-design.md) · [Low-level design (263)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -169,6 +169,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Duolingo**|[Group Timestamps into Consecutive-Day Intervals](https://www.fastprep.io/problems/duolingo-consecutive-active-day-intervals)|Coding|[![Practice][p]](https://www.fastprep.io/problems/duolingo-consecutive-active-day-intervals)|🆕 Nov 22, 2026|
 |**Amazon**|[Repair Workflow Issue and Sub-Issue Creation](https://www.fastprep.io/project-coding/amazon-repair-workflow-issues)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/amazon-repair-workflow-issues)|🆕 Nov 22, 2026|
 |**Notion / Juniper Square / hims & hers / Hinge**|[Design an Event Data Warehouse Platform](https://www.fastprep.io/system-design/event-data-warehouse-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/event-data-warehouse-platform)|🆕 Nov 22, 2026|
+|**Amazon / Groww**|[Design and Implement a Shopping Cart Price Calculator](https://www.fastprep.io/low-level-design/shopping-cart-domain)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/shopping-cart-domain)|🆕 Nov 22, 2026|
 |**Nutanix**|[Print FooBar Alternately](https://www.fastprep.io/problems/nutanix-print-foobar-alternately)|Coding|[![Practice][p]](https://www.fastprep.io/problems/nutanix-print-foobar-alternately)|🆕 Nov 21, 2026|
 |**Airbnb**|[Shortest Uncommon Substring](https://www.fastprep.io/problems/airbnb-shortest-uncommon-substring)|Coding|[![Practice][p]](https://www.fastprep.io/problems/airbnb-shortest-uncommon-substring)|🆕 Nov 21, 2026|
 |**Amazon**|[Serialize and Deserialize a Binary Tree](https://www.fastprep.io/problems/amazon-serialize-deserialize-binary-tree)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-serialize-deserialize-binary-tree)|🆕 Nov 21, 2026|
@@ -302,7 +303,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Amazon / Omnissa / Deloitte**|[Design an Extensible Multi-Channel Alerting Platform](https://www.fastprep.io/low-level-design/extensible-multi-channel-alerting-platform)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/extensible-multi-channel-alerting-platform)|🆕 Nov 14, 2026|
 |**Databricks / The D.E. Shaw Group**|[Online Bookseller Platform](https://www.fastprep.io/system-design/online-bookseller-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/online-bookseller-platform)|🆕 Nov 14, 2026|
 |**Amazon**|[Design a Marketplace Product Review System](https://www.fastprep.io/system-design/marketplace-product-review-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/marketplace-product-review-system)|🆕 Nov 14, 2026|
-|**Dell Technologies / AQR Capital Management**|[Design and Implement a Hash Map](https://www.fastprep.io/low-level-design/test-driven-hash-map)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/test-driven-hash-map)|🆕 Nov 14, 2026|
+|**Dell Technologies / AQR Capital Management / Amazon**|[Design and Implement a Hash Map](https://www.fastprep.io/low-level-design/test-driven-hash-map)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/test-driven-hash-map)|🆕 Nov 14, 2026|
 |**Fivetran / Angel One / Salesforce**|[Design a Parking Lot Operations System](https://www.fastprep.io/system-design/parking-lot-operations-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/parking-lot-operations-system)|🆕 Nov 14, 2026|
 |**Angel One**|[Design a Stock Portfolio Profit Tracker](https://www.fastprep.io/low-level-design/stock-portfolio-profit-tracker)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/stock-portfolio-profit-tracker)|🆕 Nov 14, 2026|
 |**The D.E. Shaw Group**|[Design an Online Bookstore with Its SQL Queries](https://www.fastprep.io/low-level-design/online-bookstore-classes-and-queries)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/online-bookstore-classes-and-queries)|🆕 Nov 14, 2026|
@@ -1047,7 +1048,6 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Oracle**|[Time-Based Key-Value Store](https://www.fastprep.io/problems/oracle-time-based-key-value-store)|Coding|[![Practice][p]](https://www.fastprep.io/problems/oracle-time-based-key-value-store)|Oct 12, 2026|
 |**Oracle**|[Detect a Cycle in a Directed Graph](https://www.fastprep.io/problems/oracle-directed-graph-cycle-detection)|Coding|[![Practice][p]](https://www.fastprep.io/problems/oracle-directed-graph-cycle-detection)|Oct 12, 2026|
 |**Pinterest**|[Top-Scoring Items in a Time Window](https://www.fastprep.io/problems/pinterest-time-window-top-scoring-items)|Coding|[![Practice][p]](https://www.fastprep.io/problems/pinterest-time-window-top-scoring-items)|Oct 12, 2026|
-|**Amazon / Groww**|[Design and Implement a Shopping Cart Price Calculator](https://www.fastprep.io/low-level-design/shopping-cart-domain)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/shopping-cart-domain)|Oct 12, 2026|
 |**Sentry / Amazon**|[Design and Implement a Multi-Entrance Parking Lot](https://www.fastprep.io/low-level-design/multi-entrance-sized-parking-lot)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/multi-entrance-sized-parking-lot)|Oct 12, 2026|
 |**OpenAI**|[Simplify a Quadratic Expression](https://www.fastprep.io/problems/openai-simplify-quadratic-expression)|Coding|[![Practice][p]](https://www.fastprep.io/problems/openai-simplify-quadratic-expression)|Oct 12, 2026|
 |**OpenAI**|[Macaron Order Price](https://www.fastprep.io/problems/openai-macaron-order-price)|Coding|[![Practice][p]](https://www.fastprep.io/problems/openai-macaron-order-price)|Oct 12, 2026|
@@ -1479,7 +1479,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**OpenAI**|[Optimal First-Player Card Score](https://www.fastprep.io/problems/openai-optimal-first-player-card-score)|Coding|[![Practice][p]](https://www.fastprep.io/problems/openai-optimal-first-player-card-score)|Sep 29, 2026|
 |**Waymo**|[Design Fleet Map Data Collection](https://www.fastprep.io/system-design/fleet-map-data-collection)|System design|[![Practice][p]](https://www.fastprep.io/system-design/fleet-map-data-collection)|Sep 29, 2026|
 |**Amperity**|[Design a Read-Once Secret Sharing Service](https://www.fastprep.io/system-design/read-once-secret-sharing)|System design|[![Practice][p]](https://www.fastprep.io/system-design/read-once-secret-sharing)|Sep 29, 2026|
-|**Uber Freight / Microsoft**|[Design an In-Memory File System](https://www.fastprep.io/low-level-design/in-memory-file-system)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/in-memory-file-system)|Sep 29, 2026|
+|**Uber Freight / Microsoft / Amazon**|[Design an In-Memory File System](https://www.fastprep.io/low-level-design/in-memory-file-system)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/in-memory-file-system)|Sep 29, 2026|
 |**Mercor**|[Design a Dataset Copy API](https://www.fastprep.io/system-design/dataset-copy-api)|System design|[![Practice][p]](https://www.fastprep.io/system-design/dataset-copy-api)|Sep 29, 2026|
 |**Microsoft**|[Design a Lab Machine Fleet Monitor](https://www.fastprep.io/system-design/lab-machine-fleet-monitoring)|System design|[![Practice][p]](https://www.fastprep.io/system-design/lab-machine-fleet-monitoring)|Sep 29, 2026|
 |**Amperity**|[Design an Online SQL Service Over a Data Lake](https://www.fastprep.io/system-design/online-sql-service-over-data-lake)|System design|[![Practice][p]](https://www.fastprep.io/system-design/online-sql-service-over-data-lake)|Sep 29, 2026|
