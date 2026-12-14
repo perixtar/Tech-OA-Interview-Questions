@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**808 questions**
+**809 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -31,6 +31,7 @@
 |**Google / Snap Inc. / Roblox**|[Design a Harmful-Content Classification Service](https://www.fastprep.io/system-design/harmful-content-classification-service)|[![Practice][p]](https://www.fastprep.io/system-design/harmful-content-classification-service)|🔥 Dec 08, 2026|
 |**Scribd / PostHog / Vanta / Attentive / Atlassian / Wayfair**|[Design a Product Feature Event Analytics Platform](https://www.fastprep.io/system-design/product-feature-event-analytics-platform)|[![Practice][p]](https://www.fastprep.io/system-design/product-feature-event-analytics-platform)|🔥 Dec 08, 2026|
 |**osttra**|[Fix an E-Commerce Database That Fails Under Load](https://www.fastprep.io/system-design/ecommerce-database-load-failures)|[![Practice][p]](https://www.fastprep.io/system-design/ecommerce-database-load-failures)|🔥 Dec 08, 2026|
+|**Google**|[Design a Multimodal Transit Journey Planner](https://www.fastprep.io/system-design/multimodal-transit-journey-planner)|[![Practice][p]](https://www.fastprep.io/system-design/multimodal-transit-journey-planner)|🔥 Dec 08, 2026|
 |**Oracle / Retell AI / Apple / Google / Walmart / Flipkart / Globalization Partners / Amazon / Reddit / Atlassian / Snowflake / Tennr / Teradata / Securonix / slice / Decagon / WisdomAI / Pinterest / NexHealth / Zoox / Salesforce**|[Design a Distributed Rate Limiter](https://www.fastprep.io/system-design/distributed-rate-limiter)|[![Practice][p]](https://www.fastprep.io/system-design/distributed-rate-limiter)|🔥 Dec 07, 2026|
 |**Amazon / Lyft / Google / Pinterest / Snowflake / Datadog / Decagon**|[Design a Web Crawler](https://www.fastprep.io/system-design/web-crawler)|[![Practice][p]](https://www.fastprep.io/system-design/web-crawler)|🔥 Dec 07, 2026|
 |**Intuit**|[Design Personalized Search for a Streaming Catalog](https://www.fastprep.io/system-design/streaming-catalog-personalized-search)|[![Practice][p]](https://www.fastprep.io/system-design/streaming-catalog-personalized-search)|🔥 Dec 07, 2026|
