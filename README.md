@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (809)](formats/system-design.md) · [Low-level design (264)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (810)](formats/system-design.md) · [Low-level design (264)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -33,6 +33,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <!-- question-pages:end -->
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Google**|[Google Docs Mobile Feature Rollout](https://www.fastprep.io/project-coding/google-docs-mobile-feature-rollout)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/google-docs-mobile-feature-rollout)|🔥 Dec 14, 2026|
 |**Bloomberg LP / Verkada**|[Design a Wordle Game Round](https://www.fastprep.io/low-level-design/wordle-game-round)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/wordle-game-round)|🔥 Dec 13, 2026|
 |**Figma**|[Design Trending Design Files](https://www.fastprep.io/system-design/trending-design-files)|System design|[![Practice][p]](https://www.fastprep.io/system-design/trending-design-files)|🔥 Dec 12, 2026|
 |**Bloomberg LP / Atlassian / Palo Alto Networks**|[Design a Streaming Top-K Hitters System](https://www.fastprep.io/system-design/streaming-top-k-hitters)|System design|[![Practice][p]](https://www.fastprep.io/system-design/streaming-top-k-hitters)|🔥 Dec 12, 2026|
@@ -54,6 +55,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Netflix / Amazon**|[Design a Parking Lot with Flexible Fees](https://www.fastprep.io/low-level-design/parking-lot-with-flexible-fees)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/parking-lot-with-flexible-fees)|🔥 Dec 10, 2026|
 |**Netflix**|[Design a Competitive Ad Exclusion Service](https://www.fastprep.io/system-design/competitive-ad-exclusion-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/competitive-ad-exclusion-service)|🔥 Dec 10, 2026|
 |**Amazon**|[Design a Pizza Ordering Domain](https://www.fastprep.io/low-level-design/pizza-order-domain)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/pizza-order-domain)|🔥 Dec 10, 2026|
+|**Amazon**|[Design an E-Book Library and Reading Sync Service](https://www.fastprep.io/system-design/ebook-library-and-reading-sync)|System design|[![Practice][p]](https://www.fastprep.io/system-design/ebook-library-and-reading-sync)|🔥 Dec 10, 2026|
 |**DoorDash**|[Build a Refund Workflow DAG with Local HTTP Services](https://www.fastprep.io/project-coding/doordash-refund-dag-local-services)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/doordash-refund-dag-local-services)|🔥 Dec 09, 2026|
 |**DoorDash**|[Design a Three-Day Charity Donation Drive](https://www.fastprep.io/system-design/three-day-charity-event-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/three-day-charity-event-system)|🔥 Dec 09, 2026|
 |**Google / Microsoft / LinkedIn / Yahoo**|[Design Learned Web Search Ranking](https://www.fastprep.io/system-design/learned-web-search-ranking)|System design|[![Practice][p]](https://www.fastprep.io/system-design/learned-web-search-ranking)|🔥 Dec 09, 2026|
@@ -1681,6 +1683,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**PayPay / Fox Corporation**|[Design a Payment Transaction State Machine](https://www.fastprep.io/low-level-design/payment-transaction-state-machine)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/payment-transaction-state-machine)|Sep 25, 2026|
 |**Goldman Sachs / Meesho / Salesforce**|[Design a Brokerage Order Processing Domain](https://www.fastprep.io/low-level-design/brokerage-order-processing-domain)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/brokerage-order-processing-domain)|Sep 25, 2026|
 |**Capgemini**|[Design a Job Application Portal](https://www.fastprep.io/system-design/job-application-portal)|System design|[![Practice][p]](https://www.fastprep.io/system-design/job-application-portal)|Sep 25, 2026|
-|**Capgemini**|[Design a Learning Management Platform](https://www.fastprep.io/system-design/learning-management-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/learning-management-platform)|Sep 25, 2026|
-|**Bloomberg LP**|[Currency Conversion Rate](https://www.fastprep.io/problems/bloomberg-currency-conversion-rate)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-currency-conversion-rate)|Sep 25, 2026|
 <a id="bottom"></a>

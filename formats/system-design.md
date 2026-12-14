@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**809 questions**
+**810 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -22,6 +22,7 @@
 |**Atlassian**|[Design a Multi-Business Invoice System](https://www.fastprep.io/system-design/multi-business-invoice-system)|[![Practice][p]](https://www.fastprep.io/system-design/multi-business-invoice-system)|🔥 Dec 10, 2026|
 |**LinkedIn**|[Design an Ad Recommendation System for a Professional Network](https://www.fastprep.io/system-design/professional-network-ad-recommendation-system)|[![Practice][p]](https://www.fastprep.io/system-design/professional-network-ad-recommendation-system)|🔥 Dec 10, 2026|
 |**Netflix**|[Design a Competitive Ad Exclusion Service](https://www.fastprep.io/system-design/competitive-ad-exclusion-service)|[![Practice][p]](https://www.fastprep.io/system-design/competitive-ad-exclusion-service)|🔥 Dec 10, 2026|
+|**Amazon**|[Design an E-Book Library and Reading Sync Service](https://www.fastprep.io/system-design/ebook-library-and-reading-sync)|[![Practice][p]](https://www.fastprep.io/system-design/ebook-library-and-reading-sync)|🔥 Dec 10, 2026|
 |**DoorDash**|[Design a Three-Day Charity Donation Drive](https://www.fastprep.io/system-design/three-day-charity-event-system)|[![Practice][p]](https://www.fastprep.io/system-design/three-day-charity-event-system)|🔥 Dec 09, 2026|
 |**Google / Microsoft / LinkedIn / Yahoo**|[Design Learned Web Search Ranking](https://www.fastprep.io/system-design/learned-web-search-ranking)|[![Practice][p]](https://www.fastprep.io/system-design/learned-web-search-ranking)|🔥 Dec 09, 2026|
 |**BNSF Railway**|[Design a Track Status Service for Many Rail Terminals](https://www.fastprep.io/system-design/rail-track-status-source-of-truth)|[![Practice][p]](https://www.fastprep.io/system-design/rail-track-status-source-of-truth)|🔥 Dec 09, 2026|
