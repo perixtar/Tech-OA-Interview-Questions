@@ -9,7 +9,6 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
-|**Bloomberg LP**|[Running Stream Aggregates](https://www.fastprep.io/problems/bloomberg-running-stream-aggregation)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-running-stream-aggregation)|Sep 25, 2026|
 |**Capgemini**|[Contains Duplicate](https://www.fastprep.io/problems/capgemini-contains-duplicate)|Coding|[![Practice][p]](https://www.fastprep.io/problems/capgemini-contains-duplicate)|Sep 25, 2026|
 |**Capgemini**|[Detect a Linked-List Cycle](https://www.fastprep.io/problems/capgemini-linked-list-cycle)|Coding|[![Practice][p]](https://www.fastprep.io/problems/capgemini-linked-list-cycle)|Sep 25, 2026|
 |**Capgemini**|[Longest Substring Without Repeating Characters](https://www.fastprep.io/problems/capgemini-longest-substring-without-repeating-characters)|Coding|[![Practice][p]](https://www.fastprep.io/problems/capgemini-longest-substring-without-repeating-characters)|Sep 25, 2026|
@@ -1736,4 +1735,5 @@
 |**Salesforce**|[Design and Implement an Analyzer for Service Failures and Cyclic Dependencies](https://www.fastprep.io/low-level-design/service-dependency-impact-analyzer)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/service-dependency-impact-analyzer)|Feb 13, 2026|
 |**Figma**|[Design a Browser-Based Graphics Editor](https://www.fastprep.io/system-design/browser-graphics-editor)|System design|[![Practice][p]](https://www.fastprep.io/system-design/browser-graphics-editor)|Feb 12, 2026|
 |**AMD**|[GPU Context-Switching Software Stack](https://www.fastprep.io/system-design/gpu-context-switching-software-stack)|System design|[![Practice][p]](https://www.fastprep.io/system-design/gpu-context-switching-software-stack)|Feb 12, 2026|
+|**AMD**|[Repair a Command-Submission Fence Race](https://www.fastprep.io/project-coding/amd-repair-command-fence-race)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/amd-repair-command-fence-race)|Feb 12, 2026|
 <a id="bottom"></a>
