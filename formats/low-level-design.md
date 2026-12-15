@@ -8,6 +8,7 @@
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
+|**Shopify / Microsoft / Oracle**|[Design and Implement Bank Accounts and Transfers](https://www.fastprep.io/low-level-design/bank-accounts-and-transfers)|[![Practice][p]](https://www.fastprep.io/low-level-design/bank-accounts-and-transfers)|🔥 Dec 14, 2026|
 |**Bloomberg LP / Verkada**|[Design a Wordle Game Round](https://www.fastprep.io/low-level-design/wordle-game-round)|[![Practice][p]](https://www.fastprep.io/low-level-design/wordle-game-round)|🔥 Dec 13, 2026|
 |**Decagon**|[Design an AI Agent Rule Configuration Domain](https://www.fastprep.io/low-level-design/ai-agent-rule-configuration)|[![Practice][p]](https://www.fastprep.io/low-level-design/ai-agent-rule-configuration)|🔥 Dec 11, 2026|
 |**SentinelOne / PhonePe / Palo Alto Networks**|[Design a Thread-Safe Queryable Logger Library](https://www.fastprep.io/low-level-design/thread-safe-queryable-logger-library)|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-queryable-logger-library)|🔥 Dec 11, 2026|
@@ -25,7 +26,6 @@
 |**Salesforce**|[Design a Building Escape Route Finder](https://www.fastprep.io/low-level-design/building-escape-route-finder)|[![Practice][p]](https://www.fastprep.io/low-level-design/building-escape-route-finder)|🔥 Dec 04, 2026|
 |**Flipkart**|[Smart Home Automation System](https://www.fastprep.io/low-level-design/smart-home-automation-system)|[![Practice][p]](https://www.fastprep.io/low-level-design/smart-home-automation-system)|🔥 Dec 03, 2026|
 |**Adobe**|[Extensible File Processing Pipeline](https://www.fastprep.io/low-level-design/file-processing-pipeline-framework)|[![Practice][p]](https://www.fastprep.io/low-level-design/file-processing-pipeline-framework)|🔥 Dec 03, 2026|
-|**Shopify / Microsoft**|[Design and Implement Bank Accounts and Transfers](https://www.fastprep.io/low-level-design/bank-accounts-and-transfers)|[![Practice][p]](https://www.fastprep.io/low-level-design/bank-accounts-and-transfers)|🔥 Dec 03, 2026|
 |**Shopify**|[Design and Implement Movie Seat Reservations](https://www.fastprep.io/low-level-design/cinema-seat-reservations)|[![Practice][p]](https://www.fastprep.io/low-level-design/cinema-seat-reservations)|🔥 Dec 03, 2026|
 |**Navan / Cashfree Payments**|[Design a Calendar Availability Scheduler](https://www.fastprep.io/low-level-design/calendar-availability-scheduler)|[![Practice][p]](https://www.fastprep.io/low-level-design/calendar-availability-scheduler)|🔥 Dec 02, 2026|
 |**Notion**|[Design a Dashboard of Database Widgets](https://www.fastprep.io/low-level-design/database-widget-dashboard)|[![Practice][p]](https://www.fastprep.io/low-level-design/database-widget-dashboard)|🆕 Nov 29, 2026|
