@@ -9,6 +9,8 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Strava**|[Climb Detection with Recoverable Dips](https://www.fastprep.io/problems/strava-climb-detection-with-recoverable-dips)|Coding|[![Practice][p]](https://www.fastprep.io/problems/strava-climb-detection-with-recoverable-dips)|Sep 25, 2026|
+|**UiPath**|[New 21 Game Probability](https://www.fastprep.io/problems/uipath-new-21-game-probability)|Coding|[![Practice][p]](https://www.fastprep.io/problems/uipath-new-21-game-probability)|Sep 25, 2026|
 |**OpenAI**|[Design In-Store Merchant Payment Reconciliation](https://www.fastprep.io/system-design/offline-merchant-payment-reconciliation)|System design|[![Practice][p]](https://www.fastprep.io/system-design/offline-merchant-payment-reconciliation)|Sep 25, 2026|
 |**PayPay / Fox Corporation**|[Design a Payment Transaction State Machine](https://www.fastprep.io/low-level-design/payment-transaction-state-machine)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/payment-transaction-state-machine)|Sep 25, 2026|
 |**Goldman Sachs / Meesho / Salesforce**|[Design a Brokerage Order Processing Domain](https://www.fastprep.io/low-level-design/brokerage-order-processing-domain)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/brokerage-order-processing-domain)|Sep 25, 2026|
@@ -1711,7 +1713,6 @@
 |**Stripe**|[BitFont Part 2 - Render a Word](https://www.fastprep.io/problems/stripe-bitfont-render-word-part2)|Coding|[![Practice][p]](https://www.fastprep.io/problems/stripe-bitfont-render-word-part2)|Mar 04, 2026|
 |**Salesforce**|[Count Palindromic Concatenation Pairs](https://www.fastprep.io/problems/salesforce-count-palindromic-concatenation-pairs)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-count-palindromic-concatenation-pairs)|Mar 02, 2026|
 |**Intuit**|[Largest File in a Long Listing](https://www.fastprep.io/problems/intuit-largest-file-from-listing)|Coding|[![Practice][p]](https://www.fastprep.io/problems/intuit-largest-file-from-listing)|Mar 02, 2026|
-|**Confluent / Salesforce**|[Design and Implement a Thread-Safe Delayed Task Runner](https://www.fastprep.io/low-level-design/thread-safe-delayed-task-runner)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-delayed-task-runner)|Mar 02, 2026|
 |**Salesforce**|[Implement the Observer Pattern, Then Move It to Kafka](https://www.fastprep.io/low-level-design/observer-pattern-with-kafka-follow-up)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/observer-pattern-with-kafka-follow-up)|Mar 02, 2026|
 |**WhatNot**|[Validate Rows and Columns](https://www.fastprep.io/problems/whatnot-validate-row-column-grid)|Coding|[![Practice][p]](https://www.fastprep.io/problems/whatnot-validate-row-column-grid)|Mar 01, 2026|
 |**Google**|[All Long Subsequences Are Dictionary Words](https://www.fastprep.io/problems/google-all-long-subsequences-are-words)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-all-long-subsequences-are-words)|Feb 28, 2026|
@@ -1735,5 +1736,4 @@
 |**Postman**|[Group Duplicate Files by Content](https://www.fastprep.io/problems/postman-duplicate-files-by-content)|Coding|[![Practice][p]](https://www.fastprep.io/problems/postman-duplicate-files-by-content)|Feb 17, 2026|
 |**Bloomberg LP**|[Design an Ordered Stream](https://www.fastprep.io/problems/bloomberg-design-ordered-stream)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-design-ordered-stream)|Feb 17, 2026|
 |**Bloomberg LP**|[Insert, Delete, and Get Random in Constant Time](https://www.fastprep.io/problems/bloomberg-insert-delete-getrandom-o1)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-insert-delete-getrandom-o1)|Feb 17, 2026|
-|**Apple**|[Implement K-Means Clustering](https://www.fastprep.io/problems/apple-deterministic-k-means)|Coding|[![Practice][p]](https://www.fastprep.io/problems/apple-deterministic-k-means)|Feb 15, 2026|
 <a id="bottom"></a>
