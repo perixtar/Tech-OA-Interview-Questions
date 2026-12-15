@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Mercor**|[Park Train Cars by Preference](https://www.fastprep.io/problems/mercor-train-car-parking-preferences)|Coding|[![Practice][p]](https://www.fastprep.io/problems/mercor-train-car-parking-preferences)|Sep 25, 2026|
 |**Strava**|[Climb Detection with Recoverable Dips](https://www.fastprep.io/problems/strava-climb-detection-with-recoverable-dips)|Coding|[![Practice][p]](https://www.fastprep.io/problems/strava-climb-detection-with-recoverable-dips)|Sep 25, 2026|
 |**UiPath**|[New 21 Game Probability](https://www.fastprep.io/problems/uipath-new-21-game-probability)|Coding|[![Practice][p]](https://www.fastprep.io/problems/uipath-new-21-game-probability)|Sep 25, 2026|
 |**OpenAI**|[Design In-Store Merchant Payment Reconciliation](https://www.fastprep.io/system-design/offline-merchant-payment-reconciliation)|System design|[![Practice][p]](https://www.fastprep.io/system-design/offline-merchant-payment-reconciliation)|Sep 25, 2026|
@@ -998,7 +999,6 @@
 |**Adobe**|[Number-Character Bijective Mapping](https://www.fastprep.io/problems/adobe-number-character-bijective-mapping)|Coding|[![Practice][p]](https://www.fastprep.io/problems/adobe-number-character-bijective-mapping)|Aug 09, 2026|
 |**Adobe**|[Trapped Characters in a Grid](https://www.fastprep.io/problems/adobe-trapped-characters-in-grid)|Coding|[![Practice][p]](https://www.fastprep.io/problems/adobe-trapped-characters-in-grid)|Aug 09, 2026|
 |**NVIDIA**|[Linked List Palindrome in Constant Space](https://www.fastprep.io/problems/nvidia-constant-space-linked-list-palindrome)|Coding|[![Practice][p]](https://www.fastprep.io/problems/nvidia-constant-space-linked-list-palindrome)|Aug 08, 2026|
-|**Zoox**|[Design a Real-Time Fleet Location Display](https://www.fastprep.io/system-design/real-time-fleet-location-display)|System design|[![Practice][p]](https://www.fastprep.io/system-design/real-time-fleet-location-display)|Aug 07, 2026|
 |**Bloomberg LP**|[Merge Intervals](https://www.fastprep.io/problems/bloomberg-merge-intervals)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-merge-intervals)|Aug 07, 2026|
 |**Bloomberg LP**|[Valid Palindrome II](https://www.fastprep.io/problems/bloomberg-valid-palindrome-ii)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-valid-palindrome-ii)|Aug 07, 2026|
 |**OpenAI**|[Design an AI Model Playground with Shareable Sessions](https://www.fastprep.io/system-design/shareable-ai-model-playground)|System design|[![Practice][p]](https://www.fastprep.io/system-design/shareable-ai-model-playground)|Aug 07, 2026|
@@ -1736,4 +1736,5 @@
 |**Postman**|[Group Duplicate Files by Content](https://www.fastprep.io/problems/postman-duplicate-files-by-content)|Coding|[![Practice][p]](https://www.fastprep.io/problems/postman-duplicate-files-by-content)|Feb 17, 2026|
 |**Bloomberg LP**|[Design an Ordered Stream](https://www.fastprep.io/problems/bloomberg-design-ordered-stream)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-design-ordered-stream)|Feb 17, 2026|
 |**Bloomberg LP**|[Insert, Delete, and Get Random in Constant Time](https://www.fastprep.io/problems/bloomberg-insert-delete-getrandom-o1)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-insert-delete-getrandom-o1)|Feb 17, 2026|
+|**Apple**|[Implement K-Means Clustering](https://www.fastprep.io/problems/apple-deterministic-k-means)|Coding|[![Practice][p]](https://www.fastprep.io/problems/apple-deterministic-k-means)|Feb 15, 2026|
 <a id="bottom"></a>
