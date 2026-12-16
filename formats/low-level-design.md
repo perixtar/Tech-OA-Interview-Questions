@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**266 questions**
+**267 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -10,6 +10,7 @@
 | :-- | :-- | :-: | :-- |
 |**Shopify / Microsoft / Oracle**|[Design and Implement Bank Accounts and Transfers](https://www.fastprep.io/low-level-design/bank-accounts-and-transfers)|[![Practice][p]](https://www.fastprep.io/low-level-design/bank-accounts-and-transfers)|🔥 Dec 14, 2026|
 |**Onehouse**|[Design a Thread-Safe In-Memory Workflow Orchestrator](https://www.fastprep.io/low-level-design/thread-safe-in-memory-workflow-orchestrator)|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-in-memory-workflow-orchestrator)|🔥 Dec 14, 2026|
+|**Ripple**|[Design a Transaction Risk Score Calculator](https://www.fastprep.io/low-level-design/transaction-risk-score-calculator)|[![Practice][p]](https://www.fastprep.io/low-level-design/transaction-risk-score-calculator)|🔥 Dec 14, 2026|
 |**Bloomberg LP / Verkada**|[Design a Wordle Game Round](https://www.fastprep.io/low-level-design/wordle-game-round)|[![Practice][p]](https://www.fastprep.io/low-level-design/wordle-game-round)|🔥 Dec 13, 2026|
 |**Salesforce / The Trade Desk / Morgan Stanley / Microsoft / C3.ai / Arista Networks / Groww**|[Design an Elevator Control System](https://www.fastprep.io/low-level-design/elevator-dispatch-control-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/elevator-dispatch-control-domain)|🔥 Dec 13, 2026|
 |**Patreon / Nielsen**|[Design a Shopping Cart with Coupons](https://www.fastprep.io/low-level-design/shopping-cart-with-coupons)|[![Practice][p]](https://www.fastprep.io/low-level-design/shopping-cart-with-coupons)|🔥 Dec 13, 2026|

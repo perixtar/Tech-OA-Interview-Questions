@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Meta / Amazon**|[Design Real-Time Chatbot Training and Evaluation](https://www.fastprep.io/system-design/real-time-chatbot-training-and-evaluation)|System design|[![Practice][p]](https://www.fastprep.io/system-design/real-time-chatbot-training-and-evaluation)|Sep 25, 2026|
 |**Amazon**|[Group-Relative Policy Advantages](https://www.fastprep.io/problems/amazon-group-relative-policy-advantages)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-group-relative-policy-advantages)|Sep 25, 2026|
 |**Amazon**|[Grouped-Query Attention with a KV Cache](https://www.fastprep.io/problems/amazon-grouped-query-attention-with-kv-cache)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-grouped-query-attention-with-kv-cache)|Sep 25, 2026|
 |**Mercor**|[Minimum Friend API Calls](https://www.fastprep.io/problems/mercor-minimum-friend-api-calls)|Coding|[![Practice][p]](https://www.fastprep.io/problems/mercor-minimum-friend-api-calls)|Sep 25, 2026|
@@ -1735,6 +1736,4 @@
 |**Bloomberg LP**|[Meeting Rooms II](https://www.fastprep.io/problems/bloomberg-meeting-rooms-ii)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-meeting-rooms-ii)|Feb 19, 2026|
 |**Bloomberg LP**|[One-Dimensional Candy Crush](https://www.fastprep.io/problems/bloomberg-one-dimensional-candy-crush)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-one-dimensional-candy-crush)|Feb 18, 2026|
 |**Bloomberg LP**|[Shortest Result After Candy Crush Removals](https://www.fastprep.io/problems/bloomberg-shortest-one-dimensional-candy-crush)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-shortest-one-dimensional-candy-crush)|Feb 18, 2026|
-|**Postman**|[Group Duplicate Files by Content](https://www.fastprep.io/problems/postman-duplicate-files-by-content)|Coding|[![Practice][p]](https://www.fastprep.io/problems/postman-duplicate-files-by-content)|Feb 17, 2026|
-|**Bloomberg LP**|[Design an Ordered Stream](https://www.fastprep.io/problems/bloomberg-design-ordered-stream)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-design-ordered-stream)|Feb 17, 2026|
 <a id="bottom"></a>

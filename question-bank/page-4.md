@@ -9,6 +9,8 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Expedia**|[Assign Cookies](https://www.fastprep.io/problems/expedia-assign-cookies)|Coding|[![Practice][p]](https://www.fastprep.io/problems/expedia-assign-cookies)|Nov 08, 2022|
+|**Expedia**|[Merge Two Sorted Linked Lists](https://www.fastprep.io/problems/expedia-merge-two-sorted-linked-lists)|Coding|[![Practice][p]](https://www.fastprep.io/problems/expedia-merge-two-sorted-linked-lists)|Nov 08, 2022|
 |**Bloomberg LP**|[Count Unhappy Friends](https://www.fastprep.io/problems/bloomberg-count-unhappy-friends)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-count-unhappy-friends)|Nov 02, 2022|
 |**Scale AI**|[Platform Referral Rewards](https://www.fastprep.io/problems/scale-ai-platform-referral-rewards)|Coding|[![Practice][p]](https://www.fastprep.io/problems/scale-ai-platform-referral-rewards)|Nov 01, 2022|
 |**Expedia**|[Kth Smallest Value in a BST](https://www.fastprep.io/problems/expedia-kth-smallest-in-bst)|Coding|[![Practice][p]](https://www.fastprep.io/problems/expedia-kth-smallest-in-bst)|Oct 31, 2022|

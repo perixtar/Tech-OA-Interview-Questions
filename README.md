@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (810)](formats/system-design.md) · [Low-level design (266)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (810)](formats/system-design.md) · [Low-level design (267)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -47,6 +47,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Rippling / Google / Bloomberg LP**|[Design a Personalized News Aggregation Platform](https://www.fastprep.io/system-design/personalized-news-aggregation-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/personalized-news-aggregation-platform)|🔥 Dec 14, 2026|
 |**DoorDash / ION Group**|[Food Review System](https://www.fastprep.io/system-design/food-review-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/food-review-system)|🔥 Dec 14, 2026|
 |**OnePay / Razorpay / Infosys / BNSF Railway / Agoda / Paytm**|[Durable Messaging Chat System](https://www.fastprep.io/system-design/durable-messaging-chat-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/durable-messaging-chat-system)|🔥 Dec 14, 2026|
+|**Ripple**|[Design a Transaction Risk Score Calculator](https://www.fastprep.io/low-level-design/transaction-risk-score-calculator)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/transaction-risk-score-calculator)|🔥 Dec 14, 2026|
 |**Bloomberg LP / Verkada**|[Design a Wordle Game Round](https://www.fastprep.io/low-level-design/wordle-game-round)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/wordle-game-round)|🔥 Dec 13, 2026|
 |**Salesforce / The Trade Desk / Morgan Stanley / Microsoft / C3.ai / Arista Networks / Groww**|[Design an Elevator Control System](https://www.fastprep.io/low-level-design/elevator-dispatch-control-domain)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/elevator-dispatch-control-domain)|🔥 Dec 13, 2026|
 |**Patreon / Nielsen**|[Design a Shopping Cart with Coupons](https://www.fastprep.io/low-level-design/shopping-cart-with-coupons)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/shopping-cart-with-coupons)|🔥 Dec 13, 2026|
@@ -1681,5 +1682,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Visa**|[Maximum Non-Decreasing Array Length](https://www.fastprep.io/problems/visa-maximum-nondecreasing-array-length)|Coding|[![Practice][p]](https://www.fastprep.io/problems/visa-maximum-nondecreasing-array-length)|Sep 25, 2026|
 |**TikTok**|[Lowest Number in an Open Range](https://www.fastprep.io/problems/tiktok-lowest-number-in-open-range)|Coding|[![Practice][p]](https://www.fastprep.io/problems/tiktok-lowest-number-in-open-range)|Sep 25, 2026|
 |**TikTok**|[Count One-Swap Number Pairs](https://www.fastprep.io/problems/tiktok-count-one-swap-number-pairs)|Coding|[![Practice][p]](https://www.fastprep.io/problems/tiktok-count-one-swap-number-pairs)|Sep 25, 2026|
-|**Meta / Amazon**|[Design Real-Time Chatbot Training and Evaluation](https://www.fastprep.io/system-design/real-time-chatbot-training-and-evaluation)|System design|[![Practice][p]](https://www.fastprep.io/system-design/real-time-chatbot-training-and-evaluation)|Sep 25, 2026|
 <a id="bottom"></a>
