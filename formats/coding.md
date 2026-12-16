@@ -8,7 +8,7 @@
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
-|**Salesforce**|[Count Subarrays With Product Equal to K](https://www.fastprep.io/problems/salesforce-count-subarrays-product-equals-k)|[![Practice][p]](https://www.fastprep.io/problems/salesforce-count-subarrays-product-equals-k)|🔥 Dec 01, 2026|
+|**Salesforce**|[Count Subarrays With Product Equal to K](https://www.fastprep.io/problems/salesforce-count-subarrays-product-equals-k)|[![Practice][p]](https://www.fastprep.io/problems/salesforce-count-subarrays-product-equals-k)|🆕 Dec 01, 2026|
 |**Stripe**|[Deployment Window Scheduler](https://www.fastprep.io/problems/stripe-deployment-window-scheduler)|[![Practice][p]](https://www.fastprep.io/problems/stripe-deployment-window-scheduler)|🆕 Nov 30, 2026|
 |**Breeze**|[Parking Fee Calculator](https://www.fastprep.io/problems/breeze-parking-fee-calculator)|[![Practice][p]](https://www.fastprep.io/problems/breeze-parking-fee-calculator)|🆕 Nov 27, 2026|
 |**Shopify**|[Card Game: Best First-Player Score](https://www.fastprep.io/problems/shopify-optimal-first-player-card-score)|[![Practice][p]](https://www.fastprep.io/problems/shopify-optimal-first-player-card-score)|🆕 Nov 27, 2026|
@@ -232,17 +232,17 @@
 |**Squarepoint Capital**|[Probability of Consecutive Heads](https://www.fastprep.io/problems/squarepoint-consecutive-heads-probability)|[![Practice][p]](https://www.fastprep.io/problems/squarepoint-consecutive-heads-probability)|🆕 Nov 01, 2026|
 |**Google**|[Serialize and Deserialize a Binary Tree](https://www.fastprep.io/problems/google-serialize-deserialize-binary-tree)|[![Practice][p]](https://www.fastprep.io/problems/google-serialize-deserialize-binary-tree)|🆕 Nov 01, 2026|
 |**Snowflake**|[LFU Cache](https://www.fastprep.io/problems/snowflake-lfu-cache)|[![Practice][p]](https://www.fastprep.io/problems/snowflake-lfu-cache)|🆕 Nov 01, 2026|
-|**Amazon**|[Maximum Sum Among Longest Root-to-Leaf Paths](https://www.fastprep.io/problems/amazon-longest-root-to-leaf-path-sum)|[![Practice][p]](https://www.fastprep.io/problems/amazon-longest-root-to-leaf-path-sum)|🆕 Oct 31, 2026|
-|**Amazon**|[Minimum Swaps to Group Circular Ones](https://www.fastprep.io/problems/amazon-minimum-swaps-group-circular-ones)|[![Practice][p]](https://www.fastprep.io/problems/amazon-minimum-swaps-group-circular-ones)|🆕 Oct 31, 2026|
-|**Citadel**|[Square Root Function](https://www.fastprep.io/problems/citadel-square-root)|[![Practice][p]](https://www.fastprep.io/problems/citadel-square-root)|🆕 Oct 31, 2026|
-|**eBay**|[Meeting Rooms II](https://www.fastprep.io/problems/ebay-meeting-rooms-ii)|[![Practice][p]](https://www.fastprep.io/problems/ebay-meeting-rooms-ii)|🆕 Oct 31, 2026|
-|**Wells Fargo**|[Count Phrases Formed by Anagram Replacement](https://www.fastprep.io/problems/wellsfargo-count-anagram-phrases)|[![Practice][p]](https://www.fastprep.io/problems/wellsfargo-count-anagram-phrases)|🆕 Oct 31, 2026|
-|**Wells Fargo**|[Student and Course Enrollment](https://www.fastprep.io/problems/wellsfargo-student-course-enrollment)|[![Practice][p]](https://www.fastprep.io/problems/wellsfargo-student-course-enrollment)|🆕 Oct 31, 2026|
-|**Stripe**|[Subscription and Usage-Based Billing Calculator](https://www.fastprep.io/problems/stripe-subscription-and-usage-billing-calculator)|[![Practice][p]](https://www.fastprep.io/problems/stripe-subscription-and-usage-billing-calculator)|🆕 Oct 31, 2026|
-|**Google**|[Count Score Categories](https://www.fastprep.io/problems/google-count-score-categories)|[![Practice][p]](https://www.fastprep.io/problems/google-count-score-categories)|🆕 Oct 31, 2026|
-|**Shopify**|[Deterministic Secret Santa Assignment](https://www.fastprep.io/problems/shopify-deterministic-secret-santa-assignment)|[![Practice][p]](https://www.fastprep.io/problems/shopify-deterministic-secret-santa-assignment)|🆕 Oct 31, 2026|
-|**Amazon**|[Currency Conversion Rate](https://www.fastprep.io/problems/amazon-currency-conversion-rate)|[![Practice][p]](https://www.fastprep.io/problems/amazon-currency-conversion-rate)|🆕 Oct 31, 2026|
-|**Amazon**|[Lowest Common Ancestor Implemented with Stack](https://www.fastprep.io/problems/amazon-lowest-common-ancestor-implemented-with-stack)|[![Practice][p]](https://www.fastprep.io/problems/amazon-lowest-common-ancestor-implemented-with-stack)|🆕 Oct 31, 2026|
+|**Amazon**|[Maximum Sum Among Longest Root-to-Leaf Paths](https://www.fastprep.io/problems/amazon-longest-root-to-leaf-path-sum)|[![Practice][p]](https://www.fastprep.io/problems/amazon-longest-root-to-leaf-path-sum)|Oct 31, 2026|
+|**Amazon**|[Minimum Swaps to Group Circular Ones](https://www.fastprep.io/problems/amazon-minimum-swaps-group-circular-ones)|[![Practice][p]](https://www.fastprep.io/problems/amazon-minimum-swaps-group-circular-ones)|Oct 31, 2026|
+|**Citadel**|[Square Root Function](https://www.fastprep.io/problems/citadel-square-root)|[![Practice][p]](https://www.fastprep.io/problems/citadel-square-root)|Oct 31, 2026|
+|**eBay**|[Meeting Rooms II](https://www.fastprep.io/problems/ebay-meeting-rooms-ii)|[![Practice][p]](https://www.fastprep.io/problems/ebay-meeting-rooms-ii)|Oct 31, 2026|
+|**Wells Fargo**|[Count Phrases Formed by Anagram Replacement](https://www.fastprep.io/problems/wellsfargo-count-anagram-phrases)|[![Practice][p]](https://www.fastprep.io/problems/wellsfargo-count-anagram-phrases)|Oct 31, 2026|
+|**Wells Fargo**|[Student and Course Enrollment](https://www.fastprep.io/problems/wellsfargo-student-course-enrollment)|[![Practice][p]](https://www.fastprep.io/problems/wellsfargo-student-course-enrollment)|Oct 31, 2026|
+|**Stripe**|[Subscription and Usage-Based Billing Calculator](https://www.fastprep.io/problems/stripe-subscription-and-usage-billing-calculator)|[![Practice][p]](https://www.fastprep.io/problems/stripe-subscription-and-usage-billing-calculator)|Oct 31, 2026|
+|**Google**|[Count Score Categories](https://www.fastprep.io/problems/google-count-score-categories)|[![Practice][p]](https://www.fastprep.io/problems/google-count-score-categories)|Oct 31, 2026|
+|**Shopify**|[Deterministic Secret Santa Assignment](https://www.fastprep.io/problems/shopify-deterministic-secret-santa-assignment)|[![Practice][p]](https://www.fastprep.io/problems/shopify-deterministic-secret-santa-assignment)|Oct 31, 2026|
+|**Amazon**|[Currency Conversion Rate](https://www.fastprep.io/problems/amazon-currency-conversion-rate)|[![Practice][p]](https://www.fastprep.io/problems/amazon-currency-conversion-rate)|Oct 31, 2026|
+|**Amazon**|[Lowest Common Ancestor Implemented with Stack](https://www.fastprep.io/problems/amazon-lowest-common-ancestor-implemented-with-stack)|[![Practice][p]](https://www.fastprep.io/problems/amazon-lowest-common-ancestor-implemented-with-stack)|Oct 31, 2026|
 |**IBM**|[Longest Palindromic Substring](https://www.fastprep.io/problems/ibm-longest-palindromic-substring)|[![Practice][p]](https://www.fastprep.io/problems/ibm-longest-palindromic-substring)|Oct 30, 2026|
 |**Airbnb**|[Banking System with Accepted Transfers, Part 4: Account Merging and Balance History](https://www.fastprep.io/problems/airbnb-banking-accepted-transfers-level-4)|[![Practice][p]](https://www.fastprep.io/problems/airbnb-banking-accepted-transfers-level-4)|Oct 30, 2026|
 |**EPAM**|[Detect a Loop in a Linked List](https://www.fastprep.io/problems/epam-linked-list-cycle-detection)|[![Practice][p]](https://www.fastprep.io/problems/epam-linked-list-cycle-detection)|Oct 30, 2026|
