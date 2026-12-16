@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Amazon**|[Group-Relative Policy Advantages](https://www.fastprep.io/problems/amazon-group-relative-policy-advantages)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-group-relative-policy-advantages)|Sep 25, 2026|
 |**Amazon**|[Grouped-Query Attention with a KV Cache](https://www.fastprep.io/problems/amazon-grouped-query-attention-with-kv-cache)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-grouped-query-attention-with-kv-cache)|Sep 25, 2026|
 |**Mercor**|[Minimum Friend API Calls](https://www.fastprep.io/problems/mercor-minimum-friend-api-calls)|Coding|[![Practice][p]](https://www.fastprep.io/problems/mercor-minimum-friend-api-calls)|Sep 25, 2026|
 |**Mercor**|[Park Train Cars by Preference](https://www.fastprep.io/problems/mercor-train-car-parking-preferences)|Coding|[![Practice][p]](https://www.fastprep.io/problems/mercor-train-car-parking-preferences)|Sep 25, 2026|

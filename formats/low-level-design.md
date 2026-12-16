@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**265 questions**
+**266 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -15,6 +15,7 @@
 |**Patreon / Nielsen**|[Design a Shopping Cart with Coupons](https://www.fastprep.io/low-level-design/shopping-cart-with-coupons)|[![Practice][p]](https://www.fastprep.io/low-level-design/shopping-cart-with-coupons)|🔥 Dec 13, 2026|
 |**Amazon / Omnissa / Deloitte / Hiver**|[Design an Extensible Multi-Channel Alerting Platform](https://www.fastprep.io/low-level-design/extensible-multi-channel-alerting-platform)|[![Practice][p]](https://www.fastprep.io/low-level-design/extensible-multi-channel-alerting-platform)|🔥 Dec 13, 2026|
 |**Confluent / Salesforce / Nielsen**|[Design and Implement a Thread-Safe Delayed Task Runner](https://www.fastprep.io/low-level-design/thread-safe-delayed-task-runner)|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-delayed-task-runner)|🔥 Dec 13, 2026|
+|**Oracle**|[Design and Implement a Transactional Key-Value Store with LRU/LFU Eviction and TTL](https://www.fastprep.io/low-level-design/transactional-key-value-store-with-eviction-and-ttl)|[![Practice][p]](https://www.fastprep.io/low-level-design/transactional-key-value-store-with-eviction-and-ttl)|🔥 Dec 13, 2026|
 |**House of EdTech**|[Design and Implement a Time-Scheduled URL Shortener](https://www.fastprep.io/low-level-design/time-scheduled-url-shortener)|[![Practice][p]](https://www.fastprep.io/low-level-design/time-scheduled-url-shortener)|🔥 Dec 12, 2026|
 |**Decagon**|[Design an AI Agent Rule Configuration Domain](https://www.fastprep.io/low-level-design/ai-agent-rule-configuration)|[![Practice][p]](https://www.fastprep.io/low-level-design/ai-agent-rule-configuration)|🔥 Dec 11, 2026|
 |**SentinelOne / PhonePe / Palo Alto Networks**|[Design a Thread-Safe Queryable Logger Library](https://www.fastprep.io/low-level-design/thread-safe-queryable-logger-library)|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-queryable-logger-library)|🔥 Dec 11, 2026|

@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (810)](formats/system-design.md) · [Low-level design (265)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (810)](formats/system-design.md) · [Low-level design (266)](formats/low-level-design.md) · [AI coding (247)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -49,6 +49,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Patreon / Nielsen**|[Design a Shopping Cart with Coupons](https://www.fastprep.io/low-level-design/shopping-cart-with-coupons)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/shopping-cart-with-coupons)|🔥 Dec 13, 2026|
 |**Amazon / Omnissa / Deloitte / Hiver**|[Design an Extensible Multi-Channel Alerting Platform](https://www.fastprep.io/low-level-design/extensible-multi-channel-alerting-platform)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/extensible-multi-channel-alerting-platform)|🔥 Dec 13, 2026|
 |**Confluent / Salesforce / Nielsen**|[Design and Implement a Thread-Safe Delayed Task Runner](https://www.fastprep.io/low-level-design/thread-safe-delayed-task-runner)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-delayed-task-runner)|🔥 Dec 13, 2026|
+|**Oracle**|[Design and Implement a Transactional Key-Value Store with LRU/LFU Eviction and TTL](https://www.fastprep.io/low-level-design/transactional-key-value-store-with-eviction-and-ttl)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/transactional-key-value-store-with-eviction-and-ttl)|🔥 Dec 13, 2026|
 |**Figma**|[Design Trending Design Files](https://www.fastprep.io/system-design/trending-design-files)|System design|[![Practice][p]](https://www.fastprep.io/system-design/trending-design-files)|🔥 Dec 12, 2026|
 |**Amazon / Postman / The Walt Disney Company / Okta / Nutanix / DoorDash / House of EdTech**|[Social News Feed With Live Engagement](https://www.fastprep.io/system-design/social-news-feed-with-live-engagement)|System design|[![Practice][p]](https://www.fastprep.io/system-design/social-news-feed-with-live-engagement)|🔥 Dec 12, 2026|
 |**House of EdTech**|[Design and Implement a Time-Scheduled URL Shortener](https://www.fastprep.io/low-level-design/time-scheduled-url-shortener)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/time-scheduled-url-shortener)|🔥 Dec 12, 2026|
@@ -1681,5 +1682,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**TikTok**|[Lowest Number in an Open Range](https://www.fastprep.io/problems/tiktok-lowest-number-in-open-range)|Coding|[![Practice][p]](https://www.fastprep.io/problems/tiktok-lowest-number-in-open-range)|Sep 25, 2026|
 |**TikTok**|[Count One-Swap Number Pairs](https://www.fastprep.io/problems/tiktok-count-one-swap-number-pairs)|Coding|[![Practice][p]](https://www.fastprep.io/problems/tiktok-count-one-swap-number-pairs)|Sep 25, 2026|
 |**Meta / Amazon**|[Design Real-Time Chatbot Training and Evaluation](https://www.fastprep.io/system-design/real-time-chatbot-training-and-evaluation)|System design|[![Practice][p]](https://www.fastprep.io/system-design/real-time-chatbot-training-and-evaluation)|Sep 25, 2026|
-|**Amazon**|[Group-Relative Policy Advantages](https://www.fastprep.io/problems/amazon-group-relative-policy-advantages)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-group-relative-policy-advantages)|Sep 25, 2026|
 <a id="bottom"></a>
