@@ -8,7 +8,8 @@
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
-|**Google**|[Google Docs Mobile Feature Rollout](https://www.fastprep.io/project-coding/google-docs-mobile-feature-rollout)|[![Practice][p]](https://www.fastprep.io/project-coding/google-docs-mobile-feature-rollout)|🔥 Dec 14, 2026|
+|**Google**|[Google Docs Mobile Feature Rollout](https://www.fastprep.io/project-coding/google-docs-mobile-feature-rollout)|[![Practice][p]](https://www.fastprep.io/project-coding/google-docs-mobile-feature-rollout)|🔥 Dec 15, 2026|
+|**Amazon**|[Repair Banking App Role-Based Access Control](https://www.fastprep.io/project-coding/repair-banking-access-control)|[![Practice][p]](https://www.fastprep.io/project-coding/repair-banking-access-control)|🔥 Dec 15, 2026|
 |**DoorDash**|[Build a Refund Workflow DAG with Local HTTP Services](https://www.fastprep.io/project-coding/doordash-refund-dag-local-services)|[![Practice][p]](https://www.fastprep.io/project-coding/doordash-refund-dag-local-services)|🔥 Dec 14, 2026|
 |**Bloomberg LP**|[Intern: Resolve Tickets in Multi-Tenant Matchmaking](https://www.fastprep.io/project-coding/bloomberg-matchmaking-engine-tickets)|[![Practice][p]](https://www.fastprep.io/project-coding/bloomberg-matchmaking-engine-tickets)|🔥 Dec 09, 2026|
 |**Meta**|[Repair and Extend a Maze Solver](https://www.fastprep.io/project-coding/meta-maze-solver)|[![Practice][p]](https://www.fastprep.io/project-coding/meta-maze-solver)|🔥 Dec 08, 2026|
@@ -172,7 +173,6 @@
 |**Coinbase / Airbnb**|[In-Memory Database](https://www.fastprep.io/project-coding/in-memory-database)|[![Practice][p]](https://www.fastprep.io/project-coding/in-memory-database)|Jul 27, 2026|
 |**Zip**|[Debug an LRU Cache](https://www.fastprep.io/project-coding/zip-debug-lru-cache)|[![Practice][p]](https://www.fastprep.io/project-coding/zip-debug-lru-cache)|Jul 10, 2026|
 |**Notion**|[Debug a Mini Notion App](https://www.fastprep.io/project-coding/notion-debug-mini-notion)|[![Practice][p]](https://www.fastprep.io/project-coding/notion-debug-mini-notion)|Jun 29, 2026|
-|**Amazon**|[Repair Banking App Role-Based Access Control](https://www.fastprep.io/project-coding/repair-banking-access-control)|[![Practice][p]](https://www.fastprep.io/project-coding/repair-banking-access-control)|Jun 27, 2026|
 |**Amazon**|[Repair Workflow Team Editing and Deletion](https://www.fastprep.io/project-coding/amazon-repair-workflow-teams)|[![Practice][p]](https://www.fastprep.io/project-coding/amazon-repair-workflow-teams)|Jun 25, 2026|
 |**ByteDance**|[Test Task Management User Assignments](https://www.fastprep.io/project-coding/bytedance-test-task-management-user-assignments)|[![Practice][p]](https://www.fastprep.io/project-coding/bytedance-test-task-management-user-assignments)|Jun 25, 2026|
 |**Citadel**|[Build a Call Counter: Per Key, Thread-Safe, Then Shared Across Processes](https://www.fastprep.io/project-coding/citadel-key-call-counter)|[![Practice][p]](https://www.fastprep.io/project-coding/citadel-key-call-counter)|May 21, 2026|

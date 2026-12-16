@@ -33,7 +33,8 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <!-- question-pages:end -->
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
-|**Google**|[Google Docs Mobile Feature Rollout](https://www.fastprep.io/project-coding/google-docs-mobile-feature-rollout)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/google-docs-mobile-feature-rollout)|🔥 Dec 14, 2026|
+|**Google**|[Google Docs Mobile Feature Rollout](https://www.fastprep.io/project-coding/google-docs-mobile-feature-rollout)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/google-docs-mobile-feature-rollout)|🔥 Dec 15, 2026|
+|**Amazon**|[Repair Banking App Role-Based Access Control](https://www.fastprep.io/project-coding/repair-banking-access-control)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/repair-banking-access-control)|🔥 Dec 15, 2026|
 |**Bloomberg LP / Atlassian / Palo Alto Networks**|[Design a Streaming Top-K Hitters System](https://www.fastprep.io/system-design/streaming-top-k-hitters)|System design|[![Practice][p]](https://www.fastprep.io/system-design/streaming-top-k-hitters)|🔥 Dec 14, 2026|
 |**Shopify / Microsoft / Oracle**|[Design and Implement Bank Accounts and Transfers](https://www.fastprep.io/low-level-design/bank-accounts-and-transfers)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/bank-accounts-and-transfers)|🔥 Dec 14, 2026|
 |**Rippling / Apple / Oracle / Confluent / Baseten / Google / Zoox / Atlassian**|[Design a Centralized Log Ingestion and Search Platform](https://www.fastprep.io/system-design/centralized-log-ingestion-and-search)|System design|[![Practice][p]](https://www.fastprep.io/system-design/centralized-log-ingestion-and-search)|🔥 Dec 14, 2026|
@@ -1682,5 +1683,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Amazon**|[Group-Relative Policy Advantages](https://www.fastprep.io/problems/amazon-group-relative-policy-advantages)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-group-relative-policy-advantages)|Sep 25, 2026|
 |**Amazon**|[Grouped-Query Attention with a KV Cache](https://www.fastprep.io/problems/amazon-grouped-query-attention-with-kv-cache)|Coding|[![Practice][p]](https://www.fastprep.io/problems/amazon-grouped-query-attention-with-kv-cache)|Sep 25, 2026|
 |**Mercor**|[Minimum Friend API Calls](https://www.fastprep.io/problems/mercor-minimum-friend-api-calls)|Coding|[![Practice][p]](https://www.fastprep.io/problems/mercor-minimum-friend-api-calls)|Sep 25, 2026|
-|**Mercor**|[Park Train Cars by Preference](https://www.fastprep.io/problems/mercor-train-car-parking-preferences)|Coding|[![Practice][p]](https://www.fastprep.io/problems/mercor-train-car-parking-preferences)|Sep 25, 2026|
 <a id="bottom"></a>

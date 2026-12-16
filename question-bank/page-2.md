@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Mercor**|[Park Train Cars by Preference](https://www.fastprep.io/problems/mercor-train-car-parking-preferences)|Coding|[![Practice][p]](https://www.fastprep.io/problems/mercor-train-car-parking-preferences)|Sep 25, 2026|
 |**Strava**|[Climb Detection with Recoverable Dips](https://www.fastprep.io/problems/strava-climb-detection-with-recoverable-dips)|Coding|[![Practice][p]](https://www.fastprep.io/problems/strava-climb-detection-with-recoverable-dips)|Sep 25, 2026|
 |**UiPath**|[New 21 Game Probability](https://www.fastprep.io/problems/uipath-new-21-game-probability)|Coding|[![Practice][p]](https://www.fastprep.io/problems/uipath-new-21-game-probability)|Sep 25, 2026|
 |**OpenAI**|[Design In-Store Merchant Payment Reconciliation](https://www.fastprep.io/system-design/offline-merchant-payment-reconciliation)|System design|[![Practice][p]](https://www.fastprep.io/system-design/offline-merchant-payment-reconciliation)|Sep 25, 2026|
@@ -1423,7 +1424,6 @@
 |**Datadog**|[Grouped-Query Attention Forward Pass](https://www.fastprep.io/problems/datadog-grouped-query-attention)|Coding|[![Practice][p]](https://www.fastprep.io/problems/datadog-grouped-query-attention)|Jun 28, 2026|
 |**exacare ai**|[Design an RSS Feed Backend with Web Push Notifications](https://www.fastprep.io/system-design/rss-feed-web-push-notification-backend)|System design|[![Practice][p]](https://www.fastprep.io/system-design/rss-feed-web-push-notification-backend)|Jun 28, 2026|
 |**SeekOut**|[Merge Intervals](https://www.fastprep.io/problems/seekout-merge-intervals)|Coding|[![Practice][p]](https://www.fastprep.io/problems/seekout-merge-intervals)|Jun 27, 2026|
-|**Amazon**|[Repair Banking App Role-Based Access Control](https://www.fastprep.io/project-coding/repair-banking-access-control)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/repair-banking-access-control)|Jun 27, 2026|
 |**WhatNot**|[WhatNot: One-to-One Chat Service](https://www.fastprep.io/system-design/whatnot-one-to-one-chat-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/whatnot-one-to-one-chat-service)|Jun 26, 2026|
 |**Headlands Technologies**|[Market Order Book](https://www.fastprep.io/problems/headlands-market-order-book)|Coding|[![Practice][p]](https://www.fastprep.io/problems/headlands-market-order-book)|Jun 25, 2026|
 |**Amazon**|[Repair Workflow Team Editing and Deletion](https://www.fastprep.io/project-coding/amazon-repair-workflow-teams)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/amazon-repair-workflow-teams)|Jun 25, 2026|
