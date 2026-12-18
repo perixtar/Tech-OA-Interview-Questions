@@ -33,6 +33,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <!-- question-pages:end -->
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**LinkedIn**|[Malicious IP Traffic Filtering Platform](https://www.fastprep.io/system-design/malicious-ip-traffic-filtering-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/malicious-ip-traffic-filtering-platform)|🔥 Dec 17, 2026|
 |**Zscaler / Amazon / Walmart / Stripe / ByteDance / Bloomberg LP / OpenAI / New Relic / Datadog / WhatNot / LinkedIn / Salesforce**|[Design a Global Service Metrics Monitoring and Alerting Platform](https://www.fastprep.io/system-design/global-service-metrics-monitoring-and-alerting)|System design|[![Practice][p]](https://www.fastprep.io/system-design/global-service-metrics-monitoring-and-alerting)|🔥 Dec 16, 2026|
 |**Oracle**|[Design Data-Loss Prevention and Recovery for a Distributed Store](https://www.fastprep.io/system-design/distributed-data-loss-prevention-and-recovery)|System design|[![Practice][p]](https://www.fastprep.io/system-design/distributed-data-loss-prevention-and-recovery)|🔥 Dec 16, 2026|
 |**ElevenLabs / Oracle**|[AI-Assisted Commerce Platform](https://www.fastprep.io/system-design/ai-assisted-commerce-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/ai-assisted-commerce-platform)|🔥 Dec 16, 2026|
@@ -1681,5 +1682,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Hudson River Trading**|[Round-Robin WDL Order](https://www.fastprep.io/problems/hrt-round-robin-wdl-order)|Coding|[![Practice][p]](https://www.fastprep.io/problems/hrt-round-robin-wdl-order)|Sep 25, 2026|
 |**Visa**|[Distinct Chapters Missed During a Cyclic Absence](https://www.fastprep.io/problems/visa-distinct-chapters-missed-during-cyclic-absence)|Coding|[![Practice][p]](https://www.fastprep.io/problems/visa-distinct-chapters-missed-during-cyclic-absence)|Sep 25, 2026|
 |**Visa**|[Minimum Values with Even Powers of Two](https://www.fastprep.io/problems/visa-minimum-values-even-powers-of-two)|Coding|[![Practice][p]](https://www.fastprep.io/problems/visa-minimum-values-even-powers-of-two)|Sep 25, 2026|
-|**Visa**|[Maximum Non-Decreasing Array Length](https://www.fastprep.io/problems/visa-maximum-nondecreasing-array-length)|Coding|[![Practice][p]](https://www.fastprep.io/problems/visa-maximum-nondecreasing-array-length)|Sep 25, 2026|
 <a id="bottom"></a>
