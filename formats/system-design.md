@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**810 questions**
+**811 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -704,6 +704,7 @@
 |**Mastercard**|[Design an Account Health Scoring Platform](https://www.fastprep.io/system-design/account-health-scoring-platform)|[![Practice][p]](https://www.fastprep.io/system-design/account-health-scoring-platform)|Mar 28, 2025|
 |**Atlassian**|[Crossword Hint Delivery](https://www.fastprep.io/system-design/crossword-hint-delivery)|[![Practice][p]](https://www.fastprep.io/system-design/crossword-hint-delivery)|Mar 12, 2025|
 |**Chainalysis**|[Design a Real-Time Multi-Chain Blockchain Data Pipeline](https://www.fastprep.io/system-design/multi-chain-blockchain-data-pipeline)|[![Practice][p]](https://www.fastprep.io/system-design/multi-chain-blockchain-data-pipeline)|Mar 06, 2025|
+|**American Express**|[Design a Flight Booking REST API](https://www.fastprep.io/system-design/flight-booking-rest-api)|[![Practice][p]](https://www.fastprep.io/system-design/flight-booking-rest-api)|Mar 04, 2025|
 |**SpaceX**|[Design a Hardware Component Test Orchestration Platform](https://www.fastprep.io/system-design/hardware-component-test-orchestration)|[![Practice][p]](https://www.fastprep.io/system-design/hardware-component-test-orchestration)|Feb 27, 2025|
 |**Zipline**|[Design a Drone Route Planning Geospatial Platform](https://www.fastprep.io/system-design/drone-route-planning-geospatial-platform)|[![Practice][p]](https://www.fastprep.io/system-design/drone-route-planning-geospatial-platform)|Feb 22, 2025|
 |**Rippling**|[Design a Customer Document Review Queue](https://www.fastprep.io/system-design/customer-document-review-queue)|[![Practice][p]](https://www.fastprep.io/system-design/customer-document-review-queue)|Jan 23, 2025|
