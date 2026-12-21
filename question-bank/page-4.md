@@ -9,7 +9,6 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
-|**ZipRecruiter**|[Convert Snake Case to Camel Case](https://www.fastprep.io/problems/ziprecruiter-snake-to-camel-case)|Coding|[![Practice][p]](https://www.fastprep.io/problems/ziprecruiter-snake-to-camel-case)|Nov 11, 2022|
 |**Bloomberg LP**|[Search in Rotated Sorted Array](https://www.fastprep.io/problems/bloomberg-search-in-rotated-sorted-array)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-search-in-rotated-sorted-array)|Nov 09, 2022|
 |**Expedia**|[Min Stack](https://www.fastprep.io/problems/expedia-min-stack)|Coding|[![Practice][p]](https://www.fastprep.io/problems/expedia-min-stack)|Nov 08, 2022|
 |**Expedia**|[Assign Cookies](https://www.fastprep.io/problems/expedia-assign-cookies)|Coding|[![Practice][p]](https://www.fastprep.io/problems/expedia-assign-cookies)|Nov 08, 2022|
