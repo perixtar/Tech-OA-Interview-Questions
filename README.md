@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (813)](formats/system-design.md) · [Low-level design (268)](formats/low-level-design.md) · [AI coding (248)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (814)](formats/system-design.md) · [Low-level design (268)](formats/low-level-design.md) · [AI coding (248)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -34,6 +34,8 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
 |**OpenAI / The D.E. Shaw Group / Zoox / Salesforce / Kotak Mahindra Bank / Mercor / Paytm / Patreon / PayPay**|[Design an Online Payment Processing System](https://www.fastprep.io/system-design/online-payment-processing-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/online-payment-processing-system)|🔥 Dec 22, 2026|
+|**LinkedIn**|[LinkedIn: Malicious IP Traffic Filtering Platform](https://www.fastprep.io/system-design/linkedin-malicious-ip-traffic-filtering-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/linkedin-malicious-ip-traffic-filtering-platform)|🔥 Dec 22, 2026|
+|**Careem / Cohesity / NVIDIA / LinkedIn / WisdomAI / Oracle**|[Design a Highly Available Distributed Key-Value Store](https://www.fastprep.io/system-design/highly-available-distributed-key-value-store)|System design|[![Practice][p]](https://www.fastprep.io/system-design/highly-available-distributed-key-value-store)|🔥 Dec 21, 2026|
 |**Teradata**|[Design an Organization Knowledge Assistant with Tool Use](https://www.fastprep.io/system-design/organization-knowledge-rag-with-tools)|System design|[![Practice][p]](https://www.fastprep.io/system-design/organization-knowledge-rag-with-tools)|🔥 Dec 19, 2026|
 |**Amazon / Salesforce**|[Design a Distributed Recurring Workflow Scheduler](https://www.fastprep.io/system-design/distributed-recurring-workflow-scheduler)|System design|[![Practice][p]](https://www.fastprep.io/system-design/distributed-recurring-workflow-scheduler)|🔥 Dec 19, 2026|
 |**Kotak Mahindra Bank / Zomato / Eternal / Salesforce / Deloitte**|[Design a Food Delivery Order Domain](https://www.fastprep.io/low-level-design/food-delivery-order-domain)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/food-delivery-order-domain)|🔥 Dec 19, 2026|
@@ -123,7 +125,6 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Amazon**|[Design a Cloud Price Estimation System](https://www.fastprep.io/system-design/cloud-price-estimation-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/cloud-price-estimation-system)|🆕 Dec 04, 2026|
 |**Stripe / PhonePe / Broccoli AI / The Walt Disney Company**|[Design a Feature Flag Platform](https://www.fastprep.io/system-design/feature-flag-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/feature-flag-platform)|🆕 Dec 04, 2026|
 |**OpenAI**|[Design a Cloud Coding Workspace](https://www.fastprep.io/system-design/cloud-coding-workspace)|System design|[![Practice][p]](https://www.fastprep.io/system-design/cloud-coding-workspace)|🆕 Dec 04, 2026|
-|**Careem / Cohesity / NVIDIA / LinkedIn / WisdomAI**|[Design a Highly Available Distributed Key-Value Store](https://www.fastprep.io/system-design/highly-available-distributed-key-value-store)|System design|[![Practice][p]](https://www.fastprep.io/system-design/highly-available-distributed-key-value-store)|🆕 Dec 04, 2026|
 |**Amazon / Amazon Web Services**|[Design File-System Search with Symlink Safety](https://www.fastprep.io/low-level-design/filesystem-search-with-symlink-safety)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/filesystem-search-with-symlink-safety)|🆕 Dec 04, 2026|
 |**PhonePe**|[Design and Implement a To-Do Workflow Application](https://www.fastprep.io/low-level-design/to-do-workflow-application)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/to-do-workflow-application)|🆕 Dec 04, 2026|
 |**Harvey**|[Design an LLM Provider Gateway with Product Priorities](https://www.fastprep.io/system-design/priority-aware-llm-provider-gateway)|System design|[![Practice][p]](https://www.fastprep.io/system-design/priority-aware-llm-provider-gateway)|🆕 Dec 04, 2026|
@@ -1055,7 +1056,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Anthropic**|[Banking System, Part 1: Accounts and Transfers](https://www.fastprep.io/problems/anthropic-banking-system-part-1)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-banking-system-part-1)|Oct 13, 2026|
 |**Anthropic**|[Recover a Function-Call LRU Cache with a Write-Ahead Log](https://www.fastprep.io/problems/anthropic-function-call-lru-cache-with-wal)|Coding|[![Practice][p]](https://www.fastprep.io/problems/anthropic-function-call-lru-cache-with-wal)|Oct 13, 2026|
 |**Lyft**|[Deterministic K-Means Assignments](https://www.fastprep.io/problems/lyft-deterministic-k-means-assignments)|Coding|[![Practice][p]](https://www.fastprep.io/problems/lyft-deterministic-k-means-assignments)|Oct 13, 2026|
-|**Anthropic**|[Implement Concurrent Image Transformations](https://www.fastprep.io/project-coding/anthropic-concurrent-image-transformations)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/anthropic-concurrent-image-transformations)|Oct 13, 2026|
+|**Anthropic**|[Run a Batch of Image Jobs](https://www.fastprep.io/project-coding/anthropic-concurrent-image-transformations)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/anthropic-concurrent-image-transformations)|Oct 13, 2026|
 |**Mercor**|[Repair CSV Construction](https://www.fastprep.io/project-coding/repair-csv-string-builder-and-delimiters)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/repair-csv-string-builder-and-delimiters)|Oct 13, 2026|
 |**Mercor**|[Repair Idempotent Payment Processing](https://www.fastprep.io/project-coding/repair-idempotent-payment-processing)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/repair-idempotent-payment-processing)|Oct 13, 2026|
 |**Amazon / Goldman Sachs / Wayfair / Walmart / Navan / Uber / Morgan Stanley / American Express**|[Design a Multi-Floor Parking Lot](https://www.fastprep.io/low-level-design/multi-floor-parking-lot)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/multi-floor-parking-lot)|Oct 12, 2026|
@@ -1683,5 +1684,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Hudson River Trading**|[Rectangle Fit Queries](https://www.fastprep.io/problems/hrt-rectangle-fit-queries)|Coding|[![Practice][p]](https://www.fastprep.io/problems/hrt-rectangle-fit-queries)|Sep 25, 2026|
 |**Hudson River Trading**|[Round-Robin WDL Order](https://www.fastprep.io/problems/hrt-round-robin-wdl-order)|Coding|[![Practice][p]](https://www.fastprep.io/problems/hrt-round-robin-wdl-order)|Sep 25, 2026|
 |**Visa**|[Distinct Chapters Missed During a Cyclic Absence](https://www.fastprep.io/problems/visa-distinct-chapters-missed-during-cyclic-absence)|Coding|[![Practice][p]](https://www.fastprep.io/problems/visa-distinct-chapters-missed-during-cyclic-absence)|Sep 25, 2026|
-|**Visa**|[Minimum Values with Even Powers of Two](https://www.fastprep.io/problems/visa-minimum-values-even-powers-of-two)|Coding|[![Practice][p]](https://www.fastprep.io/problems/visa-minimum-values-even-powers-of-two)|Sep 25, 2026|
 <a id="bottom"></a>
