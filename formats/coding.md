@@ -120,8 +120,8 @@
 |**UiPath**|[Swim in Rising Water](https://www.fastprep.io/problems/uipath-swim-in-rising-water)|[![Practice][p]](https://www.fastprep.io/problems/uipath-swim-in-rising-water)|🆕 Nov 09, 2026|
 |**Visa**|[House Robber](https://www.fastprep.io/problems/visa-house-robber)|[![Practice][p]](https://www.fastprep.io/problems/visa-house-robber)|🆕 Nov 09, 2026|
 |**Visa**|[House Robber III](https://www.fastprep.io/problems/visa-house-robber-iii)|[![Practice][p]](https://www.fastprep.io/problems/visa-house-robber-iii)|🆕 Nov 09, 2026|
-|**Agoda**|[Reverse Words in a String](https://www.fastprep.io/problems/agoda-reverse-words-in-a-string)|[![Practice][p]](https://www.fastprep.io/problems/agoda-reverse-words-in-a-string)|🆕 Nov 08, 2026|
-|**Agoda**|[Can Place Flowers](https://www.fastprep.io/problems/agoda-can-place-flowers)|[![Practice][p]](https://www.fastprep.io/problems/agoda-can-place-flowers)|🆕 Nov 08, 2026|
+|**Agoda**|[Reverse Words in a String](https://www.fastprep.io/problems/agoda-reverse-words-in-a-string)|[![Practice][p]](https://www.fastprep.io/problems/agoda-reverse-words-in-a-string)|Nov 08, 2026|
+|**Agoda**|[Can Place Flowers](https://www.fastprep.io/problems/agoda-can-place-flowers)|[![Practice][p]](https://www.fastprep.io/problems/agoda-can-place-flowers)|Nov 08, 2026|
 |**Nykaa**|[Longest Substring Without Repeating Characters](https://www.fastprep.io/problems/nykaa-longest-substring-without-repeating-characters)|[![Practice][p]](https://www.fastprep.io/problems/nykaa-longest-substring-without-repeating-characters)|Nov 07, 2026|
 |**Nykaa**|[Remove Duplicates from Sorted Array](https://www.fastprep.io/problems/nykaa-remove-duplicates-from-sorted-array)|[![Practice][p]](https://www.fastprep.io/problems/nykaa-remove-duplicates-from-sorted-array)|Nov 07, 2026|
 |**Nykaa**|[Reverse a String Keeping Dashes in Place](https://www.fastprep.io/problems/nykaa-reverse-string-keeping-dashes)|[![Practice][p]](https://www.fastprep.io/problems/nykaa-reverse-string-keeping-dashes)|Nov 07, 2026|
