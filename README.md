@@ -33,6 +33,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <!-- question-pages:end -->
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Agoda**|[Design a Supplier Booking-Pull Platform](https://www.fastprep.io/system-design/supplier-booking-pull-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/supplier-booking-pull-platform)|🔥 Dec 23, 2026|
 |**OpenAI / The D.E. Shaw Group / Zoox / Salesforce / Kotak Mahindra Bank / Mercor / Paytm / Patreon / PayPay**|[Design an Online Payment Processing System](https://www.fastprep.io/system-design/online-payment-processing-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/online-payment-processing-system)|🔥 Dec 22, 2026|
 |**LinkedIn**|[LinkedIn: Malicious IP Traffic Filtering Platform](https://www.fastprep.io/system-design/linkedin-malicious-ip-traffic-filtering-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/linkedin-malicious-ip-traffic-filtering-platform)|🔥 Dec 22, 2026|
 |**Careem / Cohesity / NVIDIA / LinkedIn / WisdomAI / Oracle**|[Design a Highly Available Distributed Key-Value Store](https://www.fastprep.io/system-design/highly-available-distributed-key-value-store)|System design|[![Practice][p]](https://www.fastprep.io/system-design/highly-available-distributed-key-value-store)|🔥 Dec 21, 2026|
@@ -894,7 +895,6 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Modular / Unity / Faire / The Walt Disney Company**|[Design a Machine Learning Feature Store](https://www.fastprep.io/system-design/machine-learning-feature-store)|System design|[![Practice][p]](https://www.fastprep.io/system-design/machine-learning-feature-store)|Oct 18, 2026|
 |**Keychain / Headlands Technologies / Anyscale**|[Design a Future-Time Job Scheduler](https://www.fastprep.io/system-design/future-time-job-scheduler)|System design|[![Practice][p]](https://www.fastprep.io/system-design/future-time-job-scheduler)|Oct 18, 2026|
 |**Google**|[Assign Locker](https://www.fastprep.io/problems/google-assign-locker)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-assign-locker)|Oct 18, 2026|
-|**Agoda**|[Design a Supplier Booking-Pull Platform](https://www.fastprep.io/system-design/supplier-booking-pull-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/supplier-booking-pull-platform)|Oct 17, 2026|
 |**Amazon**|[Design a Package Delivery Assignment Domain](https://www.fastprep.io/low-level-design/package-delivery-assignment-domain)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/package-delivery-assignment-domain)|Oct 17, 2026|
 |**Agoda**|[Molecular Weight of a Grouped Formula](https://www.fastprep.io/problems/agoda-molecule-weight-parser)|Coding|[![Practice][p]](https://www.fastprep.io/problems/agoda-molecule-weight-parser)|Oct 17, 2026|
 |**Agoda**|[Sort Ones, Twos, and Threes In Place](https://www.fastprep.io/problems/agoda-sort-ones-twos-threes)|Coding|[![Practice][p]](https://www.fastprep.io/problems/agoda-sort-ones-twos-threes)|Oct 17, 2026|
