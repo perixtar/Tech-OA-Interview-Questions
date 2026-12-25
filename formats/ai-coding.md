@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**248 questions**
+**249 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -10,6 +10,7 @@
 | :-- | :-- | :-: | :-- |
 |**Google**|[Google Docs Mobile Feature Rollout](https://www.fastprep.io/project-coding/google-docs-mobile-feature-rollout)|[![Practice][p]](https://www.fastprep.io/project-coding/google-docs-mobile-feature-rollout)|🔥 Dec 15, 2026|
 |**Amazon**|[Repair Banking App Role-Based Access Control](https://www.fastprep.io/project-coding/repair-banking-access-control)|[![Practice][p]](https://www.fastprep.io/project-coding/repair-banking-access-control)|🔥 Dec 15, 2026|
+|**Google**|[Debug a Build Artifact System](https://www.fastprep.io/project-coding/google-build-artifact-system-debugging)|[![Practice][p]](https://www.fastprep.io/project-coding/google-build-artifact-system-debugging)|🔥 Dec 15, 2026|
 |**DoorDash**|[Build a Refund Workflow DAG with Local HTTP Services](https://www.fastprep.io/project-coding/doordash-refund-dag-local-services)|[![Practice][p]](https://www.fastprep.io/project-coding/doordash-refund-dag-local-services)|🔥 Dec 14, 2026|
 |**Vanta**|[Add Access Control to a Document API](https://www.fastprep.io/project-coding/vanta-document-sharing-access-control)|[![Practice][p]](https://www.fastprep.io/project-coding/vanta-document-sharing-access-control)|🔥 Dec 13, 2026|
 |**Bloomberg LP**|[Intern: Resolve Tickets in Multi-Tenant Matchmaking](https://www.fastprep.io/project-coding/bloomberg-matchmaking-engine-tickets)|[![Practice][p]](https://www.fastprep.io/project-coding/bloomberg-matchmaking-engine-tickets)|🆕 Dec 09, 2026|

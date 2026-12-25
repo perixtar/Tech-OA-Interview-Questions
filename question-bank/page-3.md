@@ -9,6 +9,8 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Uber**|[Balanced Prefix Permutation](https://www.fastprep.io/problems/uber-balanced-prefix-permutation)|Coding|[![Practice][p]](https://www.fastprep.io/problems/uber-balanced-prefix-permutation)|Feb 19, 2026|
+|**Uber**|[Minimum Euclidean Plate Collection Time](https://www.fastprep.io/problems/uber-minimum-euclidean-plate-collection-time)|Coding|[![Practice][p]](https://www.fastprep.io/problems/uber-minimum-euclidean-plate-collection-time)|Feb 19, 2026|
 |**Infosys**|[Maximum Subarray Sum After Swaps](https://www.fastprep.io/problems/infosys-maximum-subarray-sum-after-swaps)|Coding|[![Practice][p]](https://www.fastprep.io/problems/infosys-maximum-subarray-sum-after-swaps)|Feb 19, 2026|
 |**Bloomberg LP**|[Design an O(1) Randomized Set](https://www.fastprep.io/low-level-design/o1-randomized-set)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/o1-randomized-set)|Feb 19, 2026|
 |**Bloomberg LP**|[Meeting Rooms II](https://www.fastprep.io/problems/bloomberg-meeting-rooms-ii)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-meeting-rooms-ii)|Feb 19, 2026|
@@ -1839,6 +1841,4 @@
 |**Expedia**|[Maximum Even Subsequence Sum](https://www.fastprep.io/problems/expedia-maximum-even-subsequence-sum)|Coding|[![Practice][p]](https://www.fastprep.io/problems/expedia-maximum-even-subsequence-sum)|Nov 28, 2022|
 |**Expedia**|[Palindrome-Rearrangeable Pairs](https://www.fastprep.io/problems/expedia-count-palindrome-rearrangeable-pairs)|Coding|[![Practice][p]](https://www.fastprep.io/problems/expedia-count-palindrome-rearrangeable-pairs)|Nov 28, 2022|
 |**Bloomberg LP**|[Next Permutation](https://www.fastprep.io/problems/bloomberg-next-permutation)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-next-permutation)|Nov 28, 2022|
-|**Expedia**|[Partition into Equal-Sum Subsets](https://www.fastprep.io/problems/expedia-partition-equal-subset-sum)|Coding|[![Practice][p]](https://www.fastprep.io/problems/expedia-partition-equal-subset-sum)|Nov 24, 2022|
-|**Bloomberg LP**|[Design Capacity-Weighted Cache Routing](https://www.fastprep.io/system-design/capacity-weighted-cache-routing)|System design|[![Practice][p]](https://www.fastprep.io/system-design/capacity-weighted-cache-routing)|Nov 21, 2022|
 <a id="bottom"></a>
