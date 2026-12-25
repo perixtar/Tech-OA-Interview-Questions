@@ -114,12 +114,12 @@
 |**Druva**|[Remove Nth Node From End of List](https://www.fastprep.io/problems/druva-remove-nth-node-from-end-of-list)|[![Practice][p]](https://www.fastprep.io/problems/druva-remove-nth-node-from-end-of-list)|🆕 Nov 11, 2026|
 |**SpaceX**|[Starlink Beam Planner](https://www.fastprep.io/problems/spacex-starlink-beam-planner)|[![Practice][p]](https://www.fastprep.io/problems/spacex-starlink-beam-planner)|🆕 Nov 11, 2026|
 |**The D.E. Shaw Group**|[Koko Eating Bananas](https://www.fastprep.io/problems/de-shaw-koko-eating-bananas)|[![Practice][p]](https://www.fastprep.io/problems/de-shaw-koko-eating-bananas)|🆕 Nov 10, 2026|
-|**Amazon**|[Maximum Root-to-Leaf and Leaf-to-Leaf Path Sums](https://www.fastprep.io/problems/amazon-max-root-to-leaf-and-leaf-to-leaf-path-sums)|[![Practice][p]](https://www.fastprep.io/problems/amazon-max-root-to-leaf-and-leaf-to-leaf-path-sums)|🆕 Nov 09, 2026|
-|**Veeam**|[Integer to English Words in USD and INR Styles](https://www.fastprep.io/problems/veeam-integer-to-english-words-by-currency)|[![Practice][p]](https://www.fastprep.io/problems/veeam-integer-to-english-words-by-currency)|🆕 Nov 09, 2026|
-|**UiPath**|[Bus Routes](https://www.fastprep.io/problems/uipath-bus-routes)|[![Practice][p]](https://www.fastprep.io/problems/uipath-bus-routes)|🆕 Nov 09, 2026|
-|**UiPath**|[Swim in Rising Water](https://www.fastprep.io/problems/uipath-swim-in-rising-water)|[![Practice][p]](https://www.fastprep.io/problems/uipath-swim-in-rising-water)|🆕 Nov 09, 2026|
-|**Visa**|[House Robber](https://www.fastprep.io/problems/visa-house-robber)|[![Practice][p]](https://www.fastprep.io/problems/visa-house-robber)|🆕 Nov 09, 2026|
-|**Visa**|[House Robber III](https://www.fastprep.io/problems/visa-house-robber-iii)|[![Practice][p]](https://www.fastprep.io/problems/visa-house-robber-iii)|🆕 Nov 09, 2026|
+|**Amazon**|[Maximum Root-to-Leaf and Leaf-to-Leaf Path Sums](https://www.fastprep.io/problems/amazon-max-root-to-leaf-and-leaf-to-leaf-path-sums)|[![Practice][p]](https://www.fastprep.io/problems/amazon-max-root-to-leaf-and-leaf-to-leaf-path-sums)|Nov 09, 2026|
+|**Veeam**|[Integer to English Words in USD and INR Styles](https://www.fastprep.io/problems/veeam-integer-to-english-words-by-currency)|[![Practice][p]](https://www.fastprep.io/problems/veeam-integer-to-english-words-by-currency)|Nov 09, 2026|
+|**UiPath**|[Bus Routes](https://www.fastprep.io/problems/uipath-bus-routes)|[![Practice][p]](https://www.fastprep.io/problems/uipath-bus-routes)|Nov 09, 2026|
+|**UiPath**|[Swim in Rising Water](https://www.fastprep.io/problems/uipath-swim-in-rising-water)|[![Practice][p]](https://www.fastprep.io/problems/uipath-swim-in-rising-water)|Nov 09, 2026|
+|**Visa**|[House Robber](https://www.fastprep.io/problems/visa-house-robber)|[![Practice][p]](https://www.fastprep.io/problems/visa-house-robber)|Nov 09, 2026|
+|**Visa**|[House Robber III](https://www.fastprep.io/problems/visa-house-robber-iii)|[![Practice][p]](https://www.fastprep.io/problems/visa-house-robber-iii)|Nov 09, 2026|
 |**Agoda**|[Reverse Words in a String](https://www.fastprep.io/problems/agoda-reverse-words-in-a-string)|[![Practice][p]](https://www.fastprep.io/problems/agoda-reverse-words-in-a-string)|Nov 08, 2026|
 |**Agoda**|[Can Place Flowers](https://www.fastprep.io/problems/agoda-can-place-flowers)|[![Practice][p]](https://www.fastprep.io/problems/agoda-can-place-flowers)|Nov 08, 2026|
 |**Nykaa**|[Longest Substring Without Repeating Characters](https://www.fastprep.io/problems/nykaa-longest-substring-without-repeating-characters)|[![Practice][p]](https://www.fastprep.io/problems/nykaa-longest-substring-without-repeating-characters)|Nov 07, 2026|
@@ -1834,4 +1834,5 @@
 |**TrueFoundry**|[Verify Words Sorted by a Custom Alphabet](https://www.fastprep.io/problems/truefoundry-verify-custom-alphabet-order)|[![Practice][p]](https://www.fastprep.io/problems/truefoundry-verify-custom-alphabet-order)|Jul 29, 2026|
 |**TrueFoundry**|[Versioned Array](https://www.fastprep.io/problems/truefoundry-versioned-array)|[![Practice][p]](https://www.fastprep.io/problems/truefoundry-versioned-array)|Jul 29, 2026|
 |**TrueFoundry**|[Interview Slot Booking](https://www.fastprep.io/problems/truefoundry-interview-slot-booking)|[![Practice][p]](https://www.fastprep.io/problems/truefoundry-interview-slot-booking)|Jul 29, 2026|
+|**Oracle**|[Minimum Processes for Page Origins](https://www.fastprep.io/problems/oracle-minimum-processes-for-page-origins)|[![Practice][p]](https://www.fastprep.io/problems/oracle-minimum-processes-for-page-origins)|Jul 29, 2026|
 <a id="bottom"></a>
