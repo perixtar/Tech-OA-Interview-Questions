@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**815 questions**
+**816 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -15,6 +15,7 @@
 |**LinkedIn**|[LinkedIn: Malicious IP Traffic Filtering Platform](https://www.fastprep.io/system-design/linkedin-malicious-ip-traffic-filtering-platform)|[![Practice][p]](https://www.fastprep.io/system-design/linkedin-malicious-ip-traffic-filtering-platform)|🔥 Dec 22, 2026|
 |**Careem / Cohesity / NVIDIA / LinkedIn / WisdomAI / Oracle**|[Design a Highly Available Distributed Key-Value Store](https://www.fastprep.io/system-design/highly-available-distributed-key-value-store)|[![Practice][p]](https://www.fastprep.io/system-design/highly-available-distributed-key-value-store)|🔥 Dec 21, 2026|
 |**GreyOrange**|[GreyOrange: Design Ride-Hailing Dispatch and Trip Lifecycle](https://www.fastprep.io/system-design/greyorange-regional-ride-hailing-dispatch-system)|[![Practice][p]](https://www.fastprep.io/system-design/greyorange-regional-ride-hailing-dispatch-system)|🔥 Dec 21, 2026|
+|**Fluxon**|[Design a Bug Bounty Platform](https://www.fastprep.io/system-design/bug-bounty-platform)|[![Practice][p]](https://www.fastprep.io/system-design/bug-bounty-platform)|🔥 Dec 20, 2026|
 |**Teradata**|[Design an Organization Knowledge Assistant with Tool Use](https://www.fastprep.io/system-design/organization-knowledge-rag-with-tools)|[![Practice][p]](https://www.fastprep.io/system-design/organization-knowledge-rag-with-tools)|🔥 Dec 19, 2026|
 |**Amazon / Salesforce**|[Design a Distributed Recurring Workflow Scheduler](https://www.fastprep.io/system-design/distributed-recurring-workflow-scheduler)|[![Practice][p]](https://www.fastprep.io/system-design/distributed-recurring-workflow-scheduler)|🔥 Dec 19, 2026|
 |**Zomato / Eternal / Amazon / Tekion / Motive / Capgemini / Booking.com / Deloitte**|[Design an Online Ordering Platform](https://www.fastprep.io/system-design/online-ordering-platform)|[![Practice][p]](https://www.fastprep.io/system-design/online-ordering-platform)|🔥 Dec 19, 2026|
