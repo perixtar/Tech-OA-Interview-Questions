@@ -113,7 +113,7 @@
 |**Druva**|[Plus One](https://www.fastprep.io/problems/druva-plus-one)|[![Practice][p]](https://www.fastprep.io/problems/druva-plus-one)|🆕 Nov 11, 2026|
 |**Druva**|[Remove Nth Node From End of List](https://www.fastprep.io/problems/druva-remove-nth-node-from-end-of-list)|[![Practice][p]](https://www.fastprep.io/problems/druva-remove-nth-node-from-end-of-list)|🆕 Nov 11, 2026|
 |**SpaceX**|[Starlink Beam Planner](https://www.fastprep.io/problems/spacex-starlink-beam-planner)|[![Practice][p]](https://www.fastprep.io/problems/spacex-starlink-beam-planner)|🆕 Nov 11, 2026|
-|**The D.E. Shaw Group**|[Koko Eating Bananas](https://www.fastprep.io/problems/de-shaw-koko-eating-bananas)|[![Practice][p]](https://www.fastprep.io/problems/de-shaw-koko-eating-bananas)|🆕 Nov 10, 2026|
+|**The D.E. Shaw Group**|[Koko Eating Bananas](https://www.fastprep.io/problems/de-shaw-koko-eating-bananas)|[![Practice][p]](https://www.fastprep.io/problems/de-shaw-koko-eating-bananas)|Nov 10, 2026|
 |**Amazon**|[Maximum Root-to-Leaf and Leaf-to-Leaf Path Sums](https://www.fastprep.io/problems/amazon-max-root-to-leaf-and-leaf-to-leaf-path-sums)|[![Practice][p]](https://www.fastprep.io/problems/amazon-max-root-to-leaf-and-leaf-to-leaf-path-sums)|Nov 09, 2026|
 |**Veeam**|[Integer to English Words in USD and INR Styles](https://www.fastprep.io/problems/veeam-integer-to-english-words-by-currency)|[![Practice][p]](https://www.fastprep.io/problems/veeam-integer-to-english-words-by-currency)|Nov 09, 2026|
 |**UiPath**|[Bus Routes](https://www.fastprep.io/problems/uipath-bus-routes)|[![Practice][p]](https://www.fastprep.io/problems/uipath-bus-routes)|Nov 09, 2026|

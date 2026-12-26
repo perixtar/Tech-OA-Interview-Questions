@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**269 questions**
+**270 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -11,6 +11,7 @@
 |**Netsmart**|[Design a Circuit Breaker for Remote Service Calls](https://www.fastprep.io/low-level-design/circuit-breaker-for-remote-service-calls)|[![Practice][p]](https://www.fastprep.io/low-level-design/circuit-breaker-for-remote-service-calls)|🔥 Dec 23, 2026|
 |**Kotak Mahindra Bank / Zomato / Eternal / Salesforce / Deloitte**|[Design a Food Delivery Order Domain](https://www.fastprep.io/low-level-design/food-delivery-order-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/food-delivery-order-domain)|🔥 Dec 19, 2026|
 |**Okta / Deloitte**|[Design a Persistent Chronological Social Feed](https://www.fastprep.io/low-level-design/persistent-social-news-feed-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/persistent-social-news-feed-domain)|🔥 Dec 19, 2026|
+|**Google**|[Add Up the Lengths of Documents on Several Servers](https://www.fastprep.io/low-level-design/remote-document-length-total)|[![Practice][p]](https://www.fastprep.io/low-level-design/remote-document-length-total)|🔥 Dec 16, 2026|
 |**Asana**|[Design a Rectangular Jigsaw Puzzle](https://www.fastprep.io/low-level-design/rectangular-jigsaw-puzzle)|[![Practice][p]](https://www.fastprep.io/low-level-design/rectangular-jigsaw-puzzle)|🔥 Dec 15, 2026|
 |**Shopify / Microsoft / Oracle**|[Design and Implement Bank Accounts and Transfers](https://www.fastprep.io/low-level-design/bank-accounts-and-transfers)|[![Practice][p]](https://www.fastprep.io/low-level-design/bank-accounts-and-transfers)|🔥 Dec 14, 2026|
 |**Onehouse**|[Design a Thread-Safe In-Memory Workflow Orchestrator](https://www.fastprep.io/low-level-design/thread-safe-in-memory-workflow-orchestrator)|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-in-memory-workflow-orchestrator)|🔥 Dec 14, 2026|
@@ -22,9 +23,9 @@
 |**Confluent / Salesforce / Nielsen**|[Design and Implement a Thread-Safe Delayed Task Runner](https://www.fastprep.io/low-level-design/thread-safe-delayed-task-runner)|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-delayed-task-runner)|🔥 Dec 13, 2026|
 |**Oracle**|[Design and Implement a Transactional Key-Value Store with LRU/LFU Eviction and TTL](https://www.fastprep.io/low-level-design/transactional-key-value-store-with-eviction-and-ttl)|[![Practice][p]](https://www.fastprep.io/low-level-design/transactional-key-value-store-with-eviction-and-ttl)|🔥 Dec 13, 2026|
 |**House of EdTech**|[Design and Implement a Time-Scheduled URL Shortener](https://www.fastprep.io/low-level-design/time-scheduled-url-shortener)|[![Practice][p]](https://www.fastprep.io/low-level-design/time-scheduled-url-shortener)|🔥 Dec 12, 2026|
-|**Decagon**|[Design an AI Agent Rule Configuration Domain](https://www.fastprep.io/low-level-design/ai-agent-rule-configuration)|[![Practice][p]](https://www.fastprep.io/low-level-design/ai-agent-rule-configuration)|🔥 Dec 11, 2026|
-|**SentinelOne / PhonePe / Palo Alto Networks**|[Design a Thread-Safe Queryable Logger Library](https://www.fastprep.io/low-level-design/thread-safe-queryable-logger-library)|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-queryable-logger-library)|🔥 Dec 11, 2026|
-|**Apple**|[Design and Implement a Data Collector with Pluggable Aggregations and Deduplication](https://www.fastprep.io/low-level-design/pluggable-aggregation-data-collector)|[![Practice][p]](https://www.fastprep.io/low-level-design/pluggable-aggregation-data-collector)|🔥 Dec 11, 2026|
+|**Decagon**|[Design an AI Agent Rule Configuration Domain](https://www.fastprep.io/low-level-design/ai-agent-rule-configuration)|[![Practice][p]](https://www.fastprep.io/low-level-design/ai-agent-rule-configuration)|🆕 Dec 11, 2026|
+|**SentinelOne / PhonePe / Palo Alto Networks**|[Design a Thread-Safe Queryable Logger Library](https://www.fastprep.io/low-level-design/thread-safe-queryable-logger-library)|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-queryable-logger-library)|🆕 Dec 11, 2026|
+|**Apple**|[Design and Implement a Data Collector with Pluggable Aggregations and Deduplication](https://www.fastprep.io/low-level-design/pluggable-aggregation-data-collector)|[![Practice][p]](https://www.fastprep.io/low-level-design/pluggable-aggregation-data-collector)|🆕 Dec 11, 2026|
 |**Amazon / Netflix**|[Design a Smallest-Fit Parking Lot with EV Charging](https://www.fastprep.io/low-level-design/smallest-fit-parking-lot-with-ev-charging)|[![Practice][p]](https://www.fastprep.io/low-level-design/smallest-fit-parking-lot-with-ev-charging)|🆕 Dec 10, 2026|
 |**Netflix / Amazon**|[Design a Parking Lot with Flexible Fees](https://www.fastprep.io/low-level-design/parking-lot-with-flexible-fees)|[![Practice][p]](https://www.fastprep.io/low-level-design/parking-lot-with-flexible-fees)|🆕 Dec 10, 2026|
 |**Amazon**|[Design a Pizza Ordering Domain](https://www.fastprep.io/low-level-design/pizza-order-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/pizza-order-domain)|🆕 Dec 10, 2026|
@@ -63,7 +64,7 @@
 |**Anduril / Siemens**|[Design and Implement a Doubly Linked List](https://www.fastprep.io/low-level-design/doubly-linked-list-object-design)|[![Practice][p]](https://www.fastprep.io/low-level-design/doubly-linked-list-object-design)|🆕 Nov 12, 2026|
 |**Siemens**|[Design a Multi-Round Resume Screening Ranker](https://www.fastprep.io/low-level-design/multi-round-resume-screening)|[![Practice][p]](https://www.fastprep.io/low-level-design/multi-round-resume-screening)|🆕 Nov 12, 2026|
 |**ClearTax / Motive / Meesho / Navan / ServiceNow / Amazon / Paytm / Rippling / Salesforce**|[Design a Movie Ticket Booking System](https://www.fastprep.io/low-level-design/movie-ticket-booking-system)|[![Practice][p]](https://www.fastprep.io/low-level-design/movie-ticket-booking-system)|🆕 Nov 11, 2026|
-|**Tekion / Amazon / Oracle / Adobe**|[Design a Configurable Logging Framework](https://www.fastprep.io/low-level-design/logging-framework)|[![Practice][p]](https://www.fastprep.io/low-level-design/logging-framework)|🆕 Nov 10, 2026|
+|**Tekion / Amazon / Oracle / Adobe**|[Design a Configurable Logging Framework](https://www.fastprep.io/low-level-design/logging-framework)|[![Practice][p]](https://www.fastprep.io/low-level-design/logging-framework)|Nov 10, 2026|
 |**Persona / Morgan Stanley / Agoda**|[Design and Implement a Progressive Banking System](https://www.fastprep.io/low-level-design/progressive-banking-system)|[![Practice][p]](https://www.fastprep.io/low-level-design/progressive-banking-system)|Nov 08, 2026|
 |**Expedia / MongoDB / Adobe**|[Design Collaborative Versioned File Storage](https://www.fastprep.io/low-level-design/collaborative-versioned-file-storage-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/collaborative-versioned-file-storage-domain)|Nov 06, 2026|
 |**The D.E. Shaw Group / Uber / Infosys**|[Design and Implement a Parking Lot](https://www.fastprep.io/low-level-design/uber-parking-lot-design-and-code)|[![Practice][p]](https://www.fastprep.io/low-level-design/uber-parking-lot-design-and-code)|Nov 05, 2026|
