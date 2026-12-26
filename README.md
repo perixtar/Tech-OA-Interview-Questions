@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (821)](formats/system-design.md) · [Low-level design (270)](formats/low-level-design.md) · [AI coding (249)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (822)](formats/system-design.md) · [Low-level design (271)](formats/low-level-design.md) · [AI coding (249)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -54,6 +54,9 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Wise**|[Design a Share Sale Paid from Customer Balances](https://www.fastprep.io/system-design/customer-share-sale-from-account-balance)|System design|[![Practice][p]](https://www.fastprep.io/system-design/customer-share-sale-from-account-balance)|🔥 Dec 18, 2026|
 |**Warner Music**|[Design Music Delivery to Streaming Services](https://www.fastprep.io/system-design/music-delivery-to-streaming-services)|System design|[![Practice][p]](https://www.fastprep.io/system-design/music-delivery-to-streaming-services)|🔥 Dec 18, 2026|
 |**Nubank**|[Design Chargeback Ingestion and Eligible-Record Export](https://www.fastprep.io/system-design/chargeback-ingestion-and-eligible-record-export)|System design|[![Practice][p]](https://www.fastprep.io/system-design/chargeback-ingestion-and-eligible-record-export)|🔥 Dec 18, 2026|
+|**Rippling / Google / Bloomberg LP**|[Design a Personalized News Aggregation Platform](https://www.fastprep.io/system-design/personalized-news-aggregation-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/personalized-news-aggregation-platform)|🔥 Dec 18, 2026|
+|**Meta**|[Design a Health Dashboard and Data Model for an Online Grocery App](https://www.fastprep.io/system-design/online-grocery-app-health-data-model)|System design|[![Practice][p]](https://www.fastprep.io/system-design/online-grocery-app-health-data-model)|🔥 Dec 18, 2026|
+|**Rubrik**|[Move Data from a Source to a Sink with One Reader and Several Writers](https://www.fastprep.io/low-level-design/single-reader-multi-writer-transfer)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/single-reader-multi-writer-transfer)|🔥 Dec 18, 2026|
 |**LinkedIn**|[Malicious IP Traffic Filtering Platform](https://www.fastprep.io/system-design/malicious-ip-traffic-filtering-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/malicious-ip-traffic-filtering-platform)|🔥 Dec 17, 2026|
 |**Zscaler / Amazon / Walmart / Stripe / ByteDance / Bloomberg LP / OpenAI / New Relic / Datadog / WhatNot / LinkedIn / Salesforce**|[Design a Global Service Metrics Monitoring and Alerting Platform](https://www.fastprep.io/system-design/global-service-metrics-monitoring-and-alerting)|System design|[![Practice][p]](https://www.fastprep.io/system-design/global-service-metrics-monitoring-and-alerting)|🔥 Dec 17, 2026|
 |**Bloomberg LP / Atlassian / Palo Alto Networks / LinkedIn**|[Design a Streaming Top-K Hitters System](https://www.fastprep.io/system-design/streaming-top-k-hitters)|System design|[![Practice][p]](https://www.fastprep.io/system-design/streaming-top-k-hitters)|🔥 Dec 17, 2026|
@@ -64,7 +67,6 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Meta**|[Troubleshoot a Video Website on One Host](https://www.fastprep.io/system-design/single-host-video-site-troubleshooting)|System design|[![Practice][p]](https://www.fastprep.io/system-design/single-host-video-site-troubleshooting)|🔥 Dec 16, 2026|
 |**Google**|[Google Docs Mobile Feature Rollout](https://www.fastprep.io/project-coding/google-docs-mobile-feature-rollout)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/google-docs-mobile-feature-rollout)|🔥 Dec 15, 2026|
 |**Amazon**|[Repair Banking App Role-Based Access Control](https://www.fastprep.io/project-coding/repair-banking-access-control)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/repair-banking-access-control)|🔥 Dec 15, 2026|
-|**Rippling / Google / Bloomberg LP**|[Design a Personalized News Aggregation Platform](https://www.fastprep.io/system-design/personalized-news-aggregation-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/personalized-news-aggregation-platform)|🔥 Dec 15, 2026|
 |**Xneeti**|[Design a Backward-Compatible Upgrade for a Bus Status API](https://www.fastprep.io/system-design/backward-compatible-bus-status-api)|System design|[![Practice][p]](https://www.fastprep.io/system-design/backward-compatible-bus-status-api)|🔥 Dec 15, 2026|
 |**Xneeti**|[Design a Resilient Ingestion Worker for Unreliable Producers](https://www.fastprep.io/system-design/resilient-producer-ingestion-worker)|System design|[![Practice][p]](https://www.fastprep.io/system-design/resilient-producer-ingestion-worker)|🔥 Dec 15, 2026|
 |**Xneeti**|[Speed Up Daily Trending Videos on a Viewing Log](https://www.fastprep.io/system-design/daily-trending-videos-from-viewing-log)|System design|[![Practice][p]](https://www.fastprep.io/system-design/daily-trending-videos-from-viewing-log)|🔥 Dec 15, 2026|
@@ -1681,6 +1683,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Goldman Sachs**|[Subset Sum to Target](https://www.fastprep.io/problems/goldman-sachs-subset-sum-target)|Coding|[![Practice][p]](https://www.fastprep.io/problems/goldman-sachs-subset-sum-target)|Sep 26, 2026|
 |**Mygate**|[Maximum Subarray Sum](https://www.fastprep.io/problems/mygate-maximum-subarray-sum)|Coding|[![Practice][p]](https://www.fastprep.io/problems/mygate-maximum-subarray-sum)|Sep 26, 2026|
 |**Mygate**|[Remove Invalid Parentheses](https://www.fastprep.io/problems/mygate-remove-invalid-parentheses)|Coding|[![Practice][p]](https://www.fastprep.io/problems/mygate-remove-invalid-parentheses)|Sep 26, 2026|
-|**Mygate**|[Reverse a Linked List](https://www.fastprep.io/problems/mygate-reverse-linked-list)|Coding|[![Practice][p]](https://www.fastprep.io/problems/mygate-reverse-linked-list)|Sep 26, 2026|
-|**Mygate**|[Employees Earning More Than Their Manager](https://www.fastprep.io/problems/mygate-employees-over-manager)|SQL|[![Practice][p]](https://www.fastprep.io/problems/mygate-employees-over-manager)|Sep 26, 2026|
 <a id="bottom"></a>

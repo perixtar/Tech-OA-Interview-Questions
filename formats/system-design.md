@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**821 questions**
+**822 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -25,6 +25,8 @@
 |**Wise**|[Design a Share Sale Paid from Customer Balances](https://www.fastprep.io/system-design/customer-share-sale-from-account-balance)|[![Practice][p]](https://www.fastprep.io/system-design/customer-share-sale-from-account-balance)|🔥 Dec 18, 2026|
 |**Warner Music**|[Design Music Delivery to Streaming Services](https://www.fastprep.io/system-design/music-delivery-to-streaming-services)|[![Practice][p]](https://www.fastprep.io/system-design/music-delivery-to-streaming-services)|🔥 Dec 18, 2026|
 |**Nubank**|[Design Chargeback Ingestion and Eligible-Record Export](https://www.fastprep.io/system-design/chargeback-ingestion-and-eligible-record-export)|[![Practice][p]](https://www.fastprep.io/system-design/chargeback-ingestion-and-eligible-record-export)|🔥 Dec 18, 2026|
+|**Rippling / Google / Bloomberg LP**|[Design a Personalized News Aggregation Platform](https://www.fastprep.io/system-design/personalized-news-aggregation-platform)|[![Practice][p]](https://www.fastprep.io/system-design/personalized-news-aggregation-platform)|🔥 Dec 18, 2026|
+|**Meta**|[Design a Health Dashboard and Data Model for an Online Grocery App](https://www.fastprep.io/system-design/online-grocery-app-health-data-model)|[![Practice][p]](https://www.fastprep.io/system-design/online-grocery-app-health-data-model)|🔥 Dec 18, 2026|
 |**LinkedIn**|[Malicious IP Traffic Filtering Platform](https://www.fastprep.io/system-design/malicious-ip-traffic-filtering-platform)|[![Practice][p]](https://www.fastprep.io/system-design/malicious-ip-traffic-filtering-platform)|🔥 Dec 17, 2026|
 |**Zscaler / Amazon / Walmart / Stripe / ByteDance / Bloomberg LP / OpenAI / New Relic / Datadog / WhatNot / LinkedIn / Salesforce**|[Design a Global Service Metrics Monitoring and Alerting Platform](https://www.fastprep.io/system-design/global-service-metrics-monitoring-and-alerting)|[![Practice][p]](https://www.fastprep.io/system-design/global-service-metrics-monitoring-and-alerting)|🔥 Dec 17, 2026|
 |**Bloomberg LP / Atlassian / Palo Alto Networks / LinkedIn**|[Design a Streaming Top-K Hitters System](https://www.fastprep.io/system-design/streaming-top-k-hitters)|[![Practice][p]](https://www.fastprep.io/system-design/streaming-top-k-hitters)|🔥 Dec 17, 2026|
@@ -32,7 +34,6 @@
 |**Oracle**|[Design Data-Loss Prevention and Recovery for a Distributed Store](https://www.fastprep.io/system-design/distributed-data-loss-prevention-and-recovery)|[![Practice][p]](https://www.fastprep.io/system-design/distributed-data-loss-prevention-and-recovery)|🔥 Dec 16, 2026|
 |**ElevenLabs / Oracle**|[AI-Assisted Commerce Platform](https://www.fastprep.io/system-design/ai-assisted-commerce-platform)|[![Practice][p]](https://www.fastprep.io/system-design/ai-assisted-commerce-platform)|🔥 Dec 16, 2026|
 |**Meta**|[Troubleshoot a Video Website on One Host](https://www.fastprep.io/system-design/single-host-video-site-troubleshooting)|[![Practice][p]](https://www.fastprep.io/system-design/single-host-video-site-troubleshooting)|🔥 Dec 16, 2026|
-|**Rippling / Google / Bloomberg LP**|[Design a Personalized News Aggregation Platform](https://www.fastprep.io/system-design/personalized-news-aggregation-platform)|[![Practice][p]](https://www.fastprep.io/system-design/personalized-news-aggregation-platform)|🔥 Dec 15, 2026|
 |**Xneeti**|[Design a Backward-Compatible Upgrade for a Bus Status API](https://www.fastprep.io/system-design/backward-compatible-bus-status-api)|[![Practice][p]](https://www.fastprep.io/system-design/backward-compatible-bus-status-api)|🔥 Dec 15, 2026|
 |**Xneeti**|[Design a Resilient Ingestion Worker for Unreliable Producers](https://www.fastprep.io/system-design/resilient-producer-ingestion-worker)|[![Practice][p]](https://www.fastprep.io/system-design/resilient-producer-ingestion-worker)|🔥 Dec 15, 2026|
 |**Xneeti**|[Speed Up Daily Trending Videos on a Viewing Log](https://www.fastprep.io/system-design/daily-trending-videos-from-viewing-log)|[![Practice][p]](https://www.fastprep.io/system-design/daily-trending-videos-from-viewing-log)|🔥 Dec 15, 2026|

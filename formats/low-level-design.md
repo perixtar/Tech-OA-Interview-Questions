@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**270 questions**
+**271 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -12,6 +12,7 @@
 |**Netsmart**|[Design a Circuit Breaker for Remote Service Calls](https://www.fastprep.io/low-level-design/circuit-breaker-for-remote-service-calls)|[![Practice][p]](https://www.fastprep.io/low-level-design/circuit-breaker-for-remote-service-calls)|🔥 Dec 23, 2026|
 |**Kotak Mahindra Bank / Zomato / Eternal / Salesforce / Deloitte**|[Design a Food Delivery Order Domain](https://www.fastprep.io/low-level-design/food-delivery-order-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/food-delivery-order-domain)|🔥 Dec 19, 2026|
 |**Okta / Deloitte**|[Design a Persistent Chronological Social Feed](https://www.fastprep.io/low-level-design/persistent-social-news-feed-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/persistent-social-news-feed-domain)|🔥 Dec 19, 2026|
+|**Rubrik**|[Move Data from a Source to a Sink with One Reader and Several Writers](https://www.fastprep.io/low-level-design/single-reader-multi-writer-transfer)|[![Practice][p]](https://www.fastprep.io/low-level-design/single-reader-multi-writer-transfer)|🔥 Dec 18, 2026|
 |**Google**|[Add Up the Lengths of Documents on Several Servers](https://www.fastprep.io/low-level-design/remote-document-length-total)|[![Practice][p]](https://www.fastprep.io/low-level-design/remote-document-length-total)|🔥 Dec 16, 2026|
 |**Asana**|[Design a Rectangular Jigsaw Puzzle](https://www.fastprep.io/low-level-design/rectangular-jigsaw-puzzle)|[![Practice][p]](https://www.fastprep.io/low-level-design/rectangular-jigsaw-puzzle)|🔥 Dec 15, 2026|
 |**Shopify / Microsoft / Oracle**|[Design and Implement Bank Accounts and Transfers](https://www.fastprep.io/low-level-design/bank-accounts-and-transfers)|[![Practice][p]](https://www.fastprep.io/low-level-design/bank-accounts-and-transfers)|🔥 Dec 14, 2026|
