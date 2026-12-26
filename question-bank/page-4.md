@@ -9,6 +9,9 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Chainalysis**|[Course Schedule II](https://www.fastprep.io/problems/chainalysis-lexicographically-smallest-course-order)|Coding|[![Practice][p]](https://www.fastprep.io/problems/chainalysis-lexicographically-smallest-course-order)|Dec 10, 2022|
+|**Chainalysis**|[Longest Common Suffix](https://www.fastprep.io/problems/chainalysis-longest-common-suffix)|Coding|[![Practice][p]](https://www.fastprep.io/problems/chainalysis-longest-common-suffix)|Dec 10, 2022|
+|**Expedia**|[Two Sum](https://www.fastprep.io/problems/expedia-two-sum)|Coding|[![Practice][p]](https://www.fastprep.io/problems/expedia-two-sum)|Dec 06, 2022|
 |**Expedia**|[Maximum Even Subsequence Sum](https://www.fastprep.io/problems/expedia-maximum-even-subsequence-sum)|Coding|[![Practice][p]](https://www.fastprep.io/problems/expedia-maximum-even-subsequence-sum)|Nov 28, 2022|
 |**Expedia**|[Palindrome-Rearrangeable Pairs](https://www.fastprep.io/problems/expedia-count-palindrome-rearrangeable-pairs)|Coding|[![Practice][p]](https://www.fastprep.io/problems/expedia-count-palindrome-rearrangeable-pairs)|Nov 28, 2022|
 |**Bloomberg LP**|[Next Permutation](https://www.fastprep.io/problems/bloomberg-next-permutation)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-next-permutation)|Nov 28, 2022|

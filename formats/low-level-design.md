@@ -8,6 +8,7 @@
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
+|**Amazon / Groww**|[Design and Implement a Shopping Cart Price Calculator](https://www.fastprep.io/low-level-design/shopping-cart-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/shopping-cart-domain)|🔥 Dec 25, 2026|
 |**Netsmart**|[Design a Circuit Breaker for Remote Service Calls](https://www.fastprep.io/low-level-design/circuit-breaker-for-remote-service-calls)|[![Practice][p]](https://www.fastprep.io/low-level-design/circuit-breaker-for-remote-service-calls)|🔥 Dec 23, 2026|
 |**Kotak Mahindra Bank / Zomato / Eternal / Salesforce / Deloitte**|[Design a Food Delivery Order Domain](https://www.fastprep.io/low-level-design/food-delivery-order-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/food-delivery-order-domain)|🔥 Dec 19, 2026|
 |**Okta / Deloitte**|[Design a Persistent Chronological Social Feed](https://www.fastprep.io/low-level-design/persistent-social-news-feed-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/persistent-social-news-feed-domain)|🔥 Dec 19, 2026|
@@ -47,7 +48,6 @@
 |**Arista Networks**|[Design a Timing-Wheel Timer](https://www.fastprep.io/low-level-design/timing-wheel-timer)|[![Practice][p]](https://www.fastprep.io/low-level-design/timing-wheel-timer)|🆕 Nov 27, 2026|
 |**Amazon**|[Design an Extensible Return Resolution System](https://www.fastprep.io/low-level-design/extensible-return-resolution-system)|[![Practice][p]](https://www.fastprep.io/low-level-design/extensible-return-resolution-system)|🆕 Nov 25, 2026|
 |**Bloomberg LP / Adobe / Citadel / Amazon Web Services**|[Refactor a Cache for Pluggable Eviction Policies](https://www.fastprep.io/low-level-design/extensible-cache-eviction-policies)|[![Practice][p]](https://www.fastprep.io/low-level-design/extensible-cache-eviction-policies)|🆕 Nov 24, 2026|
-|**Amazon / Groww**|[Design and Implement a Shopping Cart Price Calculator](https://www.fastprep.io/low-level-design/shopping-cart-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/shopping-cart-domain)|🆕 Nov 22, 2026|
 |**Amazon / Salesforce**|[Design Music Search, Playlists, and Playback](https://www.fastprep.io/low-level-design/amazon-music-search-and-playback)|[![Practice][p]](https://www.fastprep.io/low-level-design/amazon-music-search-and-playback)|🆕 Nov 20, 2026|
 |**Capital One**|[Design and Implement a Simple Web Chat](https://www.fastprep.io/low-level-design/simple-web-chat-object-model)|[![Practice][p]](https://www.fastprep.io/low-level-design/simple-web-chat-object-model)|🆕 Nov 20, 2026|
 |**Amazon**|[Design a TTL-Aware LRU Cache](https://www.fastprep.io/low-level-design/ttl-aware-lru-cache-library)|[![Practice][p]](https://www.fastprep.io/low-level-design/ttl-aware-lru-cache-library)|🆕 Nov 19, 2026|

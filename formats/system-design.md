@@ -2,12 +2,13 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**820 questions**
+**821 questions**
 
 [p]: ../assets/practice-button.svg
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
+|**Amazon**|[Design a Payment Backend for Smart Vending Machines](https://www.fastprep.io/system-design/vending-machine-payment-backend)|[![Practice][p]](https://www.fastprep.io/system-design/vending-machine-payment-backend)|🔥 Dec 25, 2026|
 |**Nuro / Motive**|[Design a Vehicle Sensor and Obstacle Data Platform](https://www.fastprep.io/system-design/vehicle-sensor-geospatial-data-platform)|[![Practice][p]](https://www.fastprep.io/system-design/vehicle-sensor-geospatial-data-platform)|🔥 Dec 24, 2026|
 |**Verkada**|[Door Access Control System](https://www.fastprep.io/system-design/door-access-control-system)|[![Practice][p]](https://www.fastprep.io/system-design/door-access-control-system)|🔥 Dec 24, 2026|
 |**Agoda**|[Design a Supplier Booking-Pull Platform](https://www.fastprep.io/system-design/supplier-booking-pull-platform)|[![Practice][p]](https://www.fastprep.io/system-design/supplier-booking-pull-platform)|🔥 Dec 23, 2026|
