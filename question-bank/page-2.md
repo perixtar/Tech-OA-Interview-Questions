@@ -9,6 +9,8 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Goldman Sachs**|[Subset Sum to Target](https://www.fastprep.io/problems/goldman-sachs-subset-sum-target)|Coding|[![Practice][p]](https://www.fastprep.io/problems/goldman-sachs-subset-sum-target)|Sep 26, 2026|
+|**Mygate**|[Maximum Subarray Sum](https://www.fastprep.io/problems/mygate-maximum-subarray-sum)|Coding|[![Practice][p]](https://www.fastprep.io/problems/mygate-maximum-subarray-sum)|Sep 26, 2026|
 |**Mygate**|[Remove Invalid Parentheses](https://www.fastprep.io/problems/mygate-remove-invalid-parentheses)|Coding|[![Practice][p]](https://www.fastprep.io/problems/mygate-remove-invalid-parentheses)|Sep 26, 2026|
 |**Mygate**|[Reverse a Linked List](https://www.fastprep.io/problems/mygate-reverse-linked-list)|Coding|[![Practice][p]](https://www.fastprep.io/problems/mygate-reverse-linked-list)|Sep 26, 2026|
 |**Mygate**|[Employees Earning More Than Their Manager](https://www.fastprep.io/problems/mygate-employees-over-manager)|SQL|[![Practice][p]](https://www.fastprep.io/problems/mygate-employees-over-manager)|Sep 26, 2026|
@@ -1735,6 +1737,4 @@
 |**WhatNot**|[Validate Rows and Columns](https://www.fastprep.io/problems/whatnot-validate-row-column-grid)|Coding|[![Practice][p]](https://www.fastprep.io/problems/whatnot-validate-row-column-grid)|Mar 01, 2026|
 |**Google**|[All Long Subsequences Are Dictionary Words](https://www.fastprep.io/problems/google-all-long-subsequences-are-words)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-all-long-subsequences-are-words)|Feb 28, 2026|
 |**Google**|[Frequency-Weighted Next-Word Sampling](https://www.fastprep.io/problems/google-frequency-weighted-next-word-sampling)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-frequency-weighted-next-word-sampling)|Feb 28, 2026|
-|**Google**|[Select First or Last K Stream Words](https://www.fastprep.io/problems/google-select-first-or-last-k-stream-words)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-select-first-or-last-k-stream-words)|Feb 28, 2026|
-|**Google**|[Weighted Next-Word Prediction From Training Sequences](https://www.fastprep.io/problems/google-weighted-next-word-prediction)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-weighted-next-word-prediction)|Feb 28, 2026|
 <a id="bottom"></a>
