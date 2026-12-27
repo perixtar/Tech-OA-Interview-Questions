@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**823 questions**
+**824 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -12,6 +12,8 @@
 |**Amazon / Oracle / JP Morgan Chase / HubSpot**|[Design a Netflix-Style Streaming Platform](https://www.fastprep.io/system-design/netflix-streaming-platform)|[![Practice][p]](https://www.fastprep.io/system-design/netflix-streaming-platform)|🔥 Dec 26, 2026|
 |**Postman / HubSpot**|[Design a Multi-Provider Weather Forecast Service](https://www.fastprep.io/system-design/multi-provider-weather-forecast-service)|[![Practice][p]](https://www.fastprep.io/system-design/multi-provider-weather-forecast-service)|🔥 Dec 26, 2026|
 |**Google**|[Design a Validation Service Backed by a Third Party](https://www.fastprep.io/system-design/third-party-validation-service)|[![Practice][p]](https://www.fastprep.io/system-design/third-party-validation-service)|🔥 Dec 26, 2026|
+|**Tesla / CARD91**|[Design a Content Delivery Network](https://www.fastprep.io/system-design/content-delivery-network)|[![Practice][p]](https://www.fastprep.io/system-design/content-delivery-network)|🔥 Dec 26, 2026|
+|**CARD91**|[Design a Healthcare Records Database](https://www.fastprep.io/system-design/healthcare-records-database)|[![Practice][p]](https://www.fastprep.io/system-design/healthcare-records-database)|🔥 Dec 26, 2026|
 |**Amazon**|[Design a Payment Backend for Smart Vending Machines](https://www.fastprep.io/system-design/vending-machine-payment-backend)|[![Practice][p]](https://www.fastprep.io/system-design/vending-machine-payment-backend)|🔥 Dec 25, 2026|
 |**Harvey / Nike, Inc. / GEP / Microsoft / Hallmark Global Technologies / Netsmart / OneSpan**|[Grounded Document-Vault Question Answering](https://www.fastprep.io/system-design/grounded-document-vault-question-answering)|[![Practice][p]](https://www.fastprep.io/system-design/grounded-document-vault-question-answering)|🔥 Dec 25, 2026|
 |**Nuro / Motive**|[Design a Vehicle Sensor and Obstacle Data Platform](https://www.fastprep.io/system-design/vehicle-sensor-geospatial-data-platform)|[![Practice][p]](https://www.fastprep.io/system-design/vehicle-sensor-geospatial-data-platform)|🔥 Dec 24, 2026|
@@ -176,7 +178,6 @@
 |**Coinbase**|[Design a Crypto Asset Explore Page](https://www.fastprep.io/system-design/crypto-asset-explore-page)|[![Practice][p]](https://www.fastprep.io/system-design/crypto-asset-explore-page)|Nov 11, 2026|
 |**Atlassian**|[Design Enterprise Search with AI-Generated Answers](https://www.fastprep.io/system-design/enterprise-search-with-ai-answers)|[![Practice][p]](https://www.fastprep.io/system-design/enterprise-search-with-ai-answers)|Nov 11, 2026|
 |**Amazon / Druva**|[Design Device Backup and Restore](https://www.fastprep.io/system-design/device-backup-and-restore)|[![Practice][p]](https://www.fastprep.io/system-design/device-backup-and-restore)|Nov 11, 2026|
-|**Tesla**|[Design a Content Delivery Network](https://www.fastprep.io/system-design/content-delivery-network)|[![Practice][p]](https://www.fastprep.io/system-design/content-delivery-network)|Nov 11, 2026|
 |**LinkedIn / Confluent / Shield AI / Snap Inc. / OpenAI / Datadog**|[CI/CD Pipeline Orchestration System](https://www.fastprep.io/system-design/ci-cd-pipeline-orchestration-system)|[![Practice][p]](https://www.fastprep.io/system-design/ci-cd-pipeline-orchestration-system)|Nov 10, 2026|
 |**Amazon**|[Design a Bootloader That Safely Updates Device Firmware](https://www.fastprep.io/system-design/bootloader-firmware-application-update)|[![Practice][p]](https://www.fastprep.io/system-design/bootloader-firmware-application-update)|Nov 10, 2026|
 |**Harvey**|[Design Bulk Document Question Answering into a Results Table](https://www.fastprep.io/system-design/bulk-document-question-answer-table)|[![Practice][p]](https://www.fastprep.io/system-design/bulk-document-question-answer-table)|Nov 10, 2026|

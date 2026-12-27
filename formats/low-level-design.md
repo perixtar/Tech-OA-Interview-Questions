@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**271 questions**
+**272 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -10,6 +10,7 @@
 | :-- | :-- | :-: | :-- |
 |**The D.E. Shaw Group / Uber / Infosys / Google**|[Design and Implement a Parking Lot](https://www.fastprep.io/low-level-design/uber-parking-lot-design-and-code)|[![Practice][p]](https://www.fastprep.io/low-level-design/uber-parking-lot-design-and-code)|🔥 Dec 26, 2026|
 |**GoodScore / amo / MongoDB**|[Design and Implement a Thread-Safe In-Memory Task Queue](https://www.fastprep.io/low-level-design/thread-safe-in-memory-task-queue)|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-in-memory-task-queue)|🔥 Dec 26, 2026|
+|**CARD91**|[Design a Transactional Order Service with Spring and Hibernate](https://www.fastprep.io/low-level-design/transactional-order-service-spring-hibernate)|[![Practice][p]](https://www.fastprep.io/low-level-design/transactional-order-service-spring-hibernate)|🔥 Dec 26, 2026|
 |**Amazon / Groww**|[Design and Implement a Shopping Cart Price Calculator](https://www.fastprep.io/low-level-design/shopping-cart-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/shopping-cart-domain)|🔥 Dec 25, 2026|
 |**Netsmart**|[Design a Circuit Breaker for Remote Service Calls](https://www.fastprep.io/low-level-design/circuit-breaker-for-remote-service-calls)|[![Practice][p]](https://www.fastprep.io/low-level-design/circuit-breaker-for-remote-service-calls)|🔥 Dec 23, 2026|
 |**Kotak Mahindra Bank / Zomato / Eternal / Salesforce / Deloitte**|[Design a Food Delivery Order Domain](https://www.fastprep.io/low-level-design/food-delivery-order-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/food-delivery-order-domain)|🔥 Dec 19, 2026|

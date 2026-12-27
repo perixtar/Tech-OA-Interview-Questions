@@ -9,6 +9,8 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Goldman Sachs**|[Longest Palindromic Subsequence](https://www.fastprep.io/problems/goldman-sachs-longest-palindromic-subsequence)|Coding|[![Practice][p]](https://www.fastprep.io/problems/goldman-sachs-longest-palindromic-subsequence)|Sep 26, 2026|
+|**Goldman Sachs**|[Meeting Rooms](https://www.fastprep.io/problems/goldman-sachs-meeting-rooms)|Coding|[![Practice][p]](https://www.fastprep.io/problems/goldman-sachs-meeting-rooms)|Sep 26, 2026|
 |**Goldman Sachs**|[Merge Overlapping Intervals](https://www.fastprep.io/problems/goldman-sachs-merge-overlapping-intervals)|Coding|[![Practice][p]](https://www.fastprep.io/problems/goldman-sachs-merge-overlapping-intervals)|Sep 26, 2026|
 |**Goldman Sachs**|[Subset Sum to Target](https://www.fastprep.io/problems/goldman-sachs-subset-sum-target)|Coding|[![Practice][p]](https://www.fastprep.io/problems/goldman-sachs-subset-sum-target)|Sep 26, 2026|
 |**Mygate**|[Maximum Subarray Sum](https://www.fastprep.io/problems/mygate-maximum-subarray-sum)|Coding|[![Practice][p]](https://www.fastprep.io/problems/mygate-maximum-subarray-sum)|Sep 26, 2026|
@@ -1735,6 +1737,4 @@
 |**Salesforce**|[Count Palindromic Concatenation Pairs](https://www.fastprep.io/problems/salesforce-count-palindromic-concatenation-pairs)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-count-palindromic-concatenation-pairs)|Mar 02, 2026|
 |**Intuit**|[Largest File in a Long Listing](https://www.fastprep.io/problems/intuit-largest-file-from-listing)|Coding|[![Practice][p]](https://www.fastprep.io/problems/intuit-largest-file-from-listing)|Mar 02, 2026|
 |**Salesforce**|[Implement the Observer Pattern, Then Move It to Kafka](https://www.fastprep.io/low-level-design/observer-pattern-with-kafka-follow-up)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/observer-pattern-with-kafka-follow-up)|Mar 02, 2026|
-|**WhatNot**|[Validate Rows and Columns](https://www.fastprep.io/problems/whatnot-validate-row-column-grid)|Coding|[![Practice][p]](https://www.fastprep.io/problems/whatnot-validate-row-column-grid)|Mar 01, 2026|
-|**Google**|[All Long Subsequences Are Dictionary Words](https://www.fastprep.io/problems/google-all-long-subsequences-are-words)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-all-long-subsequences-are-words)|Feb 28, 2026|
 <a id="bottom"></a>
