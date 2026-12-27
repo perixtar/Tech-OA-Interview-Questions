@@ -9,6 +9,7 @@
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
 |**The D.E. Shaw Group / Uber / Infosys / Google**|[Design and Implement a Parking Lot](https://www.fastprep.io/low-level-design/uber-parking-lot-design-and-code)|[![Practice][p]](https://www.fastprep.io/low-level-design/uber-parking-lot-design-and-code)|🔥 Dec 26, 2026|
+|**GoodScore / amo / MongoDB**|[Design and Implement a Thread-Safe In-Memory Task Queue](https://www.fastprep.io/low-level-design/thread-safe-in-memory-task-queue)|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-in-memory-task-queue)|🔥 Dec 26, 2026|
 |**Amazon / Groww**|[Design and Implement a Shopping Cart Price Calculator](https://www.fastprep.io/low-level-design/shopping-cart-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/shopping-cart-domain)|🔥 Dec 25, 2026|
 |**Netsmart**|[Design a Circuit Breaker for Remote Service Calls](https://www.fastprep.io/low-level-design/circuit-breaker-for-remote-service-calls)|[![Practice][p]](https://www.fastprep.io/low-level-design/circuit-breaker-for-remote-service-calls)|🔥 Dec 23, 2026|
 |**Kotak Mahindra Bank / Zomato / Eternal / Salesforce / Deloitte**|[Design a Food Delivery Order Domain](https://www.fastprep.io/low-level-design/food-delivery-order-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/food-delivery-order-domain)|🔥 Dec 19, 2026|
@@ -107,7 +108,6 @@
 |**Microsoft**|[Design and Implement an Attack-Path Graph Domain](https://www.fastprep.io/low-level-design/attack-path-graph-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/attack-path-graph-domain)|Oct 02, 2026|
 |**Uber**|[Design and Implement a Social News Feed Domain](https://www.fastprep.io/low-level-design/social-news-feed-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/social-news-feed-domain)|Oct 01, 2026|
 |**Google**|[Design and Implement a Concurrent Priority Task Scheduler](https://www.fastprep.io/low-level-design/concurrent-priority-timeout-task-scheduler)|[![Practice][p]](https://www.fastprep.io/low-level-design/concurrent-priority-timeout-task-scheduler)|Sep 30, 2026|
-|**GoodScore / amo**|[Design and Implement a Thread-Safe In-Memory Task Queue](https://www.fastprep.io/low-level-design/thread-safe-in-memory-task-queue)|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-in-memory-task-queue)|Sep 30, 2026|
 |**Urban Company**|[Design and Implement Partner Slot Routing](https://www.fastprep.io/low-level-design/partner-customer-slot-routing-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/partner-customer-slot-routing-domain)|Sep 30, 2026|
 |**amo / C3.ai / Adobe / Bloomberg LP**|[Design a Concurrent Multi-Producer Multi-Consumer Queue](https://www.fastprep.io/low-level-design/concurrent-mpmc-queue-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/concurrent-mpmc-queue-domain)|Sep 30, 2026|
 |**Navi**|[Design and Implement a Shared Expense Tracker](https://www.fastprep.io/low-level-design/shared-expense-tracker-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/shared-expense-tracker-domain)|Sep 30, 2026|
