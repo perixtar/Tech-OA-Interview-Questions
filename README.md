@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (824)](formats/system-design.md) · [Low-level design (274)](formats/low-level-design.md) · [AI coding (249)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (826)](formats/system-design.md) · [Low-level design (274)](formats/low-level-design.md) · [AI coding (249)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -58,6 +58,8 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**GreyOrange**|[GreyOrange: Design Ride-Hailing Dispatch and Trip Lifecycle](https://www.fastprep.io/system-design/greyorange-regional-ride-hailing-dispatch-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/greyorange-regional-ride-hailing-dispatch-system)|🔥 Dec 21, 2026|
 |**Fluxon**|[Design a Bug Bounty Platform](https://www.fastprep.io/system-design/bug-bounty-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/bug-bounty-platform)|🔥 Dec 20, 2026|
 |**OpenAI / Baseten / Amazon / JP Morgan Chase / Workday / Apple / Plaid**|[Design a Stateless Generative AI Chat Service](https://www.fastprep.io/system-design/stateless-generative-ai-chat-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/stateless-generative-ai-chat-service)|🔥 Dec 20, 2026|
+|**Snorkel AI**|[Design an Agentic Pipeline That Turns Research Papers into a Question Dataset](https://www.fastprep.io/system-design/research-paper-evaluation-dataset-pipeline)|System design|[![Practice][p]](https://www.fastprep.io/system-design/research-paper-evaluation-dataset-pipeline)|🔥 Dec 20, 2026|
+|**BNSF Railway**|[Design an Outbound Request Forwarding Service](https://www.fastprep.io/system-design/outbound-request-forwarding-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/outbound-request-forwarding-service)|🔥 Dec 20, 2026|
 |**Teradata**|[Design an Organization Knowledge Assistant with Tool Use](https://www.fastprep.io/system-design/organization-knowledge-rag-with-tools)|System design|[![Practice][p]](https://www.fastprep.io/system-design/organization-knowledge-rag-with-tools)|🔥 Dec 19, 2026|
 |**Amazon / Salesforce**|[Design a Distributed Recurring Workflow Scheduler](https://www.fastprep.io/system-design/distributed-recurring-workflow-scheduler)|System design|[![Practice][p]](https://www.fastprep.io/system-design/distributed-recurring-workflow-scheduler)|🔥 Dec 19, 2026|
 |**Kotak Mahindra Bank / Zomato / Eternal / Salesforce / Deloitte**|[Design a Food Delivery Order Domain](https://www.fastprep.io/low-level-design/food-delivery-order-domain)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/food-delivery-order-domain)|🔥 Dec 19, 2026|
@@ -1679,6 +1681,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Lambda**|[Multi-Tenant GPU Cluster Scheduler](https://www.fastprep.io/system-design/multi-tenant-gpu-scheduler)|System design|[![Practice][p]](https://www.fastprep.io/system-design/multi-tenant-gpu-scheduler)|Sep 26, 2026|
 |**Supabase**|[Real-Time Database Change Broadcast](https://www.fastprep.io/system-design/realtime-database-change-broadcast)|System design|[![Practice][p]](https://www.fastprep.io/system-design/realtime-database-change-broadcast)|Sep 26, 2026|
 |**Modal**|[Warm GPU Container Pool](https://www.fastprep.io/system-design/warm-gpu-container-pool)|System design|[![Practice][p]](https://www.fastprep.io/system-design/warm-gpu-container-pool)|Sep 26, 2026|
-|**Rippling**|[Costliest Chocolate](https://www.fastprep.io/problems/rippling-costliest-chocolate)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rippling-costliest-chocolate)|Sep 26, 2026|
-|**Rippling**|[Consistent Logs](https://www.fastprep.io/problems/rippling-consistent-logs)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rippling-consistent-logs)|Sep 26, 2026|
 <a id="bottom"></a>

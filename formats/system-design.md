@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**824 questions**
+**826 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -26,6 +26,8 @@
 |**GreyOrange**|[GreyOrange: Design Ride-Hailing Dispatch and Trip Lifecycle](https://www.fastprep.io/system-design/greyorange-regional-ride-hailing-dispatch-system)|[![Practice][p]](https://www.fastprep.io/system-design/greyorange-regional-ride-hailing-dispatch-system)|🔥 Dec 21, 2026|
 |**Fluxon**|[Design a Bug Bounty Platform](https://www.fastprep.io/system-design/bug-bounty-platform)|[![Practice][p]](https://www.fastprep.io/system-design/bug-bounty-platform)|🔥 Dec 20, 2026|
 |**OpenAI / Baseten / Amazon / JP Morgan Chase / Workday / Apple / Plaid**|[Design a Stateless Generative AI Chat Service](https://www.fastprep.io/system-design/stateless-generative-ai-chat-service)|[![Practice][p]](https://www.fastprep.io/system-design/stateless-generative-ai-chat-service)|🔥 Dec 20, 2026|
+|**Snorkel AI**|[Design an Agentic Pipeline That Turns Research Papers into a Question Dataset](https://www.fastprep.io/system-design/research-paper-evaluation-dataset-pipeline)|[![Practice][p]](https://www.fastprep.io/system-design/research-paper-evaluation-dataset-pipeline)|🔥 Dec 20, 2026|
+|**BNSF Railway**|[Design an Outbound Request Forwarding Service](https://www.fastprep.io/system-design/outbound-request-forwarding-service)|[![Practice][p]](https://www.fastprep.io/system-design/outbound-request-forwarding-service)|🔥 Dec 20, 2026|
 |**Teradata**|[Design an Organization Knowledge Assistant with Tool Use](https://www.fastprep.io/system-design/organization-knowledge-rag-with-tools)|[![Practice][p]](https://www.fastprep.io/system-design/organization-knowledge-rag-with-tools)|🔥 Dec 19, 2026|
 |**Amazon / Salesforce**|[Design a Distributed Recurring Workflow Scheduler](https://www.fastprep.io/system-design/distributed-recurring-workflow-scheduler)|[![Practice][p]](https://www.fastprep.io/system-design/distributed-recurring-workflow-scheduler)|🔥 Dec 19, 2026|
 |**Zomato / Eternal / Amazon / Tekion / Motive / Capgemini / Booking.com / Deloitte / Meta**|[Design an Online Ordering Platform](https://www.fastprep.io/system-design/online-ordering-platform)|[![Practice][p]](https://www.fastprep.io/system-design/online-ordering-platform)|🔥 Dec 19, 2026|
