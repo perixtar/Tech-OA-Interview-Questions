@@ -9,6 +9,9 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**LangChain**|[LLM Observability and Alerting Platform](https://www.fastprep.io/system-design/llm-observability-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/llm-observability-platform)|Sep 26, 2026|
+|**Lambda**|[Multi-Tenant GPU Cluster Scheduler](https://www.fastprep.io/system-design/multi-tenant-gpu-scheduler)|System design|[![Practice][p]](https://www.fastprep.io/system-design/multi-tenant-gpu-scheduler)|Sep 26, 2026|
+|**Supabase**|[Real-Time Database Change Broadcast](https://www.fastprep.io/system-design/realtime-database-change-broadcast)|System design|[![Practice][p]](https://www.fastprep.io/system-design/realtime-database-change-broadcast)|Sep 26, 2026|
 |**Modal**|[Warm GPU Container Pool](https://www.fastprep.io/system-design/warm-gpu-container-pool)|System design|[![Practice][p]](https://www.fastprep.io/system-design/warm-gpu-container-pool)|Sep 26, 2026|
 |**Rippling**|[Costliest Chocolate](https://www.fastprep.io/problems/rippling-costliest-chocolate)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rippling-costliest-chocolate)|Sep 26, 2026|
 |**Rippling**|[Consistent Logs](https://www.fastprep.io/problems/rippling-consistent-logs)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rippling-consistent-logs)|Sep 26, 2026|
@@ -1735,7 +1738,4 @@
 |**OpenAI**|[Minimum Dining Table Rotations](https://www.fastprep.io/problems/openai-minimum-dining-table-rotations)|Coding|[![Practice][p]](https://www.fastprep.io/problems/openai-minimum-dining-table-rotations)|Mar 09, 2026|
 |**Salesforce**|[Design a Single-Product Flash Sale System](https://www.fastprep.io/system-design/single-product-flash-sale)|System design|[![Practice][p]](https://www.fastprep.io/system-design/single-product-flash-sale)|Mar 09, 2026|
 |**Notion**|[Text Document History](https://www.fastprep.io/problems/notion-text-document-history)|Coding|[![Practice][p]](https://www.fastprep.io/problems/notion-text-document-history)|Mar 08, 2026|
-|**WhatNot**|[Design a Livestream Ranking Serving API](https://www.fastprep.io/system-design/livestream-ranking-serving-api)|System design|[![Practice][p]](https://www.fastprep.io/system-design/livestream-ranking-serving-api)|Mar 07, 2026|
-|**Bloomberg LP**|[Two City Scheduling with an Odd Candidate Count](https://www.fastprep.io/problems/bloomberg-two-city-scheduling)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-two-city-scheduling)|Mar 05, 2026|
-|**Ramp**|[In-Memory Database with TTL and Historical Lookup](https://www.fastprep.io/problems/ramp-in-memory-database-historical-lookup)|Coding|[![Practice][p]](https://www.fastprep.io/problems/ramp-in-memory-database-historical-lookup)|Mar 04, 2026|
 <a id="bottom"></a>

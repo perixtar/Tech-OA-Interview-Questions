@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**827 questions**
+**829 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -21,12 +21,14 @@
 |**Verkada**|[Door Access Control System](https://www.fastprep.io/system-design/door-access-control-system)|[![Practice][p]](https://www.fastprep.io/system-design/door-access-control-system)|🔥 Dec 24, 2026|
 |**Agoda**|[Design a Supplier Booking-Pull Platform](https://www.fastprep.io/system-design/supplier-booking-pull-platform)|[![Practice][p]](https://www.fastprep.io/system-design/supplier-booking-pull-platform)|🔥 Dec 23, 2026|
 |**Pinterest / Slack / Motive / Affirm / Patreon / Amazon**|[Design a Typeahead Suggestion Service](https://www.fastprep.io/system-design/typeahead-suggestion-service)|[![Practice][p]](https://www.fastprep.io/system-design/typeahead-suggestion-service)|🔥 Dec 23, 2026|
+|**Amazon**|[Design a Popular Products List for a Home Page](https://www.fastprep.io/system-design/home-page-popular-products)|[![Practice][p]](https://www.fastprep.io/system-design/home-page-popular-products)|🔥 Dec 23, 2026|
 |**OpenAI / The D.E. Shaw Group / Zoox / Salesforce / Kotak Mahindra Bank / Mercor / Paytm / Patreon / PayPay**|[Design an Online Payment Processing System](https://www.fastprep.io/system-design/online-payment-processing-system)|[![Practice][p]](https://www.fastprep.io/system-design/online-payment-processing-system)|🔥 Dec 22, 2026|
 |**LinkedIn**|[LinkedIn: Malicious IP Traffic Filtering Platform](https://www.fastprep.io/system-design/linkedin-malicious-ip-traffic-filtering-platform)|[![Practice][p]](https://www.fastprep.io/system-design/linkedin-malicious-ip-traffic-filtering-platform)|🔥 Dec 22, 2026|
 |**Postman / Anduril / DigitalOcean / Oracle / Adobe / Uber Freight / Grab / Goldman Sachs / Salesforce / Vercel / Sentry / Motive / Deloitte / ZipRecruiter / DoorDash / Expedia / Bloomberg LP / CHECK24 / eBay / Microsoft / Visa / Amazon**|[Design a URL Shortening Service](https://www.fastprep.io/system-design/url-shortening-service)|[![Practice][p]](https://www.fastprep.io/system-design/url-shortening-service)|🔥 Dec 22, 2026|
 |**Roblox**|[Design Request Tracing for Internal Services](https://www.fastprep.io/system-design/internal-service-request-tracing)|[![Practice][p]](https://www.fastprep.io/system-design/internal-service-request-tracing)|🔥 Dec 22, 2026|
 |**Careem / Cohesity / NVIDIA / LinkedIn / WisdomAI / Oracle**|[Design a Highly Available Distributed Key-Value Store](https://www.fastprep.io/system-design/highly-available-distributed-key-value-store)|[![Practice][p]](https://www.fastprep.io/system-design/highly-available-distributed-key-value-store)|🔥 Dec 21, 2026|
 |**GreyOrange**|[GreyOrange: Design Ride-Hailing Dispatch and Trip Lifecycle](https://www.fastprep.io/system-design/greyorange-regional-ride-hailing-dispatch-system)|[![Practice][p]](https://www.fastprep.io/system-design/greyorange-regional-ride-hailing-dispatch-system)|🔥 Dec 21, 2026|
+|**CoreWeave**|[Diagnose a Slowdown After an Inference Engine Upgrade](https://www.fastprep.io/system-design/inference-engine-upgrade-slowdown-diagnosis)|[![Practice][p]](https://www.fastprep.io/system-design/inference-engine-upgrade-slowdown-diagnosis)|🔥 Dec 21, 2026|
 |**Fluxon**|[Design a Bug Bounty Platform](https://www.fastprep.io/system-design/bug-bounty-platform)|[![Practice][p]](https://www.fastprep.io/system-design/bug-bounty-platform)|🔥 Dec 20, 2026|
 |**OpenAI / Baseten / Amazon / JP Morgan Chase / Workday / Apple / Plaid**|[Design a Stateless Generative AI Chat Service](https://www.fastprep.io/system-design/stateless-generative-ai-chat-service)|[![Practice][p]](https://www.fastprep.io/system-design/stateless-generative-ai-chat-service)|🔥 Dec 20, 2026|
 |**Snorkel AI**|[Design an Agentic Pipeline That Turns Research Papers into a Question Dataset](https://www.fastprep.io/system-design/research-paper-evaluation-dataset-pipeline)|[![Practice][p]](https://www.fastprep.io/system-design/research-paper-evaluation-dataset-pipeline)|🔥 Dec 20, 2026|

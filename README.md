@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (827)](formats/system-design.md) · [Low-level design (274)](formats/low-level-design.md) · [AI coding (249)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (829)](formats/system-design.md) · [Low-level design (274)](formats/low-level-design.md) · [AI coding (249)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -54,6 +54,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Netsmart**|[Design a Circuit Breaker for Remote Service Calls](https://www.fastprep.io/low-level-design/circuit-breaker-for-remote-service-calls)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/circuit-breaker-for-remote-service-calls)|🔥 Dec 23, 2026|
 |**Amazon / Netflix**|[Design a Smallest-Fit Parking Lot with EV Charging](https://www.fastprep.io/low-level-design/smallest-fit-parking-lot-with-ev-charging)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/smallest-fit-parking-lot-with-ev-charging)|🔥 Dec 23, 2026|
 |**Pinterest / Slack / Motive / Affirm / Patreon / Amazon**|[Design a Typeahead Suggestion Service](https://www.fastprep.io/system-design/typeahead-suggestion-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/typeahead-suggestion-service)|🔥 Dec 23, 2026|
+|**Amazon**|[Design a Popular Products List for a Home Page](https://www.fastprep.io/system-design/home-page-popular-products)|System design|[![Practice][p]](https://www.fastprep.io/system-design/home-page-popular-products)|🔥 Dec 23, 2026|
 |**OpenAI / The D.E. Shaw Group / Zoox / Salesforce / Kotak Mahindra Bank / Mercor / Paytm / Patreon / PayPay**|[Design an Online Payment Processing System](https://www.fastprep.io/system-design/online-payment-processing-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/online-payment-processing-system)|🔥 Dec 22, 2026|
 |**LinkedIn**|[LinkedIn: Malicious IP Traffic Filtering Platform](https://www.fastprep.io/system-design/linkedin-malicious-ip-traffic-filtering-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/linkedin-malicious-ip-traffic-filtering-platform)|🔥 Dec 22, 2026|
 |**Amazon / Amazon Web Services**|[Design File-System Search with Symlink Safety](https://www.fastprep.io/low-level-design/filesystem-search-with-symlink-safety)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/filesystem-search-with-symlink-safety)|🔥 Dec 22, 2026|
@@ -64,6 +65,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**GreyOrange**|[GreyOrange: Design Ride-Hailing Dispatch and Trip Lifecycle](https://www.fastprep.io/system-design/greyorange-regional-ride-hailing-dispatch-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/greyorange-regional-ride-hailing-dispatch-system)|🔥 Dec 21, 2026|
 |**DoorDash**|[Build a Refund Workflow DAG with Local HTTP Services](https://www.fastprep.io/project-coding/doordash-refund-dag-local-services)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/doordash-refund-dag-local-services)|🔥 Dec 21, 2026|
 |**Anduril / Siemens / Google**|[Design and Implement a Doubly Linked List](https://www.fastprep.io/low-level-design/doubly-linked-list-object-design)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/doubly-linked-list-object-design)|🔥 Dec 21, 2026|
+|**CoreWeave**|[Diagnose a Slowdown After an Inference Engine Upgrade](https://www.fastprep.io/system-design/inference-engine-upgrade-slowdown-diagnosis)|System design|[![Practice][p]](https://www.fastprep.io/system-design/inference-engine-upgrade-slowdown-diagnosis)|🔥 Dec 21, 2026|
 |**Fluxon**|[Design a Bug Bounty Platform](https://www.fastprep.io/system-design/bug-bounty-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/bug-bounty-platform)|🔥 Dec 20, 2026|
 |**OpenAI / Baseten / Amazon / JP Morgan Chase / Workday / Apple / Plaid**|[Design a Stateless Generative AI Chat Service](https://www.fastprep.io/system-design/stateless-generative-ai-chat-service)|System design|[![Practice][p]](https://www.fastprep.io/system-design/stateless-generative-ai-chat-service)|🔥 Dec 20, 2026|
 |**Snorkel AI**|[Design an Agentic Pipeline That Turns Research Papers into a Question Dataset](https://www.fastprep.io/system-design/research-paper-evaluation-dataset-pipeline)|System design|[![Practice][p]](https://www.fastprep.io/system-design/research-paper-evaluation-dataset-pipeline)|🔥 Dec 20, 2026|
@@ -1678,7 +1680,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Lambda**|[High-Throughput ML Object Store](https://www.fastprep.io/system-design/high-throughput-ml-object-store)|System design|[![Practice][p]](https://www.fastprep.io/system-design/high-throughput-ml-object-store)|Sep 26, 2026|
 |**Lambda / AMD**|[Kubernetes GPU Workload Control Plane](https://www.fastprep.io/system-design/kubernetes-gpu-control-plane)|System design|[![Practice][p]](https://www.fastprep.io/system-design/kubernetes-gpu-control-plane)|Sep 26, 2026|
 |**Modal**|[Large Model Artifact Cache](https://www.fastprep.io/system-design/model-artifact-cache)|System design|[![Practice][p]](https://www.fastprep.io/system-design/model-artifact-cache)|Sep 26, 2026|
-|**LangChain**|[LLM Observability and Alerting Platform](https://www.fastprep.io/system-design/llm-observability-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/llm-observability-platform)|Sep 26, 2026|
-|**Lambda**|[Multi-Tenant GPU Cluster Scheduler](https://www.fastprep.io/system-design/multi-tenant-gpu-scheduler)|System design|[![Practice][p]](https://www.fastprep.io/system-design/multi-tenant-gpu-scheduler)|Sep 26, 2026|
-|**Supabase**|[Real-Time Database Change Broadcast](https://www.fastprep.io/system-design/realtime-database-change-broadcast)|System design|[![Practice][p]](https://www.fastprep.io/system-design/realtime-database-change-broadcast)|Sep 26, 2026|
 <a id="bottom"></a>
