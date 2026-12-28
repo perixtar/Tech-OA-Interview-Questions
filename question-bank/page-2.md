@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Modal**|[Warm GPU Container Pool](https://www.fastprep.io/system-design/warm-gpu-container-pool)|System design|[![Practice][p]](https://www.fastprep.io/system-design/warm-gpu-container-pool)|Sep 26, 2026|
 |**Rippling**|[Costliest Chocolate](https://www.fastprep.io/problems/rippling-costliest-chocolate)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rippling-costliest-chocolate)|Sep 26, 2026|
 |**Rippling**|[Consistent Logs](https://www.fastprep.io/problems/rippling-consistent-logs)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rippling-consistent-logs)|Sep 26, 2026|
 |**LinkedIn / Airbyte / Zomato / Eternal**|[Design an Ads Bidding, Pacing, and Forecast Platform](https://www.fastprep.io/system-design/ads-bidding-pacing-forecast-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/ads-bidding-pacing-forecast-platform)|Sep 26, 2026|
