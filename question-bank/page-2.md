@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Lambda / AMD**|[Kubernetes GPU Workload Control Plane](https://www.fastprep.io/system-design/kubernetes-gpu-control-plane)|System design|[![Practice][p]](https://www.fastprep.io/system-design/kubernetes-gpu-control-plane)|Sep 26, 2026|
 |**Modal**|[Large Model Artifact Cache](https://www.fastprep.io/system-design/model-artifact-cache)|System design|[![Practice][p]](https://www.fastprep.io/system-design/model-artifact-cache)|Sep 26, 2026|
 |**LangChain**|[LLM Observability and Alerting Platform](https://www.fastprep.io/system-design/llm-observability-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/llm-observability-platform)|Sep 26, 2026|
 |**Lambda**|[Multi-Tenant GPU Cluster Scheduler](https://www.fastprep.io/system-design/multi-tenant-gpu-scheduler)|System design|[![Practice][p]](https://www.fastprep.io/system-design/multi-tenant-gpu-scheduler)|Sep 26, 2026|
@@ -1737,5 +1738,4 @@
 |**OpenAI**|[Cogwheel Rotation Directions](https://www.fastprep.io/problems/openai-cogwheel-rotation-directions)|Coding|[![Practice][p]](https://www.fastprep.io/problems/openai-cogwheel-rotation-directions)|Mar 09, 2026|
 |**OpenAI**|[Minimum Dining Table Rotations](https://www.fastprep.io/problems/openai-minimum-dining-table-rotations)|Coding|[![Practice][p]](https://www.fastprep.io/problems/openai-minimum-dining-table-rotations)|Mar 09, 2026|
 |**Salesforce**|[Design a Single-Product Flash Sale System](https://www.fastprep.io/system-design/single-product-flash-sale)|System design|[![Practice][p]](https://www.fastprep.io/system-design/single-product-flash-sale)|Mar 09, 2026|
-|**Notion**|[Text Document History](https://www.fastprep.io/problems/notion-text-document-history)|Coding|[![Practice][p]](https://www.fastprep.io/problems/notion-text-document-history)|Mar 08, 2026|
 <a id="bottom"></a>

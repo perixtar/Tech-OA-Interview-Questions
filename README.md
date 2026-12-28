@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (829)](formats/system-design.md) · [Low-level design (274)](formats/low-level-design.md) · [AI coding (249)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (830)](formats/system-design.md) · [Low-level design (274)](formats/low-level-design.md) · [AI coding (249)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -183,6 +183,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Adobe**|[Extensible File Processing Pipeline](https://www.fastprep.io/low-level-design/file-processing-pipeline-framework)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/file-processing-pipeline-framework)|🆕 Dec 03, 2026|
 |**Microsoft**|[Design an AI Copilot for Reviewing Student Code](https://www.fastprep.io/system-design/ai-code-review-copilot-for-teachers)|System design|[![Practice][p]](https://www.fastprep.io/system-design/ai-code-review-copilot-for-teachers)|🆕 Dec 03, 2026|
 |**Shopify**|[Design and Implement Movie Seat Reservations](https://www.fastprep.io/low-level-design/cinema-seat-reservations)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/cinema-seat-reservations)|🆕 Dec 03, 2026|
+|**Amazon**|[Design a Cart Page with Likes from Facebook Friends](https://www.fastprep.io/system-design/cart-page-facebook-friend-likes)|System design|[![Practice][p]](https://www.fastprep.io/system-design/cart-page-facebook-friend-likes)|🆕 Dec 03, 2026|
 |**Motive / Meta / Amazon**|[Design a Short-Video Sharing Platform](https://www.fastprep.io/system-design/short-video-sharing-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/short-video-sharing-platform)|🆕 Dec 02, 2026|
 |**DoorDash / Robinhood / Snowflake / Postman / Figma / LinkedIn / Airbnb / Nextdoor / Decagon / Amazon / Cursor / Temporal / Sumo Logic / Zip / HyperVerge / NVIDIA / Paytm / Cashfree Payments / Nuro / Microsoft**|[Design a Scheduled Job Execution System](https://www.fastprep.io/system-design/scheduled-job-execution-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/scheduled-job-execution-system)|🆕 Dec 02, 2026|
 |**Navan / Cashfree Payments**|[Design a Calendar Availability Scheduler](https://www.fastprep.io/low-level-design/calendar-availability-scheduler)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/calendar-availability-scheduler)|🆕 Dec 02, 2026|
@@ -1679,5 +1680,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Wayve / Waabi**|[Driving Log Ingestion and Query Platform](https://www.fastprep.io/system-design/driving-log-ingestion-query-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/driving-log-ingestion-query-platform)|Sep 26, 2026|
 |**Supabase**|[Global Edge Functions Platform](https://www.fastprep.io/system-design/global-edge-functions-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/global-edge-functions-platform)|Sep 26, 2026|
 |**Lambda**|[High-Throughput ML Object Store](https://www.fastprep.io/system-design/high-throughput-ml-object-store)|System design|[![Practice][p]](https://www.fastprep.io/system-design/high-throughput-ml-object-store)|Sep 26, 2026|
-|**Lambda / AMD**|[Kubernetes GPU Workload Control Plane](https://www.fastprep.io/system-design/kubernetes-gpu-control-plane)|System design|[![Practice][p]](https://www.fastprep.io/system-design/kubernetes-gpu-control-plane)|Sep 26, 2026|
 <a id="bottom"></a>

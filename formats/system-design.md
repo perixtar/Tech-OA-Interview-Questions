@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**829 questions**
+**830 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -108,6 +108,7 @@
 |**Pinterest / Apple**|[Design a Real-Time Category Leaderboard](https://www.fastprep.io/system-design/real-time-category-leaderboard)|[![Practice][p]](https://www.fastprep.io/system-design/real-time-category-leaderboard)|🆕 Dec 03, 2026|
 |**Latent**|[Design a Prior-Authorization Worklist and Digest](https://www.fastprep.io/system-design/prior-authorization-worklist-and-digest)|[![Practice][p]](https://www.fastprep.io/system-design/prior-authorization-worklist-and-digest)|🆕 Dec 03, 2026|
 |**Microsoft**|[Design an AI Copilot for Reviewing Student Code](https://www.fastprep.io/system-design/ai-code-review-copilot-for-teachers)|[![Practice][p]](https://www.fastprep.io/system-design/ai-code-review-copilot-for-teachers)|🆕 Dec 03, 2026|
+|**Amazon**|[Design a Cart Page with Likes from Facebook Friends](https://www.fastprep.io/system-design/cart-page-facebook-friend-likes)|[![Practice][p]](https://www.fastprep.io/system-design/cart-page-facebook-friend-likes)|🆕 Dec 03, 2026|
 |**Motive / Meta / Amazon**|[Design a Short-Video Sharing Platform](https://www.fastprep.io/system-design/short-video-sharing-platform)|[![Practice][p]](https://www.fastprep.io/system-design/short-video-sharing-platform)|🆕 Dec 02, 2026|
 |**DoorDash / Robinhood / Snowflake / Postman / Figma / LinkedIn / Airbnb / Nextdoor / Decagon / Amazon / Cursor / Temporal / Sumo Logic / Zip / HyperVerge / NVIDIA / Paytm / Cashfree Payments / Nuro / Microsoft**|[Design a Scheduled Job Execution System](https://www.fastprep.io/system-design/scheduled-job-execution-system)|[![Practice][p]](https://www.fastprep.io/system-design/scheduled-job-execution-system)|🆕 Dec 02, 2026|
 |**Mercor / Salesforce / Nuro / Rippling / Qualified Health AI / Solytics Partners**|[Design a Durable Work Orchestration Platform](https://www.fastprep.io/system-design/durable-work-orchestration-platform)|[![Practice][p]](https://www.fastprep.io/system-design/durable-work-orchestration-platform)|🆕 Dec 02, 2026|
