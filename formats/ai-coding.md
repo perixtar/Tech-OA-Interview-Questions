@@ -133,7 +133,7 @@
 |**Okta**|[Implement a Paginated GET API](https://www.fastprep.io/project-coding/okta-paginated-get-api)|[![Practice][p]](https://www.fastprep.io/project-coding/okta-paginated-get-api)|Sep 30, 2026|
 |**Stripe**|[Repair Redirected Request Body Replay](https://www.fastprep.io/project-coding/stripe-redirect-stream-replay)|[![Practice][p]](https://www.fastprep.io/project-coding/stripe-redirect-stream-replay)|Sep 29, 2026|
 |**AXQ Capital**|[Predict Citizen Income in a Notebook](https://www.fastprep.io/project-coding/axq-capital-citizen-income-notebook)|[![Practice][p]](https://www.fastprep.io/project-coding/axq-capital-citizen-income-notebook)|Sep 29, 2026|
-|**HackerRank**|[Tier-Aware Multi-Tenant Rate Limiter](https://www.fastprep.io/project-coding/tier-aware-multitenant-rate-limiter)|[![Practice][p]](https://www.fastprep.io/project-coding/tier-aware-multitenant-rate-limiter)|Sep 29, 2026|
+|**HackerRank**|[Build a Tier-Aware Rate Limiter](https://www.fastprep.io/project-coding/tier-aware-multitenant-rate-limiter)|[![Practice][p]](https://www.fastprep.io/project-coding/tier-aware-multitenant-rate-limiter)|Sep 29, 2026|
 |**Amazon**|[Repair Blog Post Creation](https://www.fastprep.io/project-coding/amazon-django-blog-post-creation)|[![Practice][p]](https://www.fastprep.io/project-coding/amazon-django-blog-post-creation)|Sep 28, 2026|
 |**Amazon**|[Repair Cruzo Car Reviews](https://www.fastprep.io/project-coding/amazon-cruzo-car-reviews)|[![Practice][p]](https://www.fastprep.io/project-coding/amazon-cruzo-car-reviews)|Sep 28, 2026|
 |**Odoo**|[Build FIFO Inventory Costing](https://www.fastprep.io/project-coding/fifo-inventory-costing-service)|[![Practice][p]](https://www.fastprep.io/project-coding/fifo-inventory-costing-service)|Sep 25, 2026|

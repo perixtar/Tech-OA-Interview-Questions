@@ -2,12 +2,13 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**830 questions**
+**831 questions**
 
 [p]: ../assets/practice-button.svg
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
+|**Publicis Sapient**|[Design an Online Store That Survives the Loss of a Region](https://www.fastprep.io/system-design/online-store-with-region-failover)|[![Practice][p]](https://www.fastprep.io/system-design/online-store-with-region-failover)|🔥 Dec 27, 2026|
 |**Zscaler / Amazon / Walmart / Stripe / ByteDance / Bloomberg LP / OpenAI / New Relic / Datadog / WhatNot / LinkedIn / Salesforce / MongoDB**|[Design a Global Service Metrics Monitoring and Alerting Platform](https://www.fastprep.io/system-design/global-service-metrics-monitoring-and-alerting)|[![Practice][p]](https://www.fastprep.io/system-design/global-service-metrics-monitoring-and-alerting)|🔥 Dec 26, 2026|
 |**Amazon / Oracle / JP Morgan Chase / HubSpot**|[Design a Netflix-Style Streaming Platform](https://www.fastprep.io/system-design/netflix-streaming-platform)|[![Practice][p]](https://www.fastprep.io/system-design/netflix-streaming-platform)|🔥 Dec 26, 2026|
 |**Postman / HubSpot**|[Design a Multi-Provider Weather Forecast Service](https://www.fastprep.io/system-design/multi-provider-weather-forecast-service)|[![Practice][p]](https://www.fastprep.io/system-design/multi-provider-weather-forecast-service)|🔥 Dec 26, 2026|
