@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Modal**|[Large Model Artifact Cache](https://www.fastprep.io/system-design/model-artifact-cache)|System design|[![Practice][p]](https://www.fastprep.io/system-design/model-artifact-cache)|Sep 26, 2026|
 |**LangChain**|[LLM Observability and Alerting Platform](https://www.fastprep.io/system-design/llm-observability-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/llm-observability-platform)|Sep 26, 2026|
 |**Lambda**|[Multi-Tenant GPU Cluster Scheduler](https://www.fastprep.io/system-design/multi-tenant-gpu-scheduler)|System design|[![Practice][p]](https://www.fastprep.io/system-design/multi-tenant-gpu-scheduler)|Sep 26, 2026|
 |**Supabase**|[Real-Time Database Change Broadcast](https://www.fastprep.io/system-design/realtime-database-change-broadcast)|System design|[![Practice][p]](https://www.fastprep.io/system-design/realtime-database-change-broadcast)|Sep 26, 2026|
@@ -104,7 +105,6 @@
 |**JP Morgan Chase**|[Same Substring Within Budget](https://www.fastprep.io/problems/jpmorgan-same-substring-within-budget)|Coding|[![Practice][p]](https://www.fastprep.io/problems/jpmorgan-same-substring-within-budget)|Sep 24, 2026|
 |**JP Morgan Chase**|[Minimum Digit Changes Between String Halves](https://www.fastprep.io/problems/jpmorgan-minimum-digit-anagram-changes)|Coding|[![Practice][p]](https://www.fastprep.io/problems/jpmorgan-minimum-digit-anagram-changes)|Sep 24, 2026|
 |**Intuit**|[Amend a Git Commit from Bash](https://www.fastprep.io/project-coding/intuit-amend-git-commit-history)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/intuit-amend-git-commit-history)|Sep 24, 2026|
-|**Amazon / The Trade Desk / Tekion / Navan**|[Design an In-Memory Publish-Subscribe Library](https://www.fastprep.io/low-level-design/in-memory-publish-subscribe-library)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/in-memory-publish-subscribe-library)|Sep 24, 2026|
 |**New Relic**|[Design Long-Running Trace Event Grouping](https://www.fastprep.io/system-design/distributed-trace-event-grouping)|System design|[![Practice][p]](https://www.fastprep.io/system-design/distributed-trace-event-grouping)|Sep 24, 2026|
 |**OpenAI**|[Design a Distributed Video Generation Platform](https://www.fastprep.io/system-design/distributed-video-generation-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/distributed-video-generation-platform)|Sep 24, 2026|
 |**Tesla**|[Design an Electric-Vehicle Charging Platform](https://www.fastprep.io/system-design/electric-vehicle-charging-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/electric-vehicle-charging-platform)|Sep 24, 2026|
