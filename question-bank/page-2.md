@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Supabase**|[Global Edge Functions Platform](https://www.fastprep.io/system-design/global-edge-functions-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/global-edge-functions-platform)|Sep 26, 2026|
 |**Lambda**|[High-Throughput ML Object Store](https://www.fastprep.io/system-design/high-throughput-ml-object-store)|System design|[![Practice][p]](https://www.fastprep.io/system-design/high-throughput-ml-object-store)|Sep 26, 2026|
 |**Lambda / AMD**|[Kubernetes GPU Workload Control Plane](https://www.fastprep.io/system-design/kubernetes-gpu-control-plane)|System design|[![Practice][p]](https://www.fastprep.io/system-design/kubernetes-gpu-control-plane)|Sep 26, 2026|
 |**Modal**|[Large Model Artifact Cache](https://www.fastprep.io/system-design/model-artifact-cache)|System design|[![Practice][p]](https://www.fastprep.io/system-design/model-artifact-cache)|Sep 26, 2026|
@@ -1737,5 +1738,4 @@
 |**Datadog**|[Filter Words by Stored Prefixes](https://www.fastprep.io/problems/datadog-prefix-filter)|Coding|[![Practice][p]](https://www.fastprep.io/problems/datadog-prefix-filter)|Mar 10, 2026|
 |**Hudson River Trading**|[Add Order Modify to a Trading Client and Server](https://www.fastprep.io/project-coding/hrt-trading-client-order-modify)|AI coding|[![Practice][p]](https://www.fastprep.io/project-coding/hrt-trading-client-order-modify)|Mar 10, 2026|
 |**OpenAI**|[Cogwheel Rotation Directions](https://www.fastprep.io/problems/openai-cogwheel-rotation-directions)|Coding|[![Practice][p]](https://www.fastprep.io/problems/openai-cogwheel-rotation-directions)|Mar 09, 2026|
-|**OpenAI**|[Minimum Dining Table Rotations](https://www.fastprep.io/problems/openai-minimum-dining-table-rotations)|Coding|[![Practice][p]](https://www.fastprep.io/problems/openai-minimum-dining-table-rotations)|Mar 09, 2026|
 <a id="bottom"></a>

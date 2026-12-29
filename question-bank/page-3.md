@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**OpenAI**|[Minimum Dining Table Rotations](https://www.fastprep.io/problems/openai-minimum-dining-table-rotations)|Coding|[![Practice][p]](https://www.fastprep.io/problems/openai-minimum-dining-table-rotations)|Mar 09, 2026|
 |**Salesforce**|[Design a Single-Product Flash Sale System](https://www.fastprep.io/system-design/single-product-flash-sale)|System design|[![Practice][p]](https://www.fastprep.io/system-design/single-product-flash-sale)|Mar 09, 2026|
 |**Notion**|[Text Document History](https://www.fastprep.io/problems/notion-text-document-history)|Coding|[![Practice][p]](https://www.fastprep.io/problems/notion-text-document-history)|Mar 08, 2026|
 |**WhatNot**|[Design a Livestream Ranking Serving API](https://www.fastprep.io/system-design/livestream-ranking-serving-api)|System design|[![Practice][p]](https://www.fastprep.io/system-design/livestream-ranking-serving-api)|Mar 07, 2026|
@@ -1839,5 +1840,4 @@
 |**Bloomberg LP**|[Count Teams Outscoring a Target Team](https://www.fastprep.io/problems/bloomberg-count-teams-outscoring-target)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-count-teams-outscoring-target)|Feb 22, 2023|
 |**Bloomberg LP**|[Number of Islands](https://www.fastprep.io/problems/bloomberg-number-of-islands)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-number-of-islands)|Feb 22, 2023|
 |**Marshall Wace**|[Maximum Separation of Two Frogs on Adjacent Blocks](https://www.fastprep.io/problems/marshall-wace-frog-separation)|Coding|[![Practice][p]](https://www.fastprep.io/problems/marshall-wace-frog-separation)|Feb 19, 2023|
-|**Marshall Wace**|[Count Soldiers with a Next-Rank Superior](https://www.fastprep.io/problems/marshall-wace-soldiers-next-rank)|Coding|[![Practice][p]](https://www.fastprep.io/problems/marshall-wace-soldiers-next-rank)|Feb 19, 2023|
 <a id="bottom"></a>

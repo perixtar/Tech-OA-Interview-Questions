@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (831)](formats/system-design.md) · [Low-level design (274)](formats/low-level-design.md) · [AI coding (249)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (832)](formats/system-design.md) · [Low-level design (274)](formats/low-level-design.md) · [AI coding (249)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -33,6 +33,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <!-- question-pages:end -->
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Google**|[Design the Production Version of a Financial AI Agent](https://www.fastprep.io/system-design/financial-agent-prototype-to-production)|System design|[![Practice][p]](https://www.fastprep.io/system-design/financial-agent-prototype-to-production)|🔥 Dec 28, 2026|
 |**Publicis Sapient**|[Design an Online Store That Survives the Loss of a Region](https://www.fastprep.io/system-design/online-store-with-region-failover)|System design|[![Practice][p]](https://www.fastprep.io/system-design/online-store-with-region-failover)|🔥 Dec 27, 2026|
 |**Zscaler / Amazon / Walmart / Stripe / ByteDance / Bloomberg LP / OpenAI / New Relic / Datadog / WhatNot / LinkedIn / Salesforce / MongoDB**|[Design a Global Service Metrics Monitoring and Alerting Platform](https://www.fastprep.io/system-design/global-service-metrics-monitoring-and-alerting)|System design|[![Practice][p]](https://www.fastprep.io/system-design/global-service-metrics-monitoring-and-alerting)|🔥 Dec 26, 2026|
 |**Amazon / Oracle / JP Morgan Chase / HubSpot**|[Design a Netflix-Style Streaming Platform](https://www.fastprep.io/system-design/netflix-streaming-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/netflix-streaming-platform)|🔥 Dec 26, 2026|
@@ -1679,5 +1680,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Modal**|[Burst-Aware Serverless Task Scheduler](https://www.fastprep.io/system-design/burst-task-scheduler)|System design|[![Practice][p]](https://www.fastprep.io/system-design/burst-task-scheduler)|Sep 26, 2026|
 |**Supabase**|[Database-Per-Project Control Plane](https://www.fastprep.io/system-design/database-per-project-control-plane)|System design|[![Practice][p]](https://www.fastprep.io/system-design/database-per-project-control-plane)|Sep 26, 2026|
 |**Wayve / Waabi**|[Driving Log Ingestion and Query Platform](https://www.fastprep.io/system-design/driving-log-ingestion-query-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/driving-log-ingestion-query-platform)|Sep 26, 2026|
-|**Supabase**|[Global Edge Functions Platform](https://www.fastprep.io/system-design/global-edge-functions-platform)|System design|[![Practice][p]](https://www.fastprep.io/system-design/global-edge-functions-platform)|Sep 26, 2026|
 <a id="bottom"></a>
