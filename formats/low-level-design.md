@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**274 questions**
+**275 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -13,6 +13,7 @@
 |**CARD91**|[Design a Transactional Order Service with Spring and Hibernate](https://www.fastprep.io/low-level-design/transactional-order-service-spring-hibernate)|[![Practice][p]](https://www.fastprep.io/low-level-design/transactional-order-service-spring-hibernate)|🔥 Dec 26, 2026|
 |**NoBroker**|[Design a Renewal Payment for a Shared Subscription](https://www.fastprep.io/low-level-design/shared-subscription-renewal-payment)|[![Practice][p]](https://www.fastprep.io/low-level-design/shared-subscription-renewal-payment)|🔥 Dec 26, 2026|
 |**NoBroker**|[Design the Relational Schema of a Professional Network](https://www.fastprep.io/low-level-design/professional-network-relational-schema)|[![Practice][p]](https://www.fastprep.io/low-level-design/professional-network-relational-schema)|🔥 Dec 26, 2026|
+|**LogistieX**|[Design a Safe Wait for a Task That May Crash](https://www.fastprep.io/low-level-design/async-task-waiting-on-crashed-task)|[![Practice][p]](https://www.fastprep.io/low-level-design/async-task-waiting-on-crashed-task)|🔥 Dec 26, 2026|
 |**Amazon / Groww**|[Design and Implement a Shopping Cart Price Calculator](https://www.fastprep.io/low-level-design/shopping-cart-domain)|[![Practice][p]](https://www.fastprep.io/low-level-design/shopping-cart-domain)|🔥 Dec 25, 2026|
 |**Netsmart**|[Design a Circuit Breaker for Remote Service Calls](https://www.fastprep.io/low-level-design/circuit-breaker-for-remote-service-calls)|[![Practice][p]](https://www.fastprep.io/low-level-design/circuit-breaker-for-remote-service-calls)|🔥 Dec 23, 2026|
 |**Amazon / Netflix**|[Design a Smallest-Fit Parking Lot with EV Charging](https://www.fastprep.io/low-level-design/smallest-fit-parking-lot-with-ev-charging)|[![Practice][p]](https://www.fastprep.io/low-level-design/smallest-fit-parking-lot-with-ev-charging)|🔥 Dec 23, 2026|
