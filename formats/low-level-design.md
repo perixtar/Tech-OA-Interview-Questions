@@ -2,12 +2,15 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**275 questions**
+**277 questions**
 
 [p]: ../assets/practice-button.svg
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
+|**Morgan Stanley / Amazon**|[Design Stateful Shopping Cart Lines](https://www.fastprep.io/low-level-design/stateful-shopping-cart-lines)|[![Practice][p]](https://www.fastprep.io/low-level-design/stateful-shopping-cart-lines)|🔥 Dec 29, 2026|
+|**Amazon**|[Design a Flight Search and Booking System](https://www.fastprep.io/low-level-design/flight-search-and-booking-system)|[![Practice][p]](https://www.fastprep.io/low-level-design/flight-search-and-booking-system)|🔥 Dec 29, 2026|
+|**Amazon**|[Design a Premium Product Recommender](https://www.fastprep.io/low-level-design/premium-product-recommender)|[![Practice][p]](https://www.fastprep.io/low-level-design/premium-product-recommender)|🔥 Dec 29, 2026|
 |**Amazon / Goldman Sachs / Wayfair / Walmart / Navan / Uber / Morgan Stanley / American Express / Microsoft**|[Design a Multi-Floor Parking Lot](https://www.fastprep.io/low-level-design/multi-floor-parking-lot)|[![Practice][p]](https://www.fastprep.io/low-level-design/multi-floor-parking-lot)|🔥 Dec 28, 2026|
 |**The D.E. Shaw Group / Uber / Infosys / Google**|[Design and Implement a Parking Lot](https://www.fastprep.io/low-level-design/uber-parking-lot-design-and-code)|[![Practice][p]](https://www.fastprep.io/low-level-design/uber-parking-lot-design-and-code)|🔥 Dec 26, 2026|
 |**GoodScore / amo / MongoDB**|[Design and Implement a Thread-Safe In-Memory Task Queue](https://www.fastprep.io/low-level-design/thread-safe-in-memory-task-queue)|[![Practice][p]](https://www.fastprep.io/low-level-design/thread-safe-in-memory-task-queue)|🔥 Dec 26, 2026|
@@ -282,5 +285,4 @@
 |**Sentry**|[Design an Error SDK Breadcrumb Trail](https://www.fastprep.io/low-level-design/error-sdk-breadcrumb-trail)|[![Practice][p]](https://www.fastprep.io/low-level-design/error-sdk-breadcrumb-trail)|Jun 11, 2019|
 |**Headlands Technologies**|[Design an Incremental Lattice Coverage Tracker](https://www.fastprep.io/low-level-design/lattice-segment-coverage-tracker)|[![Practice][p]](https://www.fastprep.io/low-level-design/lattice-segment-coverage-tracker)|Apr 17, 2018|
 |**Morgan Stanley**|[Design Employee Username and Birth Date Rules](https://www.fastprep.io/low-level-design/employee-username-birthdate-rules)|[![Practice][p]](https://www.fastprep.io/low-level-design/employee-username-birthdate-rules)|Oct 10, 2015|
-|**Morgan Stanley**|[Design Stateful Shopping Cart Lines](https://www.fastprep.io/low-level-design/stateful-shopping-cart-lines)|[![Practice][p]](https://www.fastprep.io/low-level-design/stateful-shopping-cart-lines)|Sep 14, 2014|
 <a id="bottom"></a>

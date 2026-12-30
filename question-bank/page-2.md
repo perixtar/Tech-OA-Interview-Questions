@@ -9,6 +9,10 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Wayve**|[Longest Stationary Sensor Interval](https://www.fastprep.io/problems/wayve-longest-stationary-interval)|Coding|[![Practice][p]](https://www.fastprep.io/problems/wayve-longest-stationary-interval)|Sep 26, 2026|
+|**Waabi**|[Root Mean Square Error](https://www.fastprep.io/problems/waabi-root-mean-square-error)|Coding|[![Practice][p]](https://www.fastprep.io/problems/waabi-root-mean-square-error)|Sep 26, 2026|
+|**Rogo**|[Password From Ordering Hints](https://www.fastprep.io/problems/rogo-password-from-ordering-hints)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rogo-password-from-ordering-hints)|Sep 26, 2026|
+|**Etched**|[Periodic Event Loop](https://www.fastprep.io/problems/etched-periodic-event-loop)|Coding|[![Practice][p]](https://www.fastprep.io/problems/etched-periodic-event-loop)|Sep 26, 2026|
 |**Etched**|[DMA Stream Distribution](https://www.fastprep.io/problems/etched-dma-stream-distribution)|Coding|[![Practice][p]](https://www.fastprep.io/problems/etched-dma-stream-distribution)|Sep 26, 2026|
 |**Modal**|[Single-Flight Chunk Cache](https://www.fastprep.io/problems/modal-single-flight-chunk-cache)|Coding|[![Practice][p]](https://www.fastprep.io/problems/modal-single-flight-chunk-cache)|Sep 26, 2026|
 |**Waabi**|[Autonomous Driving Auto-Labeling Pipeline](https://www.fastprep.io/system-design/autonomous-driving-auto-labeling-pipeline)|System design|[![Practice][p]](https://www.fastprep.io/system-design/autonomous-driving-auto-labeling-pipeline)|Sep 26, 2026|
@@ -1734,8 +1738,4 @@
 |**Salesforce**|[Key Teams in Tree](https://www.fastprep.io/problems/salesforce-key-teams-in-tree)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-key-teams-in-tree)|Mar 15, 2026|
 |**Salesforce**|[System Energy Reduction](https://www.fastprep.io/problems/salesforce-system-energy-reduction)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-system-energy-reduction)|Mar 15, 2026|
 |**Salesforce**|[Update Logs by Symmetric XOR](https://www.fastprep.io/problems/salesforce-update-logs-by-symmetric-xor)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-update-logs-by-symmetric-xor)|Mar 15, 2026|
-|**Salesforce**|[Design a Library Catalog with Filtered Search and Trending Books](https://www.fastprep.io/low-level-design/library-catalog-search-and-trending)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/library-catalog-search-and-trending)|Mar 15, 2026|
-|**FlexTrade**|[Reverse a String](https://www.fastprep.io/problems/flextrade-reverse-string)|Coding|[![Practice][p]](https://www.fastprep.io/problems/flextrade-reverse-string)|Mar 14, 2026|
-|**Decagon**|[Exclusive Function Execution Time](https://www.fastprep.io/problems/decagon-exclusive-function-time)|Coding|[![Practice][p]](https://www.fastprep.io/problems/decagon-exclusive-function-time)|Mar 13, 2026|
-|**Adobe**|[Closest Number Pairs](https://www.fastprep.io/problems/adobe-closest-number-pairs)|Coding|[![Practice][p]](https://www.fastprep.io/problems/adobe-closest-number-pairs)|Mar 12, 2026|
 <a id="bottom"></a>

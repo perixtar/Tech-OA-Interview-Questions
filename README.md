@@ -23,7 +23,7 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 <sub>Newest first · 🔥 2 weeks · 🆕 45 days</sub>
 
 <!-- format-links:start -->
-<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (836)](formats/system-design.md) · [Low-level design (275)](formats/low-level-design.md) · [AI coding (249)](formats/ai-coding.md)</sub>
+<sub><b>Formats:</b> [Coding (4,361)](formats/coding.md) · [SQL (92)](formats/sql.md) · [System design (836)](formats/system-design.md) · [Low-level design (277)](formats/low-level-design.md) · [AI coding (249)](formats/ai-coding.md)</sub>
 <!-- format-links:end -->
 
 [p]: assets/practice-button.svg
@@ -34,6 +34,9 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
 |**Vals AI**|[Design a Benchmark Runner Under a Model Token Limit](https://www.fastprep.io/system-design/token-limited-benchmark-task-runner)|System design|[![Practice][p]](https://www.fastprep.io/system-design/token-limited-benchmark-task-runner)|🔥 Dec 29, 2026|
+|**Morgan Stanley / Amazon**|[Design Stateful Shopping Cart Lines](https://www.fastprep.io/low-level-design/stateful-shopping-cart-lines)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/stateful-shopping-cart-lines)|🔥 Dec 29, 2026|
+|**Amazon**|[Design a Flight Search and Booking System](https://www.fastprep.io/low-level-design/flight-search-and-booking-system)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/flight-search-and-booking-system)|🔥 Dec 29, 2026|
+|**Amazon**|[Design a Premium Product Recommender](https://www.fastprep.io/low-level-design/premium-product-recommender)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/premium-product-recommender)|🔥 Dec 29, 2026|
 |**Google**|[Design the Production Version of a Financial AI Agent](https://www.fastprep.io/system-design/financial-agent-prototype-to-production)|System design|[![Practice][p]](https://www.fastprep.io/system-design/financial-agent-prototype-to-production)|🔥 Dec 28, 2026|
 |**Vals AI**|[Design a Benchmark Runner for a Rate-Limited Model](https://www.fastprep.io/system-design/rate-limited-model-benchmark-runner)|System design|[![Practice][p]](https://www.fastprep.io/system-design/rate-limited-model-benchmark-runner)|🔥 Dec 28, 2026|
 |**Vals AI**|[Design a Harness for AI Agents and Benchmarks](https://www.fastprep.io/system-design/agent-benchmark-harness)|System design|[![Practice][p]](https://www.fastprep.io/system-design/agent-benchmark-harness)|🔥 Dec 28, 2026|
@@ -1675,8 +1678,4 @@ Abnormal Security, Abridge, Accenture, Addepar, Adobe, Adyen, Affirm, Agoda, Air
 |**Suno**|[Referral Credits After a First Song](https://www.fastprep.io/problems/suno-referral-song-credits)|Coding|[![Practice][p]](https://www.fastprep.io/problems/suno-referral-song-credits)|Sep 26, 2026|
 |**Wayve**|[Factorial Without Multiplication](https://www.fastprep.io/problems/wayve-factorial-without-multiplication)|Coding|[![Practice][p]](https://www.fastprep.io/problems/wayve-factorial-without-multiplication)|Sep 26, 2026|
 |**Wayve**|[Non-Maximum Suppression](https://www.fastprep.io/problems/wayve-non-maximum-suppression)|Coding|[![Practice][p]](https://www.fastprep.io/problems/wayve-non-maximum-suppression)|Sep 26, 2026|
-|**Wayve**|[Longest Stationary Sensor Interval](https://www.fastprep.io/problems/wayve-longest-stationary-interval)|Coding|[![Practice][p]](https://www.fastprep.io/problems/wayve-longest-stationary-interval)|Sep 26, 2026|
-|**Waabi**|[Root Mean Square Error](https://www.fastprep.io/problems/waabi-root-mean-square-error)|Coding|[![Practice][p]](https://www.fastprep.io/problems/waabi-root-mean-square-error)|Sep 26, 2026|
-|**Rogo**|[Password From Ordering Hints](https://www.fastprep.io/problems/rogo-password-from-ordering-hints)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rogo-password-from-ordering-hints)|Sep 26, 2026|
-|**Etched**|[Periodic Event Loop](https://www.fastprep.io/problems/etched-periodic-event-loop)|Coding|[![Practice][p]](https://www.fastprep.io/problems/etched-periodic-event-loop)|Sep 26, 2026|
 <a id="bottom"></a>
