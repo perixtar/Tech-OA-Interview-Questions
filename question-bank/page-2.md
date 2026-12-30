@@ -9,6 +9,7 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Wayve**|[Non-Maximum Suppression](https://www.fastprep.io/problems/wayve-non-maximum-suppression)|Coding|[![Practice][p]](https://www.fastprep.io/problems/wayve-non-maximum-suppression)|Sep 26, 2026|
 |**Wayve**|[Longest Stationary Sensor Interval](https://www.fastprep.io/problems/wayve-longest-stationary-interval)|Coding|[![Practice][p]](https://www.fastprep.io/problems/wayve-longest-stationary-interval)|Sep 26, 2026|
 |**Waabi**|[Root Mean Square Error](https://www.fastprep.io/problems/waabi-root-mean-square-error)|Coding|[![Practice][p]](https://www.fastprep.io/problems/waabi-root-mean-square-error)|Sep 26, 2026|
 |**Rogo**|[Password From Ordering Hints](https://www.fastprep.io/problems/rogo-password-from-ordering-hints)|Coding|[![Practice][p]](https://www.fastprep.io/problems/rogo-password-from-ordering-hints)|Sep 26, 2026|
@@ -1737,5 +1738,4 @@
 |**Zillow**|[Design a Tractor Telemetry System](https://www.fastprep.io/system-design/tractor-telemetry-system)|System design|[![Practice][p]](https://www.fastprep.io/system-design/tractor-telemetry-system)|Mar 17, 2026|
 |**Salesforce**|[Key Teams in Tree](https://www.fastprep.io/problems/salesforce-key-teams-in-tree)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-key-teams-in-tree)|Mar 15, 2026|
 |**Salesforce**|[System Energy Reduction](https://www.fastprep.io/problems/salesforce-system-energy-reduction)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-system-energy-reduction)|Mar 15, 2026|
-|**Salesforce**|[Update Logs by Symmetric XOR](https://www.fastprep.io/problems/salesforce-update-logs-by-symmetric-xor)|Coding|[![Practice][p]](https://www.fastprep.io/problems/salesforce-update-logs-by-symmetric-xor)|Mar 15, 2026|
 <a id="bottom"></a>

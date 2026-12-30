@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**836 questions**
+**837 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -14,6 +14,7 @@
 |**Vals AI**|[Design a Benchmark Runner for a Rate-Limited Model](https://www.fastprep.io/system-design/rate-limited-model-benchmark-runner)|[![Practice][p]](https://www.fastprep.io/system-design/rate-limited-model-benchmark-runner)|🔥 Dec 28, 2026|
 |**Vals AI**|[Design a Harness for AI Agents and Benchmarks](https://www.fastprep.io/system-design/agent-benchmark-harness)|[![Practice][p]](https://www.fastprep.io/system-design/agent-benchmark-harness)|🔥 Dec 28, 2026|
 |**JP Morgan Chase / Google / Decagon / Microsoft**|[Internal AI Assistant for Employees](https://www.fastprep.io/system-design/internal-ai-assistant-for-employees)|[![Practice][p]](https://www.fastprep.io/system-design/internal-ai-assistant-for-employees)|🔥 Dec 28, 2026|
+|**Subimage**|[Design a Text Generation API over a Batch GPU Function](https://www.fastprep.io/system-design/single-request-api-over-batched-gpu-function)|[![Practice][p]](https://www.fastprep.io/system-design/single-request-api-over-batched-gpu-function)|🔥 Dec 28, 2026|
 |**Publicis Sapient**|[Design an Online Store That Survives the Loss of a Region](https://www.fastprep.io/system-design/online-store-with-region-failover)|[![Practice][p]](https://www.fastprep.io/system-design/online-store-with-region-failover)|🔥 Dec 27, 2026|
 |**Salesforce / Replit / Sarvam AI / Microsoft / Gojek / Goldman Sachs / Amazon / Blinkit / Reddit / Qualified Health AI / Suno / WhatNot / Apple / Zomato / Eternal / Patreon / Stripe**|[Design an Event-Driven Notification System](https://www.fastprep.io/system-design/event-driven-notification-system)|[![Practice][p]](https://www.fastprep.io/system-design/event-driven-notification-system)|🔥 Dec 27, 2026|
 |**Elastic**|[Design a MapReduce Job for Group-By Aggregation](https://www.fastprep.io/system-design/mapreduce-group-by-aggregation)|[![Practice][p]](https://www.fastprep.io/system-design/mapreduce-group-by-aggregation)|🔥 Dec 27, 2026|
