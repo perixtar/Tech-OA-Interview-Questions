@@ -2,14 +2,19 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**839 questions**
+**840 questions**
 
 [p]: ../assets/practice-button.svg
 
 | Company | OA / Interview Question | Practice | Updated |
 | :-- | :-- | :-: | :-- |
+|**LeadSquared**|[Design a Customer Chat System over WhatsApp and SMS](https://www.fastprep.io/system-design/multi-channel-customer-chat-system)|[![Practice][p]](https://www.fastprep.io/system-design/multi-channel-customer-chat-system)|🔥 Dec 30, 2026|
 |**Vals AI**|[Design a Benchmark Runner Under a Model Token Limit](https://www.fastprep.io/system-design/token-limited-benchmark-task-runner)|[![Practice][p]](https://www.fastprep.io/system-design/token-limited-benchmark-task-runner)|🔥 Dec 29, 2026|
 |**Stripe / PhonePe / Broccoli AI / The Walt Disney Company / Pronto**|[Design a Feature Flag Platform](https://www.fastprep.io/system-design/feature-flag-platform)|[![Practice][p]](https://www.fastprep.io/system-design/feature-flag-platform)|🔥 Dec 29, 2026|
+|**OpenAI**|[Design a Fair Multiplayer Typing Race](https://www.fastprep.io/system-design/multiplayer-typing-race)|[![Practice][p]](https://www.fastprep.io/system-design/multiplayer-typing-race)|🔥 Dec 29, 2026|
+|**OpenAI / ByteDance**|[Payment Hold, Charge, and Settlement](https://www.fastprep.io/system-design/payment-hold-charge-settlement)|[![Practice][p]](https://www.fastprep.io/system-design/payment-hold-charge-settlement)|🔥 Dec 29, 2026|
+|**Mercor**|[Design Context Window Management for an AI Assistant](https://www.fastprep.io/system-design/llm-context-window-management)|[![Practice][p]](https://www.fastprep.io/system-design/llm-context-window-management)|🔥 Dec 29, 2026|
+|**Mercor**|[Design Prompt Injection Defenses for an AI Agent](https://www.fastprep.io/system-design/ai-agent-prompt-injection-defense)|[![Practice][p]](https://www.fastprep.io/system-design/ai-agent-prompt-injection-defense)|🔥 Dec 29, 2026|
 |**Google**|[Design the Production Version of a Financial AI Agent](https://www.fastprep.io/system-design/financial-agent-prototype-to-production)|[![Practice][p]](https://www.fastprep.io/system-design/financial-agent-prototype-to-production)|🔥 Dec 28, 2026|
 |**Vals AI**|[Design a Benchmark Runner for a Rate-Limited Model](https://www.fastprep.io/system-design/rate-limited-model-benchmark-runner)|[![Practice][p]](https://www.fastprep.io/system-design/rate-limited-model-benchmark-runner)|🔥 Dec 28, 2026|
 |**Vals AI**|[Design a Harness for AI Agents and Benchmarks](https://www.fastprep.io/system-design/agent-benchmark-harness)|[![Practice][p]](https://www.fastprep.io/system-design/agent-benchmark-harness)|🔥 Dec 28, 2026|
@@ -76,7 +81,6 @@
 |**Zoox / BNSF Railway**|[Design a Real-Time Fleet Location Display](https://www.fastprep.io/system-design/real-time-fleet-location-display)|[![Practice][p]](https://www.fastprep.io/system-design/real-time-fleet-location-display)|🆕 Dec 14, 2026|
 |**DoorDash / ION Group**|[Food Review System](https://www.fastprep.io/system-design/food-review-system)|[![Practice][p]](https://www.fastprep.io/system-design/food-review-system)|🆕 Dec 14, 2026|
 |**OnePay / Razorpay / Infosys / BNSF Railway / Agoda / Paytm / American Express**|[Durable Messaging Chat System](https://www.fastprep.io/system-design/durable-messaging-chat-system)|[![Practice][p]](https://www.fastprep.io/system-design/durable-messaging-chat-system)|🆕 Dec 14, 2026|
-|**OpenAI**|[Design a Fair Multiplayer Typing Race](https://www.fastprep.io/system-design/multiplayer-typing-race)|[![Practice][p]](https://www.fastprep.io/system-design/multiplayer-typing-race)|🆕 Dec 14, 2026|
 |**osttra**|[Fix an E-Commerce Database That Fails Under Load](https://www.fastprep.io/system-design/ecommerce-database-load-failures)|[![Practice][p]](https://www.fastprep.io/system-design/ecommerce-database-load-failures)|🆕 Dec 13, 2026|
 |**Scribd / PostHog / Vanta / Attentive / Atlassian / Wayfair**|[Design a Product Feature Event Analytics Platform](https://www.fastprep.io/system-design/product-feature-event-analytics-platform)|[![Practice][p]](https://www.fastprep.io/system-design/product-feature-event-analytics-platform)|🆕 Dec 13, 2026|
 |**Figma**|[Design Trending Design Files](https://www.fastprep.io/system-design/trending-design-files)|[![Practice][p]](https://www.fastprep.io/system-design/trending-design-files)|🆕 Dec 12, 2026|
@@ -296,7 +300,6 @@
 |**OpenAI / Commvault / Zomato / Eternal / Upstart**|[Design an Online Chess Platform](https://www.fastprep.io/system-design/online-chess-platform)|[![Practice][p]](https://www.fastprep.io/system-design/online-chess-platform)|Oct 14, 2026|
 |**Sphere**|[Design an Address and Date Tax Engine](https://www.fastprep.io/system-design/address-date-tax-engine)|[![Practice][p]](https://www.fastprep.io/system-design/address-date-tax-engine)|Oct 14, 2026|
 |**ByteDance / Sphere**|[Relational Query Index Design](https://www.fastprep.io/system-design/relational-query-index-design)|[![Practice][p]](https://www.fastprep.io/system-design/relational-query-index-design)|Oct 14, 2026|
-|**OpenAI / ByteDance**|[Payment Hold, Charge, and Settlement](https://www.fastprep.io/system-design/payment-hold-charge-settlement)|[![Practice][p]](https://www.fastprep.io/system-design/payment-hold-charge-settlement)|Oct 13, 2026|
 |**Mercor**|[Design an Exact User-ID Membership Store](https://www.fastprep.io/system-design/exact-user-id-membership-store)|[![Practice][p]](https://www.fastprep.io/system-design/exact-user-id-membership-store)|Oct 13, 2026|
 |**Atlassian**|[Design a Responsive Product Catalog Search Frontend](https://www.fastprep.io/system-design/responsive-product-catalog-search-frontend)|[![Practice][p]](https://www.fastprep.io/system-design/responsive-product-catalog-search-frontend)|Oct 12, 2026|
 |**Amazon**|[Design Agentic Security Stream Detection](https://www.fastprep.io/system-design/agentic-security-stream-detection)|[![Practice][p]](https://www.fastprep.io/system-design/agentic-security-stream-detection)|Oct 11, 2026|
@@ -395,8 +398,6 @@
 |**Pinterest**|[Design a Feedback-Aware Cluster Workload Scheduler](https://www.fastprep.io/system-design/feedback-aware-kubernetes-workload-scheduler)|[![Practice][p]](https://www.fastprep.io/system-design/feedback-aware-kubernetes-workload-scheduler)|Sep 23, 2026|
 |**Atlassian**|[Design a Searchable Emoji Picker](https://www.fastprep.io/system-design/searchable-emoji-picker-service)|[![Practice][p]](https://www.fastprep.io/system-design/searchable-emoji-picker-service)|Sep 23, 2026|
 |**Postman**|[Design an API Request Workspace](https://www.fastprep.io/system-design/api-request-workspace)|[![Practice][p]](https://www.fastprep.io/system-design/api-request-workspace)|Sep 22, 2026|
-|**Mercor**|[Design Context Window Management for an AI Assistant](https://www.fastprep.io/system-design/llm-context-window-management)|[![Practice][p]](https://www.fastprep.io/system-design/llm-context-window-management)|Sep 22, 2026|
-|**Mercor**|[Design Prompt Injection Defenses for an AI Agent](https://www.fastprep.io/system-design/ai-agent-prompt-injection-defense)|[![Practice][p]](https://www.fastprep.io/system-design/ai-agent-prompt-injection-defense)|Sep 22, 2026|
 |**Tesla**|[Monorepo Build and Vehicle Software Rollout](https://www.fastprep.io/system-design/monorepo-build-and-vehicle-rollout)|[![Practice][p]](https://www.fastprep.io/system-design/monorepo-build-and-vehicle-rollout)|Sep 21, 2026|
 |**Abnormal Security / Ninja Van / Checkr**|[Concurrent Worker Processing Platform](https://www.fastprep.io/system-design/concurrent-worker-processing-platform)|[![Practice][p]](https://www.fastprep.io/system-design/concurrent-worker-processing-platform)|Sep 21, 2026|
 |**Pinterest**|[In-Memory Typeahead Trie Service](https://www.fastprep.io/system-design/in-memory-typeahead-trie-service)|[![Practice][p]](https://www.fastprep.io/system-design/in-memory-typeahead-trie-service)|Sep 21, 2026|
