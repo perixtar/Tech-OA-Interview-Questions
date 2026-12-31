@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**837 questions**
+**839 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -250,6 +250,7 @@
 |**GoDaddy**|[Vehicle Violation Notifications](https://www.fastprep.io/system-design/vehicle-violation-notifications)|[![Practice][p]](https://www.fastprep.io/system-design/vehicle-violation-notifications)|Oct 26, 2026|
 |**ClearTax / Tesco**|[Design a Railway Search and Booking Platform](https://www.fastprep.io/system-design/railway-search-and-booking-platform)|[![Practice][p]](https://www.fastprep.io/system-design/railway-search-and-booking-platform)|Oct 26, 2026|
 |**Oracle / Wayfair / Microsoft**|[Design a Software Load Balancer](https://www.fastprep.io/system-design/software-load-balancer)|[![Practice][p]](https://www.fastprep.io/system-design/software-load-balancer)|Oct 26, 2026|
+|**Adobe**|[Design a Data Sync Service Between Two Business Systems](https://www.fastprep.io/system-design/two-system-data-sync-service)|[![Practice][p]](https://www.fastprep.io/system-design/two-system-data-sync-service)|Oct 26, 2026|
 |**ThoughtSpot / CARS24**|[Design a Priority-Aware Database Request Gateway](https://www.fastprep.io/system-design/priority-aware-database-request-gateway)|[![Practice][p]](https://www.fastprep.io/system-design/priority-aware-database-request-gateway)|Oct 25, 2026|
 |**Amazon**|[Design a Smart Meter Electricity Monitoring System](https://www.fastprep.io/system-design/smart-meter-electricity-monitoring)|[![Practice][p]](https://www.fastprep.io/system-design/smart-meter-electricity-monitoring)|Oct 24, 2026|
 |**Amazon / Nike, Inc.**|[Design a Scheduled Examination Platform](https://www.fastprep.io/system-design/scheduled-examination-platform)|[![Practice][p]](https://www.fastprep.io/system-design/scheduled-examination-platform)|Oct 24, 2026|
@@ -649,6 +650,7 @@
 |**Salesforce**|[Design a Single-Product Flash Sale System](https://www.fastprep.io/system-design/single-product-flash-sale)|[![Practice][p]](https://www.fastprep.io/system-design/single-product-flash-sale)|Mar 09, 2026|
 |**WhatNot**|[Design a Livestream Ranking Serving API](https://www.fastprep.io/system-design/livestream-ranking-serving-api)|[![Practice][p]](https://www.fastprep.io/system-design/livestream-ranking-serving-api)|Mar 07, 2026|
 |**Salesforce**|[Design an Agent Workflow for Bank Documents](https://www.fastprep.io/system-design/bank-document-agent-workflow)|[![Practice][p]](https://www.fastprep.io/system-design/bank-document-agent-workflow)|Feb 28, 2026|
+|**Adobe**|[Design a Localized Campaign Creative Pipeline](https://www.fastprep.io/system-design/localized-campaign-creative-pipeline)|[![Practice][p]](https://www.fastprep.io/system-design/localized-campaign-creative-pipeline)|Feb 23, 2026|
 |**Figma**|[Design a Browser-Based Graphics Editor](https://www.fastprep.io/system-design/browser-graphics-editor)|[![Practice][p]](https://www.fastprep.io/system-design/browser-graphics-editor)|Feb 12, 2026|
 |**AMD**|[GPU Context-Switching Software Stack](https://www.fastprep.io/system-design/gpu-context-switching-software-stack)|[![Practice][p]](https://www.fastprep.io/system-design/gpu-context-switching-software-stack)|Feb 12, 2026|
 |**OpenAI**|[Design a Webhook Delivery Platform](https://www.fastprep.io/system-design/webhook-delivery-platform)|[![Practice][p]](https://www.fastprep.io/system-design/webhook-delivery-platform)|Feb 12, 2026|
