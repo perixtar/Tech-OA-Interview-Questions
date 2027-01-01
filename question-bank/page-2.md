@@ -9,6 +9,9 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
+|**Meta**|[Stochastic Gradient Descent with Momentum](https://www.fastprep.io/problems/meta-sgd-with-momentum)|Coding|[![Practice][p]](https://www.fastprep.io/problems/meta-sgd-with-momentum)|Sep 27, 2026|
+|**Meta**|[Top K Largest Values with a Heap](https://www.fastprep.io/problems/meta-top-k-largest-with-heap)|Coding|[![Practice][p]](https://www.fastprep.io/problems/meta-top-k-largest-with-heap)|Sep 27, 2026|
+|**Tekion**|[Design a Durable Agent Workflow Runtime](https://www.fastprep.io/system-design/durable-agent-workflow-runtime)|System design|[![Practice][p]](https://www.fastprep.io/system-design/durable-agent-workflow-runtime)|Sep 27, 2026|
 |**Amazon**|[Design an Extensible Financial Account with Charges and Tax](https://www.fastprep.io/low-level-design/extensible-financial-account-charges)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/extensible-financial-account-charges)|Sep 27, 2026|
 |**Google**|[Count One-Valued Regions in a Binary Tree](https://www.fastprep.io/problems/google-count-one-regions-in-binary-tree)|Coding|[![Practice][p]](https://www.fastprep.io/problems/google-count-one-regions-in-binary-tree)|Sep 26, 2026|
 |**Airwallex**|[4Sum Index Quadruples](https://www.fastprep.io/problems/airwallex-four-sum-index-quadruples)|Coding|[![Practice][p]](https://www.fastprep.io/problems/airwallex-four-sum-index-quadruples)|Sep 26, 2026|
@@ -1736,6 +1739,4 @@
 |**Swiggy**|[First and Last Occurrence](https://www.fastprep.io/problems/swiggy-first-and-last-occurrence)|Coding|[![Practice][p]](https://www.fastprep.io/problems/swiggy-first-and-last-occurrence)|Mar 20, 2026|
 |**TCS**|[Gym Fees Calculator](https://www.fastprep.io/problems/tcs-gym-fees-calculator)|Coding|[![Practice][p]](https://www.fastprep.io/problems/tcs-gym-fees-calculator)|Mar 20, 2026|
 |**Microsoft**|[Design SFT and RL for Consistent LLM Answers](https://www.fastprep.io/system-design/llm-response-consistency-sft-and-rl)|System design|[![Practice][p]](https://www.fastprep.io/system-design/llm-response-consistency-sft-and-rl)|Mar 20, 2026|
-|**Microsoft**|[Design a Car Rental System with Design Patterns](https://www.fastprep.io/low-level-design/car-rental-design-patterns)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/car-rental-design-patterns)|Mar 19, 2026|
-|**Bloomberg LP**|[Flatten a Multilevel Doubly Linked List](https://www.fastprep.io/problems/bloomberg-flatten-multilevel-doubly-linked-list)|Coding|[![Practice][p]](https://www.fastprep.io/problems/bloomberg-flatten-multilevel-doubly-linked-list)|Mar 17, 2026|
 <a id="bottom"></a>

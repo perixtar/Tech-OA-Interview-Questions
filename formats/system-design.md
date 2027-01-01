@@ -2,7 +2,7 @@
 
 [← Back to all questions](../README.md#question-bank)
 
-**842 questions**
+**843 questions**
 
 [p]: ../assets/practice-button.svg
 
@@ -10,6 +10,7 @@
 | :-- | :-- | :-: | :-- |
 |**Decagon**|[Design a Post-Training Platform for SFT and RL on Shared GPUs](https://www.fastprep.io/system-design/shared-gpu-post-training-platform-sft-rl)|[![Practice][p]](https://www.fastprep.io/system-design/shared-gpu-post-training-platform-sft-rl)|🔥 Dec 31, 2026|
 |**Fireworks AI**|[Design LLM Post-Training from Human Trajectory Scores](https://www.fastprep.io/system-design/llm-post-training-from-human-trajectory-scores)|[![Practice][p]](https://www.fastprep.io/system-design/llm-post-training-from-human-trajectory-scores)|🔥 Dec 31, 2026|
+|**Decagon**|[Design Skill Retrieval for an AI Agent's Prompt](https://www.fastprep.io/system-design/agent-skill-retrieval-for-prompt-context)|[![Practice][p]](https://www.fastprep.io/system-design/agent-skill-retrieval-for-prompt-context)|🔥 Dec 31, 2026|
 |**LeadSquared**|[Design a Customer Chat System over WhatsApp and SMS](https://www.fastprep.io/system-design/multi-channel-customer-chat-system)|[![Practice][p]](https://www.fastprep.io/system-design/multi-channel-customer-chat-system)|🔥 Dec 30, 2026|
 |**Vals AI**|[Design a Benchmark Runner Under a Model Token Limit](https://www.fastprep.io/system-design/token-limited-benchmark-task-runner)|[![Practice][p]](https://www.fastprep.io/system-design/token-limited-benchmark-task-runner)|🔥 Dec 29, 2026|
 |**Stripe / PhonePe / Broccoli AI / The Walt Disney Company / Pronto**|[Design a Feature Flag Platform](https://www.fastprep.io/system-design/feature-flag-platform)|[![Practice][p]](https://www.fastprep.io/system-design/feature-flag-platform)|🔥 Dec 29, 2026|
