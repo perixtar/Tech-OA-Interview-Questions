@@ -9,7 +9,6 @@
 [p]: ../assets/practice-button.svg
 | Company | OA / Interview Question | Format | Practice | Updated |
 | :-- | :-- | :-- | :-: | :-- |
-|**Meta**|[Stochastic Gradient Descent with Momentum](https://www.fastprep.io/problems/meta-sgd-with-momentum)|Coding|[![Practice][p]](https://www.fastprep.io/problems/meta-sgd-with-momentum)|Sep 27, 2026|
 |**Meta**|[Top K Largest Values with a Heap](https://www.fastprep.io/problems/meta-top-k-largest-with-heap)|Coding|[![Practice][p]](https://www.fastprep.io/problems/meta-top-k-largest-with-heap)|Sep 27, 2026|
 |**Tekion**|[Design a Durable Agent Workflow Runtime](https://www.fastprep.io/system-design/durable-agent-workflow-runtime)|System design|[![Practice][p]](https://www.fastprep.io/system-design/durable-agent-workflow-runtime)|Sep 27, 2026|
 |**Amazon**|[Design an Extensible Financial Account with Charges and Tax](https://www.fastprep.io/low-level-design/extensible-financial-account-charges)|Low-level design|[![Practice][p]](https://www.fastprep.io/low-level-design/extensible-financial-account-charges)|Sep 27, 2026|
